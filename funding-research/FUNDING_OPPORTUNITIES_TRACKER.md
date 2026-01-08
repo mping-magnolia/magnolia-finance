@@ -268,3 +268,27 @@
 ---
 
 **Next Review**: Weekly during active application period
+
+---
+
+## Official Templates & Resources
+
+**Location:** docs/templates/official/
+
+### Downloaded Resources
+| Resource | File | Purpose |
+|----------|------|---------|
+| DOE SBIR Application Guide | DOE_Grant_Application_Guide.html | Phase I application instructions |
+| DOE Fast-Track Guide | DOE_FastTrack_Application_Guide.html | Combined Phase I/II instructions |
+| DOE Phase II Webinar | DOE_Phase_II_Webinar.pdf | Phase II presentation (398KB) |
+| SF-424 Forms Info | SF424_*.html | Federal grant application forms |
+| SAM.gov Guide | SAM_Entity_Registration_Guide.html | Entity registration reference |
+| SBIR Tutorials | SBIR_Tutorials.html | SBIR.gov resources |
+
+### Template Index
+See docs/templates/official/TEMPLATE_INDEX.md for complete index with:
+- Application structure requirements
+- Budget guidelines by agency
+- Required registrations checklist
+- Useful links to agency portals
+

@@ -21,6 +21,11 @@ This directory contains historical, superseded, or archived files that are no lo
 
 - `PENDING_WORK_AUDIT.md` (2026-01-07) - Audit of pending work items
 - `COMPREHENSIVE_PROJECT_AUDIT_2026-01-08.md` (2026-01-08) - Full project audit with issues/gaps/opportunities
+- `RESEARCH_AUDIT_REPORT_2026_01_08.md` (2026-01-08) - Research & enhancement audit findings
+
+### Report Files
+
+- `RESEARCH_FINDINGS_2026_01_08.md` (2026-01-08) - Tools, templates, and resources research
 
 ## Rules
 

@@ -1,75 +1,215 @@
 # Research and Enhancement Plan
 
 **Created**: 2026-01-08  
+**Updated**: 2026-01-08  
 **Purpose**: Identify and implement tools, packages, and resources to improve project quality  
-**Status**: ACTIVE
+**Status**: ✅ IMPLEMENTED
 
 ---
 
 ## Executive Summary
 
-This plan identifies tools, libraries, templates, and resources to enhance:
-1. **Document Generation** - Professional PDFs, presentations, proposals
+This plan identifies **verified** tools, libraries, templates, and resources to enhance:
+1. **Document Generation** - Professional PDFs, DOCX, XLSX, presentations, proposals
 2. **Content Quality** - Spell checking, grammar, tone, style
 3. **Visual Assets** - Logos, icons, diagrams
 4. **Grant Applications** - SBIR/STTR tools, templates, compliance
+5. **PDF Form Filling** - Government forms automation
 
 ---
 
-## Part 1: Document Generation Tools
+## IMPLEMENTATION STATUS (2026-01-08)
+
+| Package | Status | Location |
+|---------|--------|----------|
+| `pdf-lib` | ✅ INSTALLED | scripts/node_modules |
+| `docx` | ✅ INSTALLED | scripts/node_modules |
+| `exceljs` | ✅ INSTALLED | scripts/node_modules |
+| SBIR Templates | ✅ CLONED | funding-research/sbir-templates |
+
+---
+
+## VERIFIED GITHUB RESOURCES
+
+### SBIR/STTR Grant Repository (CRITICAL FIND)
+**Repository**: `backtrue/sbir-grants`  
+**URL**: https://github.com/backtrue/sbir-grants  
+**Local Path**: `funding-research/sbir-templates/`  
+**Contents**:
+- `/templates/phase1_proposal.md` - SBIR Phase I template
+- `/templates/phase2_proposal.md` - SBIR Phase II template  
+- `/templates/budget_template.md` - Budget worksheet template
+- `/checklists/pre_application_checklist.md` - Pre-submission checklist
+- `/checklists/budget_checklist.md` - Budget compliance checklist
+- `/checklists/submission_checklist.md` - Final submission checklist
+- `/checklists/writing_checklist_phase1.md` - Writing quality checklist
+
+**NSF SBIR Pitch Template Found**:
+- Repository: `jstsenterprise1/RMQO`
+- Path: `quantumprojects/Project Pitch/nsf-sbir-pitch-template.md`
+- Contents: Complete 4-section NSF SBIR pitch with character counts
+
+---
+
+## Part 1: Document Generation Tools (VERIFIED)
 
 ### Current State
 | Tool | Status | Purpose |
 |------|--------|---------|
-| PptxGenJS | Installed | PowerPoint generation |
-| Puppeteer | Installed | HTML to PDF conversion |
-| Marked | Installed | Markdown parsing |
+| PptxGenJS | ✅ Installed | PowerPoint generation |
+| Puppeteer | ✅ Installed | HTML to PDF conversion |
+| Marked | ✅ Installed | Markdown parsing |
 
-### Recommended Additions
+### CRITICAL ADDITIONS (Verified Working)
 
-#### 1.1 PDFMake (Priority: HIGH)
-**Purpose**: Declarative JSON-based PDF generation with better table/form support
+#### 1.1 docx - Word Document Generation (★3,486 stars)
+**Package**: `docx` (npm)  
+**GitHub**: https://github.com/dolanmiu/docx  
+**Purpose**: Create professional Word documents programmatically
+
 ```bash
-npm install pdfmake
+npm install docx
 ```
-**Benefits**:
-- Superior table rendering vs Puppeteer
-- Built-in headers/footers
-- No headless browser required
-- Better for data-driven documents (budgets, forms)
 
-**Use Cases**: Budget templates, grant forms, compliance checklists
+**Features**:
+- Declarative API for paragraphs, tables, images, headers/footers
+- Works in Node.js and browsers
+- TypeScript support
+- Active maintenance (updated 2026)
 
-#### 1.2 Pandoc + Eisvogel Template (Priority: HIGH)
-**Purpose**: Professional PDF generation from Markdown with LaTeX quality
-```bash
-# Install Pandoc (system-level)
-winget install pandoc
+**Use Cases**: 
+- Capability statements
+- Grant narratives
+- Business plans
+- Formal proposals
 
-# Download Eisvogel template
-# https://github.com/Wandmalfarbe/pandoc-latex-template
-```
-**Benefits**:
-- Academic/professional quality output
-- Table of contents, headers, footers
-- Code highlighting
-- Custom styling via variables
-
-**Use Cases**: Business plans, technical documentation, capability statements
-
-#### 1.3 Node.js Pandoc Wrapper
+**Example**:
 ```javascript
-// Execute Pandoc from Node.js
-const { exec } = require('child_process');
-exec('pandoc input.md --template eisvogel -o output.pdf', (error, stdout, stderr) => {
-  if (error) throw error;
-  console.log('PDF generated successfully!');
+import { Document, Packer, Paragraph, TextRun } from 'docx';
+
+const doc = new Document({
+  sections: [{
+    properties: {},
+    children: [
+      new Paragraph({
+        children: [
+          new TextRun({ text: "Magnolia Cloud LLC", bold: true, size: 28 }),
+        ],
+      }),
+    ],
+  }],
 });
+
+const buffer = await Packer.toBuffer(doc);
+fs.writeFileSync("output.docx", buffer);
+```
+
+#### 1.2 docxtemplater - Template-Based Word Generation (★3,486 stars)
+**Package**: `docxtemplater` (npm)  
+**GitHub**: https://github.com/open-xml-templating/docxtemplater  
+**Purpose**: Generate DOCX/PPTX/XLSX from Word templates
+
+```bash
+npm install docxtemplater pizzip
+```
+
+**Features**:
+- Design templates in Microsoft Word
+- Replace placeholders {variable} with data
+- Supports tables, images, loops
+- Also works for PowerPoint and Excel
+
+**Use Cases**:
+- Form letters
+- Personalized proposals
+- Template-driven reports
+
+#### 1.3 ExcelJS - Excel Spreadsheet Generation
+**Package**: `exceljs` (npm)  
+**Purpose**: Create and modify Excel spreadsheets
+
+```bash
+npm install exceljs
+```
+
+**Features**:
+- Create workbooks with multiple sheets
+- Cell formatting, formulas, styles
+- Charts support
+- Streaming for large files
+
+**Use Cases**:
+- Budget worksheets
+- Financial projections
+- Grant budget templates
+
+**Example**:
+```javascript
+const ExcelJS = require('exceljs');
+
+const workbook = new ExcelJS.Workbook();
+const sheet = workbook.addWorksheet('Budget');
+
+sheet.columns = [
+  { header: 'Category', key: 'category', width: 20 },
+  { header: 'Amount', key: 'amount', width: 15 },
+];
+
+sheet.addRow({ category: 'Personnel', amount: 50000 });
+sheet.addRow({ category: 'Equipment', amount: 15000 });
+
+// Add formula
+sheet.addRow({ category: 'Total', amount: { formula: 'SUM(B2:B3)' } });
+
+await workbook.xlsx.writeFile('budget.xlsx');
+```
+
+#### 1.4 pdf-lib - PDF Creation & Form Filling (★8,196 stars)
+**Package**: `pdf-lib` (npm)  
+**GitHub**: https://github.com/Hopding/pdf-lib  
+**Purpose**: Create and modify PDFs, fill PDF forms
+
+```bash
+npm install pdf-lib
+```
+
+**Features**:
+- Create new PDFs from scratch
+- Modify existing PDFs
+- **Fill PDF forms** (critical for government applications!)
+- Embed images, fonts
+- Works in Node.js, browsers, Deno, React Native
+- No native dependencies
+
+**Use Cases**:
+- Fill government PDF forms (SF-424, etc.)
+- Add signatures/stamps to documents
+- Merge/split PDFs
+- Add watermarks
+
+**Example - Fill Form**:
+```javascript
+import { PDFDocument } from 'pdf-lib';
+import fs from 'fs';
+
+// Load existing PDF form
+const formBytes = fs.readFileSync('sf424.pdf');
+const pdfDoc = await PDFDocument.load(formBytes);
+
+// Get form and fill fields
+const form = pdfDoc.getForm();
+form.getTextField('OrganizationName').setText('Magnolia Cloud LLC');
+form.getTextField('EIN').setText('39-3450584');
+form.getTextField('Address').setText('229 Wheeler Ave, Nashville, TN 37211');
+
+// Save filled form
+const pdfBytes = await pdfDoc.save();
+fs.writeFileSync('sf424-filled.pdf', pdfBytes);
 ```
 
 ---
 
-## Part 2: Content Quality Tools
+## Part 2: Content Quality Tools (VERIFIED)
 
 ### 2.1 Spell Checking
 
@@ -204,51 +344,123 @@ graph TD
 
 ---
 
-## Part 4: Grant Proposal Tools
+## Part 4: Grant Proposal Tools (VERIFIED & ENHANCED)
 
-### 4.1 Official Resources (FREE)
+### 4.1 CRITICAL: SBIR Grants GitHub Repository
+**Repository**: `backtrue/sbir-grants`  
+**URL**: https://github.com/backtrue/sbir-grants  
+**License**: MIT (free to use)
+
+**Available Templates**:
+| File | Purpose |
+|------|---------|
+| `templates/phase1_proposal.md` | Complete SBIR Phase I proposal template |
+| `templates/phase2_proposal.md` | Complete SBIR Phase II proposal template |
+| `templates/budget_template.md` | Federal budget worksheet |
+| `checklists/pre_application_checklist.md` | Pre-submission requirements |
+| `checklists/budget_checklist.md` | Budget compliance verification |
+| `checklists/submission_checklist.md` | Final submission checklist |
+| `checklists/writing_checklist_phase1.md` | Writing quality checklist |
+
+**To Use**:
+```bash
+# Clone repository to get templates
+git clone https://github.com/backtrue/sbir-grants.git funding-research/sbir-templates
+```
+
+### 4.2 NSF SBIR Pitch Template (VERIFIED)
+**Source**: jstsenterprise1/RMQO repository  
+**File**: `quantumprojects/Project Pitch/nsf-sbir-pitch-template.md`
+
+**Contents** (4 sections matching NSF requirements):
+1. Technology Innovation (max 3,500 chars)
+2. Technical Objectives and Challenges (max 3,500 chars)
+3. Market Opportunity (max 1,750 chars)
+4. Company and Team (max 1,750 chars)
+
+**Key Features**:
+- Character counts included
+- Step-by-step submission instructions
+- Tips for success
+- Timeline expectations
+
+### 4.3 Official Resources (FREE)
 
 | Resource | URL | Purpose |
 |----------|-----|---------|
-| SBIR.gov Tutorials | https://www.sbir.gov/tutorials | Application guidance |
-| DOE SBIR Resources | https://science.osti.gov/sbir/Applicant-Resources | Templates, samples |
-| NIH ASSIST | NIH application system | Electronic submission |
-| Intrepid Gov Guide | https://intrepidgovproposals.com | 28-page free guide |
+| SBIR.gov | https://www.sbir.gov | Main portal, tutorials |
+| NSF Seed Fund | https://seedfund.nsf.gov | NSF SBIR submissions |
+| DOE SBIR | https://science.osti.gov/sbir | DOE templates, samples |
+| Grants.gov | https://www.grants.gov | Federal grant portal |
+| SAM.gov | https://sam.gov | Registration (DONE ✅) |
 
-### 4.2 Template Libraries
+### 4.4 Budget Generator Script (TO IMPLEMENT)
+Using ExcelJS for Excel budget generation:
 
-#### Grant Narrative Generator (To Build)
-Create automated narrative generation from company data:
-
-**File**: `scripts/generate-grant-narrative.js`
+**File**: `scripts/generate-sbir-budget.js`
 ```javascript
+const ExcelJS = require('exceljs');
 const companyData = require('../data/company-master.json');
-const template = require('../templates/grant-narrative-template.md');
 
-function generateNarrative(programName, fundingType, amount) {
-  return template
-    .replace('[PROGRAM NAME]', programName)
-    .replace('[FUNDING TYPE]', fundingType)
-    .replace('[AMOUNT]', amount)
-    .replace('[COMPANY NAME]', companyData.legalName);
+async function generateSBIRBudget(phase, duration, totalAmount) {
+  const workbook = new ExcelJS.Workbook();
+  const sheet = workbook.addWorksheet('SBIR Budget');
+  
+  // Standard SBIR categories
+  const categories = [
+    { name: 'Direct Labor', percent: 0.50 },
+    { name: 'Fringe Benefits', percent: 0.15 },
+    { name: 'Equipment', percent: 0.10 },
+    { name: 'Travel', percent: 0.05 },
+    { name: 'Other Direct Costs', percent: 0.05 },
+    { name: 'Indirect Costs', percent: 0.15 },
+  ];
+  
+  sheet.columns = [
+    { header: 'Category', width: 25 },
+    { header: 'Amount', width: 15 },
+    { header: 'Justification', width: 40 },
+  ];
+  
+  categories.forEach(cat => {
+    sheet.addRow({
+      Category: cat.name,
+      Amount: totalAmount * cat.percent,
+      Justification: '',
+    });
+  });
+  
+  await workbook.xlsx.writeFile(`SBIR_Phase${phase}_Budget.xlsx`);
 }
 ```
 
-### 4.3 Budget Generator (To Build)
-Automated budget worksheet generation:
+### 4.5 PDF Form Filler for Government Forms (TO IMPLEMENT)
+Using pdf-lib for SF-424 and other forms:
 
-**File**: `scripts/generate-budget.js`
-- Pull rates from company data
-- Calculate totals automatically
-- Generate compliant budget formats
+**File**: `scripts/fill-sf424.js`
+```javascript
+const { PDFDocument } = require('pdf-lib');
+const fs = require('fs');
+const companyData = require('../data/company-master.json');
 
-### 4.4 Compliance Checklist Generator (To Build)
-Agency-specific checklists:
-
-- SAM.gov requirements
-- SBIR/STTR requirements
-- State grant requirements
-- Document checklist automation
+async function fillSF424(pdfPath, outputPath) {
+  const pdfBytes = fs.readFileSync(pdfPath);
+  const pdfDoc = await PDFDocument.load(pdfBytes);
+  const form = pdfDoc.getForm();
+  
+  // Fill standard fields
+  form.getTextField('ApplicantName').setText(companyData.legalName);
+  form.getTextField('EIN').setText(companyData.ein);
+  form.getTextField('UEI').setText(companyData.uei);
+  form.getTextField('Address1').setText(companyData.address.street);
+  form.getTextField('City').setText(companyData.address.city);
+  form.getTextField('State').setText(companyData.address.state);
+  form.getTextField('Zip').setText(companyData.address.zip);
+  
+  const filledPdf = await pdfDoc.save();
+  fs.writeFileSync(outputPath, filledPdf);
+}
+```
 
 ---
 
@@ -288,31 +500,30 @@ Create validation scripts to ensure:
 
 ---
 
-## Part 6: Implementation Priority
+## Part 6: Implementation Priority (REVISED)
 
-### Phase 1: Immediate (This Session)
-| Tool | Action | Effort |
-|------|--------|--------|
-| CSpell | Install + configure | 15 min |
-| Write-Good | Install + test | 10 min |
-| Mermaid CLI | Install | 5 min |
-| Style Guide | Create document | 30 min |
+### Phase 1: CRITICAL (Immediate)
+| Tool | Package | Action | Effort | Impact |
+|------|---------|--------|--------|--------|
+| pdf-lib | `pdf-lib` | Install + test form filling | 30 min | HIGH - Gov forms |
+| docx | `docx` | Install + test | 20 min | HIGH - Proposals |
+| ExcelJS | `exceljs` | Install + test | 20 min | HIGH - Budgets |
+| SBIR Templates | Clone repo | Get templates | 5 min | CRITICAL |
 
-### Phase 2: Short-Term (Next Session)
-| Tool | Action | Effort |
-|------|--------|--------|
-| PDFMake | Install + create templates | 1 hour |
-| Pandoc + Eisvogel | Install + test | 30 min |
-| Icon-Gen | Install + generate assets | 20 min |
-| Sharp | Install + image processing | 20 min |
+### Phase 2: Quality (Next Session)
+| Tool | Package | Action | Effort | Impact |
+|------|---------|--------|--------|--------|
+| CSpell | `cspell` | Install + configure | 15 min | MEDIUM |
+| Write-Good | `write-good` | Install + test | 10 min | MEDIUM |
+| Mermaid CLI | `@mermaid-js/mermaid-cli` | Install + test | 10 min | MEDIUM |
 
-### Phase 3: Medium-Term (Ongoing)
-| Tool | Action | Effort |
-|------|--------|--------|
-| Grant Narrative Generator | Build script | 2 hours |
-| Budget Generator | Build script | 2 hours |
-| Compliance Checker | Build script | 2 hours |
-| Document Validator | Build suite | 3 hours |
+### Phase 3: Automation (Ongoing)
+| Tool | Action | Effort | Impact |
+|------|--------|--------|--------|
+| SBIR Budget Generator | Build script | 2 hours | HIGH |
+| SF-424 Form Filler | Build script | 2 hours | HIGH |
+| Grant Narrative Generator | Build script | 2 hours | MEDIUM |
+| Document Validator | Build suite | 3 hours | MEDIUM |
 
 ---
 

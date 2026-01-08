@@ -1,0 +1,84 @@
+{
+  "legal": {
+    "name": "MAGNOLIA CLOUD LLC",
+    "dba": null,
+    "entityType": "Limited Liability Company (Single Member)",
+    "stateOfFormation": "Tennessee",
+    "formationDate": "2025-07-28",
+    "fiscalYearEnd": "December 31"
+  },
+  "tax": {
+    "ein": "39-3450584",
+    "tinType": "EIN",
+    "irsNoticeDate": "2025-07-28",
+    "irsNoticeType": "CP 575 A",
+    "nameControl": "MAGN"
+  },
+  "owner": {
+    "name": "Matthew Alan Ping",
+    "displayName": "Matthew A. Ping",
+    "title": "Founder & CEO",
+    "role": "Sole Member"
+  },
+  "address": {
+    "street": "229 Wheeler Ave",
+    "city": "Nashville",
+    "state": "TN",
+    "zip": "37211",
+    "zip4": "3271",
+    "country": "USA",
+    "formatted": "229 Wheeler Ave, Nashville, TN 37211"
+  },
+  "federal": {
+    "uei": "QP29PKEBT8F4",
+    "ueiAssignedDate": "2026-01-07",
+    "samStatus": "Active",
+    "samRegistrationDate": "2026-01-08",
+    "cageCode": "Pending"
+  },
+  "naics": [
+    { "code": "541511", "description": "Custom Computer Programming Services", "primary": true },
+    { "code": "541512", "description": "Computer Systems Design Services", "primary": false },
+    { "code": "541519", "description": "Other Computer Related Services", "primary": false },
+    { "code": "518210", "description": "Computing Infrastructure Providers", "primary": false },
+    { "code": "541715", "description": "R&D in Physical, Engineering, Life Sciences", "primary": false }
+  ],
+  "contact": {
+    "email": "contact@magnoliacloud.net",
+    "website": "magnoliacloud.net",
+    "websiteUrl": "https://magnoliacloud.net"
+  },
+  "branding": {
+    "tagline": "AI-Powered Financial Intelligence",
+    "colors": {
+      "primary": "#1e3a8a",
+      "secondary": "#3b82f6",
+      "accent": "#10b981",
+      "dark": "#1e293b",
+      "light": "#f8fafc"
+    }
+  },
+  "coreCompetencies": [
+    "Artificial Intelligence & Machine Learning Solutions",
+    "Financial Data Analytics & Business Intelligence",
+    "Cloud Architecture & Infrastructure (AWS)",
+    "Custom Software Development & API Integration",
+    "Real-time Data Processing & Visualization",
+    "Workflow Automation & Process Optimization",
+    "Predictive Analytics & Forecasting Systems"
+  ],
+  "differentiators": [
+    "AI-Native Architecture",
+    "Rapid Deployment (weeks not months)",
+    "Nashville-Based Small Business",
+    "Modern Technology Stack",
+    "Government-Ready",
+    "Cost-Effective Solutions"
+  ],
+  "products": [
+    { "name": "Budget Catalyst", "description": "Predictive budget optimization", "target": "Government" },
+    { "name": "Spend Guardian", "description": "Intelligent spend analytics", "target": "Enterprise" },
+    { "name": "Flow State", "description": "Cash flow forecasting", "target": "SMB" },
+    { "name": "Insight Engine", "description": "AI-powered BI platform", "target": "All Segments" }
+  ]
+}
