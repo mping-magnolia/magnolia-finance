@@ -415,7 +415,7 @@ function generateProductHTML(product) {
   </div>
   
   <div class="footer">
-    <div class="footer-logo">Magnolia Cloud LLC | SDVOSB</div>
+    <div class="footer-logo">Magnolia Cloud LLC | SDVOSB | UEI: QP29PKEBT8F4</div>
     <div class="footer-contact">
       mping@magnoliacloud.net<br>
       magnoliacloud.net

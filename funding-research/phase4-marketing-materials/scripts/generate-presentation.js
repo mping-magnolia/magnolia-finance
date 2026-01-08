@@ -258,8 +258,9 @@ function createPresentation() {
   slide.addText([
     { text: 'Email: mping@magnoliacloud.net', options: { breakLine: true } },
     { text: 'Website: magnoliacloud.net', options: { breakLine: true } },
-    { text: 'Location: Nashville, Tennessee', options: {} }
-  ], { x: 0.5, y: 3.2, w: 9, h: 1.2, fontSize: 18, color: COLORS.lightGray, fontFace: 'Arial', align: 'center' });
+    { text: 'Location: Nashville, Tennessee', options: { breakLine: true } },
+    { text: 'UEI: QP29PKEBT8F4', options: {} }
+  ], { x: 0.5, y: 3.2, w: 9, h: 1.4, fontSize: 18, color: COLORS.lightGray, fontFace: 'Arial', align: 'center' });
   
   slide.addText('Magnolia Cloud LLC | SDVOSB | Founded 2024', { x: 0.5, y: 4.8, w: 9, h: 0.4, fontSize: 12, color: COLORS.accentSlate, fontFace: 'Arial', align: 'center' });
 

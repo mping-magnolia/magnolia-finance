@@ -1,13 +1,18 @@
 {
-  "name": "scripts",
+  "name": "magnolia-cloud-document-generators",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Scripts to generate Magnolia Cloud marketing materials (PPTX, PDF)",
+  "main": "generate-all.js",
   "scripts": {
+    "all": "node generate-all.js",
+    "presentation": "node generate-presentation.js",
+    "investor-pitch": "node generate-investor-pitch.js",
+    "capability": "node generate-capability-statement.js",
+    "onepagers": "node generate-product-onepagers.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": ["magnolia-cloud", "marketing", "pptx", "pdf", "document-generation"],
+  "author": "Magnolia Cloud LLC <mping@magnoliacloud.net>",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
