@@ -1,0 +1,34 @@
+{
+  "name": "magnolia-finance",
+  "version": "0.1.0",
+  "description": "Finance orchestration agents extending magnolia-orchestration framework",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "cross-env NODE_OPTIONS=\"--max-old-space-size=4096 --expose-gc\" vitest --isolate",
+    "test:watch": "cross-env NODE_OPTIONS=\"--max-old-space-size=4096 --expose-gc\" vitest watch",
+    "test:coverage": "cross-env NODE_OPTIONS=\"--max-old-space-size=4096 --expose-gc\" vitest run --coverage"
+  },
+  "keywords": [
+    "finance",
+    "agents",
+    "orchestration",
+    "magnolia"
+  ],
+  "author": "",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "magnolia-orchestration": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.3",
+    "@vitest/coverage-v8": "^4.0.15",
+    "cross-env": "^10.1.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.15"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+
