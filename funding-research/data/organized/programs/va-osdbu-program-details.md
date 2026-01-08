@@ -22,7 +22,7 @@
 ### Program Details
 
 **Set-Aside**: Service-Disabled Veteran-Owned Small Business  
-**Magnolia Cloud Status**: ✅ ELIGIBLE (Service-Connected Disabled Veteran)
+**Magnolia Cloud Status**:  ELIGIBLE (Service-Connected Disabled Veteran)
 
 **Contract Types**:
 - Supply contracts
@@ -43,9 +43,9 @@
 ### SDVOSB Self-Certification
 
 **SAM.gov Registration**:
-- ✅ SAM.gov registration applied
-- ⚠️ Verify SDVOSB self-certification is included
-- ⚠️ Verify certification is complete and active
+-  SAM.gov registration applied
+-  Verify SDVOSB self-certification is included
+-  Verify certification is complete and active
 
 **Verification Checklist**:
 - [ ] SAM.gov registration active
@@ -79,7 +79,7 @@
 ### Where to Find Opportunities
 
 **SAM.gov**:
-- ✅ Already registered
+-  Already registered
 - Search for SDVOSB set-asides
 - Filter by VA contracting office
 
@@ -144,7 +144,7 @@
 ## Application/Registration Process
 
 ### Step 1: SAM.gov Registration
-- ✅ SAM.gov registration applied
+-  SAM.gov registration applied
 - [ ] Verify SDVOSB self-certification complete
 - [ ] Ensure all information current
 - [ ] Verify NAICS codes
@@ -168,19 +168,19 @@
 
 ## Magnolia Cloud Eligibility Assessment
 
-### Qualified: ✅ YES
+### Qualified:  YES
 
 **Veteran Status**:
-- ✅ Service-Connected Disabled Veteran
+-  Service-Connected Disabled Veteran
 
 **Business Status**:
-- ✅ Small business (Magnolia Cloud LLC)
-- ✅ For-profit business
-- ✅ Tennessee location (works for federal contracts)
+-  Small business (Magnolia Cloud LLC)
+-  For-profit business
+-  Tennessee location (works for federal contracts)
 
 **Registration**:
-- ✅ SAM.gov registration applied
-- ⚠️ Verify SDVOSB self-certification complete
+-  SAM.gov registration applied
+-  Verify SDVOSB self-certification complete
 
 **Action Items**:
 - [ ] Verify SDVOSB certification in SAM.gov

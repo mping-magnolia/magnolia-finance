@@ -154,14 +154,14 @@ npm test -- tests/integration
 ## Success Criteria
 
 Phase 1 (Foundation) is complete when:
-- ✅ npm link verified and working
-- ✅ Error hierarchy created (7 error files, all extend AppError)
-- ✅ Configuration constants created (20+ constants, tested)
-- ✅ Test infrastructure set up (utilities, mocks, integration tests)
-- ✅ Integration tests passing (BaseAgent, Memory, Learning, Errors)
-- ✅ TypeScript compilation passing
-- ✅ All tests passing (35+ tests)
-- ✅ Documentation complete
+-  npm link verified and working
+-  Error hierarchy created (7 error files, all extend AppError)
+-  Configuration constants created (20+ constants, tested)
+-  Test infrastructure set up (utilities, mocks, integration tests)
+-  Integration tests passing (BaseAgent, Memory, Learning, Errors)
+-  TypeScript compilation passing
+-  All tests passing (35+ tests)
+-  Documentation complete
 
 ## Links
 

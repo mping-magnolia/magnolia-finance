@@ -12,13 +12,13 @@
 
 #### VP of IT (Internal)
 **Expertise**:
-- ✅ Go programming (expert)
-- ✅ TypeScript/Node.js (expert)
-- ✅ Web development (expert)
-- ✅ AWS infrastructure (experienced)
-- ✅ System architecture (experienced)
-- ⚠️ Design/UI (basic - can use Tailwind CSS)
-- ❌ Professional graphic design (not primary skill)
+-  Go programming (expert)
+-  TypeScript/Node.js (expert)
+-  Web development (expert)
+-  AWS infrastructure (experienced)
+-  System architecture (experienced)
+-  Design/UI (basic - can use Tailwind CSS)
+-  Professional graphic design (not primary skill)
 
 **Availability**:
 - Part-time availability (has full-time job)
@@ -26,40 +26,40 @@
 - Estimated: 10-20 hours/week
 
 **Can Do**:
-- ✅ Website development (backend + frontend)
-- ✅ Infrastructure setup
-- ✅ Content integration
-- ✅ Basic design with Tailwind CSS
-- ✅ Technical implementation
+-  Website development (backend + frontend)
+-  Infrastructure setup
+-  Content integration
+-  Basic design with Tailwind CSS
+-  Technical implementation
 
 **Cannot Do** (or needs help):
-- ⚠️ Professional logo design (can do basic)
-- ⚠️ Complex graphic design (can do basic)
-- ⚠️ Professional presentation design (can do basic)
+-  Professional logo design (can do basic)
+-  Complex graphic design (can do basic)
+-  Professional presentation design (can do basic)
 
 ---
 
 ### Technical Resources
 
 #### Development Tools
-- ✅ Go 1.21+ (available)
-- ✅ Node.js 18+ (available)
-- ✅ Git (available)
-- ✅ Code editor (available)
-- ✅ Terminal/command line (available)
+-  Go 1.21+ (available)
+-  Node.js 18+ (available)
+-  Git (available)
+-  Code editor (available)
+-  Terminal/command line (available)
 
 #### Design Tools
-- ✅ Canva (free tier available)
-- ✅ GIMP (free, can install)
-- ✅ draw.io (free, web-based)
-- ✅ Tailwind CSS (already in stack)
-- ⚠️ Adobe Creative Suite (not available - would need to purchase)
+-  Canva (free tier available)
+-  GIMP (free, can install)
+-  draw.io (free, web-based)
+-  Tailwind CSS (already in stack)
+-  Adobe Creative Suite (not available - would need to purchase)
 
 #### Infrastructure
-- ✅ AWS account (company uses AWS)
-- ✅ Domain: magnoliacloud.net (needs configuration)
-- ✅ Development environment (available)
-- ⚠️ Hosting setup (needs configuration)
+-  AWS account (company uses AWS)
+-  Domain: magnoliacloud.net (needs configuration)
+-  Development environment (available)
+-  Hosting setup (needs configuration)
 
 ---
 
@@ -79,7 +79,7 @@
 - **Total Monthly**: $10-50/month
 - **Total One-Time**: $10-15 (domain)
 
-**Budget Status**: ✅ Sufficient for basic implementation
+**Budget Status**:  Sufficient for basic implementation
 
 ---
 
@@ -98,7 +98,7 @@
 - **Marketing Collateral**: 8-12 hours (2-3 days)
 - **Total**: 58-92 hours (3-5 weeks part-time)
 
-**Timeline Status**: ✅ Realistic with part-time availability
+**Timeline Status**:  Realistic with part-time availability
 
 ---
 
@@ -188,14 +188,14 @@
 
 ## Resource Summary
 
-### Strengths ✅
+### Strengths 
 - Strong technical expertise (VP of IT)
 - Complete content ready
 - Affordable infrastructure costs
 - Flexible timeline
 - Free design tools available
 
-### Limitations ⚠️
+### Limitations 
 - Limited design expertise (can do basic)
 - Part-time availability (10-20 hours/week)
 - No professional design tools (using free)

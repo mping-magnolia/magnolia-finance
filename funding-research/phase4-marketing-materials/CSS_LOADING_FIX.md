@@ -44,5 +44,5 @@ After restarting:
 
 ---
 
-**Status**: ✅ Fix applied - requires server restart
+**Status**:  Fix applied - requires server restart
 

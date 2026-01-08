@@ -46,5 +46,5 @@ The CSRF middleware was running on ALL requests, including static file requests.
 
 ---
 
-**Status**: ✅ Fix applied - requires server restart
+**Status**:  Fix applied - requires server restart
 

@@ -256,20 +256,20 @@ Using Tailwind CSS spacing scale (4px base unit):
 ## Usage Guidelines
 
 ### Do's
-- ✅ Use consistent spacing and typography
-- ✅ Maintain brand colors throughout
-- ✅ Keep designs clean and uncluttered
-- ✅ Ensure sufficient contrast
-- ✅ Test on multiple devices
-- ✅ Follow responsive design principles
+-  Use consistent spacing and typography
+-  Maintain brand colors throughout
+-  Keep designs clean and uncluttered
+-  Ensure sufficient contrast
+-  Test on multiple devices
+-  Follow responsive design principles
 
 ### Don'ts
-- ❌ Mix multiple color schemes
-- ❌ Use too many fonts
-- ❌ Overcrowd layouts
-- ❌ Ignore accessibility
-- ❌ Use low-contrast text
-- ❌ Neglect mobile experience
+-  Mix multiple color schemes
+-  Use too many fonts
+-  Overcrowd layouts
+-  Ignore accessibility
+-  Use low-contrast text
+-  Neglect mobile experience
 
 ---
 

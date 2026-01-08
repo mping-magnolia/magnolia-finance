@@ -27,16 +27,16 @@
 
 ## Public Visibility Decision
 
-### Option 1: Make Entity Publicly Visible ✅ RECOMMENDED
+### Option 1: Make Entity Publicly Visible  RECOMMENDED
 
 **Checkbox**: "Yes, make my entity visible in SAM.gov's public search" - **CHECK THIS**
 
 **Benefits**:
-- ✅ Other businesses can find you for partnerships
-- ✅ State and local governments can find you for contracts
-- ✅ Required for certain certifications (HUBZone, 8(a))
-- ✅ Better for business opportunities
-- ✅ More visibility for potential contracts
+-  Other businesses can find you for partnerships
+-  State and local governments can find you for contracts
+-  Required for certain certifications (HUBZone, 8(a))
+-  Better for business opportunities
+-  More visibility for potential contracts
 
 **Visibility Includes**:
 - Legal business name
@@ -53,11 +53,11 @@
 **Checkbox**: Leave **UNCHECKED**
 
 **Restrictions**:
-- ❌ Not visible in SAM.gov public search
-- ❌ Other businesses can't find you easily
-- ❌ State/local governments can't find you easily
-- ❌ May prevent certain certifications (HUBZone, 8(a))
-- ⚠️ Limits business opportunities
+-  Not visible in SAM.gov public search
+-  Other businesses can't find you easily
+-  State/local governments can't find you easily
+-  May prevent certain certifications (HUBZone, 8(a))
+-  Limits business opportunities
 
 **Who Can Still See**:
 - You
@@ -66,7 +66,7 @@
 
 ---
 
-## Recommendation: Make It Public ✅
+## Recommendation: Make It Public 
 
 **For Your Situation**:
 - You want federal contracts (SDVOSB eligible)
@@ -74,7 +74,7 @@
 - You want business partnerships
 - Better visibility = more opportunities
 
-**Action**: ✅ **CHECK the box** to make entity publicly visible
+**Action**:  **CHECK the box** to make entity publicly visible
 
 ---
 
@@ -83,13 +83,13 @@
 ### Step 1: Review Entity Information
 
 **Verify**:
-- ✅ Entity Name: MAGNOLIA CLOUD LLC
-- ✅ Address: 229 WHEELER AVE, NASHVILLE, TN 37211-3271, USA
-- ✅ Doing Business As: Leave blank or add if you have a DBA
+-  Entity Name: MAGNOLIA CLOUD LLC
+-  Address: 229 WHEELER AVE, NASHVILLE, TN 37211-3271, USA
+-  Doing Business As: Leave blank or add if you have a DBA
 
 ### Step 2: Public Visibility Decision
 
-**Recommendation**: ✅ **CHECK the box**
+**Recommendation**:  **CHECK the box**
 - "Yes, make my entity visible in SAM.gov's public search"
 
 **Why**: Better for business opportunities and required for some certifications
@@ -210,22 +210,22 @@
 
 ### Action Items
 
-1. ✅ **Verify Entity Information**:
+1.  **Verify Entity Information**:
    - Name: MAGNOLIA CLOUD LLC
    - Address: 229 WHEELER AVE, NASHVILLE, TN 37211-3271
    - DBA: Leave blank (unless you have one)
 
-2. ✅ **Make Public Visibility Decision**:
-   - ✅ **RECOMMENDED**: Check the box for public visibility
+2.  **Make Public Visibility Decision**:
+   -  **RECOMMENDED**: Check the box for public visibility
    - Better for business opportunities
    - Required for some certifications
 
-3. ✅ **Submit Request**:
+3.  **Submit Request**:
    - Click "Submit" button
    - Wait for confirmation
    - UEI will be assigned
 
-4. ✅ **Document UEI**:
+4.  **Document UEI**:
    - Note the UEI when it appears
    - Save it for future reference
    - Update documentation
@@ -263,21 +263,21 @@
 
 ## Recommendation Summary
 
-### ✅ Do This:
+###  Do This:
 
 1. **Use Entity**: MAGNOLIA CLOUD LLC (229 WHEELER AVE, NASHVILLE, TN 37211-3271)
-2. **Public Visibility**: ✅ **CHECK the box** (recommended)
+2. **Public Visibility**:  **CHECK the box** (recommended)
 3. **DBA**: Leave blank (unless you have one)
 4. **Submit**: Click "Submit" to request UEI
 5. **Document**: Note the UEI when assigned
 6. **Continue**: Complete registration after UEI assigned
 
-### ❌ Don't Do This:
+###  Don't Do This:
 
-- ❌ Don't submit both entities
-- ❌ Don't leave registration incomplete
-- ❌ Don't forget to document the UEI
-- ❌ Don't skip SDVOSB certification application
+-  Don't submit both entities
+-  Don't leave registration incomplete
+-  Don't forget to document the UEI
+-  Don't skip SDVOSB certification application
 
 ---
 

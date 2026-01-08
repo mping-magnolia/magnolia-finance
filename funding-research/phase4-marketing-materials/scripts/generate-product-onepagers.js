@@ -455,11 +455,11 @@ async function generateAllPDFs() {
     });
     
     await page.close();
-    console.log(`  ✅ Created: ${safeName}-OnePager.pdf`);
+    console.log(`   Created: ${safeName}-OnePager.pdf`);
   }
   
   await browser.close();
-  console.log(`\n✅ All ${products.length} product one-pagers generated in: ${outputDir}`);
+  console.log(`\n All ${products.length} product one-pagers generated in: ${outputDir}`);
 }
 
 generateAllPDFs().catch(console.error);

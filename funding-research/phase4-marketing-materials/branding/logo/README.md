@@ -2,7 +2,7 @@
 
 **Version**: 1.0 (Text-Based)  
 **Created**: 2026-01-08  
-**Status**: ✅ Initial Version Complete
+**Status**:  Initial Version Complete
 
 ---
 
@@ -39,15 +39,15 @@
 - Print: Minimum height 0.5 inch
 
 ### Backgrounds
-- ✅ Use primary logo on white/light backgrounds
-- ✅ Use white logo on dark/colored backgrounds
-- ❌ Avoid busy backgrounds with low contrast
+-  Use primary logo on white/light backgrounds
+-  Use white logo on dark/colored backgrounds
+-  Avoid busy backgrounds with low contrast
 
 ### Prohibited Uses
-- ❌ Do not stretch or distort
-- ❌ Do not change colors
-- ❌ Do not add effects (shadows, bevels)
-- ❌ Do not rotate
+-  Do not stretch or distort
+-  Do not change colors
+-  Do not add effects (shadows, bevels)
+-  Do not rotate
 
 ---
 

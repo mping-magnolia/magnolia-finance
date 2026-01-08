@@ -269,16 +269,16 @@
 
 ### Do Not
 
-- ❌ Try to register both entities fully
-- ❌ Complete registration on both simultaneously
-- ❌ Create more confusion by working on both
+-  Try to register both entities fully
+-  Complete registration on both simultaneously
+-  Create more confusion by working on both
 
 ### Do
 
-- ✅ Choose one entity to work with
-- ✅ Complete registration on chosen entity
-- ✅ Document the chosen entity
-- ✅ Contact support if unclear which to use
+-  Choose one entity to work with
+-  Complete registration on chosen entity
+-  Document the chosen entity
+-  Contact support if unclear which to use
 
 ---
 

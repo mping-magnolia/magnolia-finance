@@ -9,17 +9,17 @@
 
 ```
 funding-research/data/
-├── downloaded/           # Raw downloaded files, PDFs, web pages
-│   ├── fund-tennessee/
-│   ├── sba/
-│   ├── va-osdbu/
-│   └── other/
-├── organized/           # Processed and organized information
-│   ├── programs/       # Program details by organization
-│   ├── contacts/       # Contact information
-│   ├── deadlines/      # Deadline tracking
-│   └── requirements/   # Application requirements
-└── DATA_ORGANIZATION_SYSTEM.md (this file)
+ downloaded/           # Raw downloaded files, PDFs, web pages
+�    fund-tennessee/
+�    sba/
+�    va-osdbu/
+�    other/
+ organized/           # Processed and organized information
+�    programs/       # Program details by organization
+�    contacts/       # Contact information
+�    deadlines/      # Deadline tracking
+�    requirements/   # Application requirements
+ DATA_ORGANIZATION_SYSTEM.md (this file)
 ```
 
 ---

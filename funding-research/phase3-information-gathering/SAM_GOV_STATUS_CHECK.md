@@ -8,7 +8,7 @@
 
 ## Possible Scenarios
 
-### Scenario 1: Entity Already Validated ✅
+### Scenario 1: Entity Already Validated 
 
 **If the entity was validated** (ticket was from October 2025):
 - Entity may already have Unique Entity ID (UEI)
@@ -85,17 +85,17 @@
 
 ## What to Look For Based on Status
 
-### If Status Shows "Active" or "Registered" ✅
+### If Status Shows "Active" or "Registered" 
 
 **Good News**: Entity is validated and has UEI
 
 **Next Steps**:
-1. ✅ Document the Unique Entity ID (UEI)
-2. ✅ Check if full registration is complete
-3. ✅ Download registration confirmation
-4. ✅ Check SDVOSB certification status
-5. ✅ Apply for SDVOSB if not yet certified
-6. ✅ Download any available documents
+1.  Document the Unique Entity ID (UEI)
+2.  Check if full registration is complete
+3.  Download registration confirmation
+4.  Check SDVOSB certification status
+5.  Apply for SDVOSB if not yet certified
+6.  Download any available documents
 
 ### If Status Shows "Pending" or "Incomplete"
 
@@ -143,7 +143,7 @@
 
 ## Next Actions Based on Current Status
 
-### If Entity is Already Validated ✅
+### If Entity is Already Validated 
 
 **Priority 1**: Document Current Status
 - [ ] Capture Unique Entity ID (UEI)

@@ -5,7 +5,7 @@
 
 ---
 
-## Edison Registration ✅
+## Edison Registration 
 
 **Status**: Active  
 **Registration ID**: 0000062035  
@@ -22,7 +22,7 @@
 
 ---
 
-## SAM.gov Registration ⚠️
+## SAM.gov Registration 
 
 **Status**: Entity Created - Pending Validation  
 **Support Ticket**: INC-GSAFSD20399439 (October 20, 2025)  
@@ -61,11 +61,11 @@
 ## Impact on Phase 3
 
 **Documents We Have** (Can proceed without SAM.gov):
-- ✅ Business formation documents
-- ✅ EIN letter
-- ✅ Veteran documents (DD-214, VA letters)
-- ✅ Tax returns
-- ✅ Legal documents
+-  Business formation documents
+-  EIN letter
+-  Veteran documents (DD-214, VA letters)
+-  Tax returns
+-  Legal documents
 
 **Documents We Need** (Waiting on SAM.gov):
 - [ ] SAM.gov registration confirmation

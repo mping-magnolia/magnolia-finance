@@ -1,7 +1,7 @@
 # CSS Loading Issue - Diagnosis
 
 **Date**: 2026-01-07  
-**Status**: 🔍 **INVESTIGATING** - CSS file serves correctly, browser not requesting it
+**Status**:  **INVESTIGATING** - CSS file serves correctly, browser not requesting it
 
 ---
 
@@ -15,7 +15,7 @@
 
 ## Verification Results
 
-### ✅ Server Serving CSS Correctly
+###  Server Serving CSS Correctly
 
 ```bash
 $ curl -I http://localhost:8080/static/css/output.css
@@ -25,14 +25,14 @@ Content-Length: 16366
 Cache-Control: public, max-age=31536000, immutable
 ```
 
-### ✅ HTML Contains CSS Link Tag
+###  HTML Contains CSS Link Tag
 
 ```bash
 $ curl -s http://localhost:8080/ | grep stylesheet
 <link rel="stylesheet" href="/static/css/output.css">
 ```
 
-### ❌ Browser Not Requesting CSS
+###  Browser Not Requesting CSS
 
 **User Report**: "nothing in the network tab"
 
@@ -87,5 +87,5 @@ After restarting the server, verify:
 
 ---
 
-**Status**: ✅ Router fix applied, awaiting user verification
+**Status**:  Router fix applied, awaiting user verification
 

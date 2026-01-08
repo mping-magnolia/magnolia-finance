@@ -73,9 +73,9 @@
 
 ### Day 1-2: Initial Contacts
 
-1. **Fund Tennessee Eligibility Quiz** - ✅ Above (Action 1)
-2. **SAM.gov SDVOSB Verification** - ✅ Above (Action 2)
-3. **TSBDC Contact** - ✅ Above (Action 3)
+1. **Fund Tennessee Eligibility Quiz** -  Above (Action 1)
+2. **SAM.gov SDVOSB Verification** -  Above (Action 2)
+3. **TSBDC Contact** -  Above (Action 3)
 
 ### Day 3-4: Application Preparation
 

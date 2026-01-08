@@ -16,7 +16,7 @@
 
 ### Fund Tennessee - COMPLETE
 
-**Status**: ✅ FULLY DOCUMENTED
+**Status**:  FULLY DOCUMENTED
 
 **Documents Created**:
 - [x] `programs/fund-tennessee-program-details.md` - Complete program information
@@ -76,12 +76,12 @@
 ### Structure
 ```
 data/
-├── downloaded/        # Raw files (PDFs, HTML)
-├── organized/
-│   ├── programs/     # Program details
-│   ├── contacts/     # Contact information
-│   ├── deadlines/    # Deadline tracking
-│   └── requirements/ # Eligibility requirements
+ downloaded/        # Raw files (PDFs, HTML)
+ organized/
+�    programs/     # Program details
+�    contacts/     # Contact information
+�    deadlines/    # Deadline tracking
+�    requirements/ # Eligibility requirements
 ```
 
 ### File Naming

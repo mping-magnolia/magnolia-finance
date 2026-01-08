@@ -55,11 +55,11 @@
 - Owner must have good credit
 - Demonstrated ability to repay
 - Personal guarantee typically required
-- Veteran status: Preference given (Magnolia Cloud: ✅ QUALIFIED)
+- Veteran status: Preference given (Magnolia Cloud:  QUALIFIED)
 
 ### Location Requirements
 - Business must operate in area served by intermediary lender
-- Nashville, TN: ✅ QUALIFIED (within Tennessee)
+- Nashville, TN:  QUALIFIED (within Tennessee)
 
 ---
 
@@ -96,7 +96,7 @@
 - [ ] Business plan
 - [ ] Business license
 - [ ] Articles of Organization/Incorporation
-- [ ] EIN (39-3450584) ✅
+- [ ] EIN (39-3450584) 
 - [ ] Business financial statements (if existing)
 - [ ] Business tax returns (2-3 years if applicable)
 
@@ -110,7 +110,7 @@
 - [ ] Use of funds plan
 - [ ] Business projections
 - [ ] Collateral documentation (if required)
-- [ ] Veteran status documentation (DD-214) ✅
+- [ ] Veteran status documentation (DD-214) 
 
 ---
 
@@ -133,21 +133,21 @@
 
 ## Magnolia Cloud Eligibility Assessment
 
-### Qualified: ✅ YES
+### Qualified:  YES
 
 **Business Status**:
-- ✅ Small business (Magnolia Cloud LLC)
-- ✅ For-profit (LLC)
-- ✅ Tennessee location (Nashville)
+-  Small business (Magnolia Cloud LLC)
+-  For-profit (LLC)
+-  Tennessee location (Nashville)
 
 **Owner Status**:
-- ✅ Veteran preference (Service-Disabled Veteran)
-- ✅ Good credit (assumed - verify)
-- ✅ Demonstrated ability to repay (VP of IT background)
+-  Veteran preference (Service-Disabled Veteran)
+-  Good credit (assumed - verify)
+-  Demonstrated ability to repay (VP of IT background)
 
 **Business Needs**:
-- ⚠️ Funding need (approximately $1k assets, bills to pay)
-- ⚠️ May qualify for "cannot obtain credit elsewhere" requirement
+-  Funding need (approximately $1k assets, bills to pay)
+-  May qualify for "cannot obtain credit elsewhere" requirement
 
 **Action Items**:
 - [ ] Verify credit status

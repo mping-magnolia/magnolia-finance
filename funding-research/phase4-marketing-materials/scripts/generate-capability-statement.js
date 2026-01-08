@@ -258,9 +258,9 @@ function generateCapabilityStatementHTML() {
           <div class="section-title">Registrations</div>
           <div class="section-content">
             <ul>
-              <li>✓ SAM.gov Registered</li>
-              <li>✓ Edison (Tennessee) Registered</li>
-              <li>✓ SDVOSB Eligible</li>
+              <li> SAM.gov Registered</li>
+              <li> Edison (Tennessee) Registered</li>
+              <li> SDVOSB Eligible</li>
             </ul>
           </div>
         </div>
@@ -464,7 +464,7 @@ async function generatePDF() {
   });
   
   await browser.close();
-  console.log(`✅ PDF created: ${outputPath}`);
+  console.log(` PDF created: ${outputPath}`);
 }
 
 generatePDF().catch(console.error);

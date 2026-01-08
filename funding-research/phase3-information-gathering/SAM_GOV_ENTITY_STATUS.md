@@ -115,12 +115,12 @@
 
 ### Immediate Actions
 
-1. ✅ **Get Unique Entity ID (UEI)**
+1.  **Get Unique Entity ID (UEI)**
    - Complete the steps above
    - UEI will be assigned and saved in Workspace
    - Document the UEI for future reference
 
-2. ✅ **Continue Registration** (if applying for contracts/assistance)
+2.  **Continue Registration** (if applying for contracts/assistance)
    - Complete entity registration
    - Add business information
    - Add certifications (SDVOSB, Small Business, etc.)
@@ -145,17 +145,17 @@
 
 ### For Entity Registration
 
-- ✅ LLC Articles of Organization (you have this)
-- ✅ EIN Letter (you have this - EIN: 39-3450584)
-- ✅ Business License (you have this)
-- ✅ Operating Agreement (you have this)
+-  LLC Articles of Organization (you have this)
+-  EIN Letter (you have this - EIN: 39-3450584)
+-  Business License (you have this)
+-  Operating Agreement (you have this)
 
 ### For SDVOSB Certification
 
-- ✅ DD-214 (you have this)
-- ✅ VA Disability Rating Letter (you have this)
-- ✅ VA Benefit Verification Letter (you have this)
-- ✅ Business ownership documents (you have these)
+-  DD-214 (you have this)
+-  VA Disability Rating Letter (you have this)
+-  VA Benefit Verification Letter (you have this)
+-  Business ownership documents (you have these)
 
 ---
 

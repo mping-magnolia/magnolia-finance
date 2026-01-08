@@ -7,7 +7,7 @@
 
 ---
 
-## Registration Confirmation ✅
+## Registration Confirmation 
 
 **Business Name**: MAGNOLIA CLOUD LLC  
 **Edison Access ID**: TN@MAGNOLIACLOUD  
@@ -37,7 +37,7 @@
 - Forgot Password Email should be set up
 
 **Action Required**:
-- ✅ Registration confirmed (via email)
+-  Registration confirmed (via email)
 - [ ] User to change password (security)
 - [ ] Set up Forgot Password Email
 
@@ -129,8 +129,8 @@ Since Edison site has limited functionality and no direct downloads available, w
 
 ### Immediate
 
-1. ✅ **Document Registration** (this document)
-2. ✅ **Update Checklist** - Mark Edison registration as confirmed
+1.  **Document Registration** (this document)
+2.  **Update Checklist** - Mark Edison registration as confirmed
 3. [ ] **Create Email Printouts** - Save registration emails as PDFs
 4. [ ] **Verify Profile Information** - Check UNSPSC codes on Edison site
 

@@ -121,19 +121,19 @@
 ### Certifications & Registrations
 
 **Federal**:
-- ✅ **SAM.gov**: Unique Entity ID (UEI) QP29PKEBT8F4
-- ⏳ **SDVOSB**: Eligible/In Process
-- ✅ **EIN**: 39-3450584
+-  **SAM.gov**: Unique Entity ID (UEI) QP29PKEBT8F4
+-  **SDVOSB**: Eligible/In Process
+-  **EIN**: 39-3450584
 
 **State**:
-- ✅ **Edison Registration**: ID 0000062035 (Tennessee)
-- ✅ **Business License**: Tennessee
-- ✅ **Business Insurance**: Active
+-  **Edison Registration**: ID 0000062035 (Tennessee)
+-  **Business License**: Tennessee
+-  **Business Insurance**: Active
 
 **Business**:
-- ✅ **LLC**: Tennessee incorporation
-- ✅ **Business Insurance**: Business Owners Policy active
-- ✅ **Banking**: Business account active
+-  **LLC**: Tennessee incorporation
+-  **Business Insurance**: Business Owners Policy active
+-  **Banking**: Business account active
 
 ---
 

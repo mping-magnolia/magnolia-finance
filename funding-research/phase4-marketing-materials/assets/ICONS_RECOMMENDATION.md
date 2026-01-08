@@ -10,13 +10,13 @@
 Rather than creating custom icons from scratch, I recommend using [Heroicons](https://heroicons.com/) - a free, MIT-licensed icon set from the makers of Tailwind CSS.
 
 **Why Heroicons**:
-- ✅ Free and MIT licensed
-- ✅ Designed to work with Tailwind CSS
-- ✅ Professional quality
-- ✅ Consistent style
-- ✅ Available in outline and solid variants
-- ✅ SVG format (scalable)
-- ✅ 300+ icons available
+-  Free and MIT licensed
+-  Designed to work with Tailwind CSS
+-  Professional quality
+-  Consistent style
+-  Available in outline and solid variants
+-  SVG format (scalable)
+-  300+ icons available
 
 ---
 
@@ -118,16 +118,16 @@ For feature sections on the website, consider these Heroicons:
 
 | Feature | Icon | Heroicon Name |
 |---------|------|---------------|
-| Performance | ⚡ | `bolt` |
-| Security | 🛡️ | `shield-check` |
-| AI/Automation | ✨ | `sparkles` |
-| Scalability | 📈 | `arrow-trending-up` |
-| Integration | 🔗 | `link` |
-| Cloud | ☁️ | `cloud` |
-| Code | 💻 | `code-bracket` |
-| Support | 💬 | `chat-bubble-left-right` |
-| Documentation | 📄 | `document-text` |
-| Settings | ⚙️ | `cog-6-tooth` |
+| Performance |  | `bolt` |
+| Security |  | `shield-check` |
+| AI/Automation |  | `sparkles` |
+| Scalability |  | `arrow-trending-up` |
+| Integration |  | `link` |
+| Cloud |  | `cloud` |
+| Code |  | `code-bracket` |
+| Support |  | `chat-bubble-left-right` |
+| Documentation |  | `document-text` |
+| Settings |  | `cog-6-tooth` |
 
 ---
 

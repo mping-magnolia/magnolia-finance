@@ -9,15 +9,15 @@
 
 ### Location Requirement
 - **Required**: Tennessee-based business
-- **Magnolia Cloud Status**: ✅ QUALIFIED (Nashville, TN)
+- **Magnolia Cloud Status**:  QUALIFIED (Nashville, TN)
 
 ### Business Type
 - **Required**: Small business or entrepreneur
-- **Magnolia Cloud Status**: ✅ QUALIFIED (LLC, established business)
+- **Magnolia Cloud Status**:  QUALIFIED (LLC, established business)
 
 ### Coverage
 - **Available**: All 95 Tennessee counties
-- **Magnolia Cloud Status**: ✅ QUALIFIED (Nashville in Davidson County)
+- **Magnolia Cloud Status**:  QUALIFIED (Nashville in Davidson County)
 
 ---
 
@@ -26,10 +26,10 @@
 ### Eligibility Criteria
 
 **Location**: 
-- ✅ Tennessee business (Magnolia Cloud: Nashville, TN)
+-  Tennessee business (Magnolia Cloud: Nashville, TN)
 
 **Business Status**:
-- ✅ New or existing small business (Magnolia Cloud: Existing)
+-  New or existing small business (Magnolia Cloud: Existing)
 
 **Focus**:
 - Under-resourced communities (verify if Nashville qualifies)
@@ -44,10 +44,10 @@
 
 ### Magnolia Cloud Eligibility Assessment
 
-**Qualified**: ✅ YES
-- Tennessee-based: ✅
-- Small business: ✅
-- Existing business: ✅
+**Qualified**:  YES
+- Tennessee-based: 
+- Small business: 
+- Existing business: 
 
 **To Verify**:
 - [ ] Under-resourced community status (if required)
@@ -62,7 +62,7 @@
 ### Eligibility Criteria
 
 **Location**:
-- ✅ Tennessee-based business (Magnolia Cloud: Nashville, TN)
+-  Tennessee-based business (Magnolia Cloud: Nashville, TN)
 
 **Stage Requirements**:
 - Pre-Seed stage
@@ -76,10 +76,10 @@
 
 ### Magnolia Cloud Eligibility Assessment
 
-**Qualified**: ⚠️ NEEDS VERIFICATION
-- Tennessee-based: ✅
-- Early-stage startup: ⚠️ (Established business - may not qualify)
-- Funding stage: ⚠️ (Need to determine current stage)
+**Qualified**:  NEEDS VERIFICATION
+- Tennessee-based: 
+- Early-stage startup:  (Established business - may not qualify)
+- Funding stage:  (Need to determine current stage)
 
 **Questions to Answer**:
 - [ ] Is Magnolia Cloud considered "early-stage"?
@@ -96,7 +96,7 @@
 ### Eligibility Criteria
 
 **Location**:
-- ✅ Tennessee business (Magnolia Cloud: Nashville, TN)
+-  Tennessee business (Magnolia Cloud: Nashville, TN)
 
 **Purpose**:
 - Help businesses become capital-ready
@@ -108,12 +108,12 @@
 
 ### Magnolia Cloud Eligibility Assessment
 
-**Qualified**: ✅ YES
-- Tennessee-based: ✅
-- Seeking capital readiness: ✅
-- Business in need of technical assistance: ✅
+**Qualified**:  YES
+- Tennessee-based: 
+- Seeking capital readiness: 
+- Business in need of technical assistance: 
 
-**Best Fit**: ✅ AssistTN is the best starting point for Magnolia Cloud
+**Best Fit**:  AssistTN is the best starting point for Magnolia Cloud
 
 ---
 
@@ -137,22 +137,22 @@
 
 ### Definitely Qualified
 
-1. **AssistTN**: ✅ QUALIFIED
-   - Tennessee-based: ✅
-   - Need technical assistance: ✅
-   - Capital readiness preparation: ✅
+1. **AssistTN**:  QUALIFIED
+   - Tennessee-based: 
+   - Need technical assistance: 
+   - Capital readiness preparation: 
 
-2. **LendTN**: ✅ LIKELY QUALIFIED
-   - Tennessee-based: ✅
-   - Small business: ✅
-   - Existing business: ✅
+2. **LendTN**:  LIKELY QUALIFIED
+   - Tennessee-based: 
+   - Small business: 
+   - Existing business: 
    - Need to verify: CDFI lender requirements
 
 ### Needs Verification
 
-3. **InvestTN**: ⚠️ NEEDS CLARIFICATION
-   - Tennessee-based: ✅
-   - Early-stage requirement: ⚠️ (Established business)
+3. **InvestTN**:  NEEDS CLARIFICATION
+   - Tennessee-based: 
+   - Early-stage requirement:  (Established business)
    - Action: Contact Launch Tennessee to clarify
 
 ---

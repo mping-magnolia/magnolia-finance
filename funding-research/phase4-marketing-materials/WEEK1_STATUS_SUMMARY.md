@@ -17,17 +17,17 @@ Week 1 focuses on establishing the foundation for all deliverables:
 
 ## Completed Work
 
-### ✅ Design System Foundation
+###  Design System Foundation
 - **Design System Document**: Complete color palette, typography, spacing, components
 - **Logo Specifications**: Requirements defined, creation steps outlined
 - **Wireframes**: All 6 website pages wireframed
 
-### ✅ Infrastructure Documentation
+###  Infrastructure Documentation
 - **Infrastructure Setup Guide**: Comprehensive step-by-step guide with AWS CLI/SSM/SSH options
 - **AWS Access Guide**: Detailed guide for all three access methods (CLI profiles, SSH, SSM)
 - **Prerequisites Checklist**: Updated with AWS profile verification steps
 
-### ✅ AWS Access Integration
+###  AWS Access Integration
 - **AWS Config Found**: Verified `~/.aws/config` and `~/.aws/credentials` exist
 - **MSS Terraform Config Found**: Located AWS profile usage in `MSS/deploy/terraform/`
 - **Profile Configuration**: Documentation for using AWS CLI profiles
@@ -37,12 +37,12 @@ Week 1 focuses on establishing the foundation for all deliverables:
 
 ## In Progress
 
-### 🔄 Prerequisites Verification
+###  Prerequisites Verification
 - Design system documentation complete
 - AWS access methods documented
 - **Pending**: User verification of AWS access (CLI profile, SSH, or SSM)
 
-### 🔄 Logo Creation
+###  Logo Creation
 - Specifications complete
 - Creation steps defined
 - **Pending**: Actual logo file creation (SVG, PNG, favicon)
@@ -51,11 +51,11 @@ Week 1 focuses on establishing the foundation for all deliverables:
 
 ## Blocked / Pending
 
-### ⏸️ Infrastructure Setup (Blocked by Prerequisites)
+###  Infrastructure Setup (Blocked by Prerequisites)
 - **Blocked By**: AWS access verification
 - **Can Proceed**: After user verifies AWS CLI profile or SSH access
 
-### ⏸️ Website Framework Setup (Blocked by Infrastructure)
+###  Website Framework Setup (Blocked by Infrastructure)
 - **Blocked By**: Infrastructure setup completion
 - **Can Proceed**: After infrastructure is ready
 
@@ -124,11 +124,11 @@ Week 1 focuses on establishing the foundation for all deliverables:
 
 | Task | Estimated | Actual | Status |
 |------|-----------|--------|--------|
-| Design System Docs | 2-3 hours | ~2 hours | ✅ Complete |
-| Infrastructure Docs | 3-4 hours | ~3 hours | ✅ Complete |
-| Logo Creation | 2-4 hours | - | ⏳ Pending |
-| Infrastructure Setup | 6-8 hours | - | ⏸️ Blocked |
-| Framework Setup | 8-10 hours | - | ⏸️ Blocked |
+| Design System Docs | 2-3 hours | ~2 hours |  Complete |
+| Infrastructure Docs | 3-4 hours | ~3 hours |  Complete |
+| Logo Creation | 2-4 hours | - |  Pending |
+| Infrastructure Setup | 6-8 hours | - |  Blocked |
+| Framework Setup | 8-10 hours | - |  Blocked |
 
 **Total Estimated**: 21-29 hours  
 **Completed**: ~5 hours  

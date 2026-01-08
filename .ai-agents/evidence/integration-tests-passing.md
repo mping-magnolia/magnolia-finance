@@ -55,7 +55,7 @@ Integration tests verify actual API functionality for BaseAgent, Memory System, 
 Integration test results:
 ```bash
 $ npm test -- tests/integration
-✓ tests/integration/setup.test.ts (8 tests) 133ms
+ tests/integration/setup.test.ts (8 tests) 133ms
 ```
 
 All tests verify:

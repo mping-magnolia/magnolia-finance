@@ -9,7 +9,7 @@
 ## Prerequisites
 
 ### Before Starting
-- [x] Domain ownership confirmed: magnoliacloud.net ✅
+- [x] Domain ownership confirmed: magnoliacloud.net 
 - [ ] AWS SSH access verified (magnolia key)
 - [ ] AWS-Deploy-Agent project reviewed
 - [ ] MSS repo deployment patterns reviewed

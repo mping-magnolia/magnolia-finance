@@ -13,6 +13,8 @@ This directory contains historical, superseded, or archived files that are no lo
 ### Status Files
 
 - `FINANCE_PROJECT_STATUS.md` (2026-01-07) - Project status audit from initial setup verification
+- `ORGANIZATION_COMPLETE.md` (2026-01-08) - File organization completion report
+- `ORGANIZATION_SUMMARY.md` (2026-01-08) - File organization summary
 
 ### Audit Files
 
@@ -24,4 +26,3 @@ This directory contains historical, superseded, or archived files that are no lo
 - Do not modify archived files
 - Add entries to this index when archiving new files
 - Include date in format: YYYY-MM-DD
-

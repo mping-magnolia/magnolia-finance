@@ -6,7 +6,7 @@
 
 ---
 
-## Request Confirmation Found ✅
+## Request Confirmation Found 
 
 **Email Found**: July 28, 2025  
 **Source**: Revenue TNTAP (tn.gov/revenue)  
@@ -25,7 +25,7 @@
 
 ## Next Steps to Obtain License
 
-### Option 1: Check Email for Follow-up ✅ RECOMMENDED
+### Option 1: Check Email for Follow-up  RECOMMENDED
 
 **Action**: Search email for follow-up email from Revenue TNTAP
 
@@ -41,7 +41,7 @@
 - "Revenue TNTAP"
 - Confirmation code: "95w6yb"
 
-### Option 2: Check TNTAP Website ✅ RECOMMENDED
+### Option 2: Check TNTAP Website  RECOMMENDED
 
 **Action**: Log into TNTAP (Tennessee Taxpayer Access Point)
 

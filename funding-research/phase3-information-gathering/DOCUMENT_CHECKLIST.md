@@ -12,10 +12,10 @@
 |----------|----------|--------|----------|-------|
 | LLC Articles of Organization | Yes | [x] Found | `business-docs/LLC Articles OR Certificate of Organization.pdf` | Copied from Magnolia-Cloud-Business |
 | EIN Letter (IRS) | Yes | [x] Found | `business-docs/EIN Confirmation Letter.pdf` | Copied from Magnolia-Cloud-Business |
-| Business License | Yes | [x] Found | `business-docs/MagnoliaCloud-BusinessLicense.pdf` | ✅ Copied from email download |
-| Operating Agreement | Yes | [x] Found | `business-docs/Operating Agreement.pdf` | ✅ Copied |
-| Business Insurance Certificate | Yes | [x] Found | `business-docs/2025-07-28_Business_Owners_Policy_Documents.pdf` | ✅ Copied - Business Owners Policy |
-| SAM.gov Registration | Yes | [ ] Pending Registration | | **UEI Assigned**: QP29PKEBT8F4 ✅ - Entity validated - Need to complete full registration - See SAM_GOV_UEI_CONFIRMATION.md |
+| Business License | Yes | [x] Found | `business-docs/MagnoliaCloud-BusinessLicense.pdf` |  Copied from email download |
+| Operating Agreement | Yes | [x] Found | `business-docs/Operating Agreement.pdf` |  Copied |
+| Business Insurance Certificate | Yes | [x] Found | `business-docs/2025-07-28_Business_Owners_Policy_Documents.pdf` |  Copied - Business Owners Policy |
+| SAM.gov Registration | Yes | [ ] Pending Registration | | **UEI Assigned**: QP29PKEBT8F4  - Entity validated - Need to complete full registration - See SAM_GOV_UEI_CONFIRMATION.md |
 | Edison Registration | Yes | [x] Confirmed | | **Confirmed via email** (ID: 0000062035, Access ID: TN@MAGNOLIACLOUD) - See EDISON_REGISTRATION_INFO.md |
 | Business Bank Account Verification | Yes | [ ] Pending | | User has access to statements |
 | Company Logo | Recommended | [ ] Pending | | Defer until Phase 4 |
@@ -28,7 +28,7 @@
 | Document | Required | Status | Location | Notes |
 |----------|----------|--------|----------|-------|
 | Business Tax Return (Sales Tax) | If available | [x] Found | `financial-docs/254836BTX2025-07-29.pdf` | Sales tax (filed as 0) |
-| Business Bank Statements (6-12 months) | Yes | [x] Found | `financial-docs/EStatement-*.pdf` | ✅ 6 statements (July-Dec 2025) copied |
+| Business Bank Statements (6-12 months) | Yes | [x] Found | `financial-docs/EStatement-*.pdf` |  6 statements (July-Dec 2025) copied |
 | Personal Tax Returns (2-3 years) | Yes | [ ] Not Available | | **User has not filed in years** - See PERSONAL_TAX_RETURNS_NOTES.md |
 | Profit & Loss Statement | Yes | [ ] Pending | | May need to create |
 | Balance Sheet | Yes | [ ] Pending | | May need to create |
@@ -43,10 +43,10 @@
 
 | Document | Required | Status | Location | Notes |
 |----------|----------|--------|----------|-------|
-| DD-214 | Yes | [x] Found | `veteran-docs/MattPing_DD214.jpg` | ✅ Copied - Critical for SDVOSB |
-| VA Disability Rating Letter | Yes | [x] Found | `veteran-docs/ClaimLetter-2020-12-16.pdf` | ✅ Copied - Service-connected |
-| VA Benefit Verification Letter | Recommended | [x] Found | `veteran-docs/Download Benefit Summary and Service Verification Letter.pdf` | ✅ Copied |
-| Civil Service Preference Letter | Recommended | [x] Found | `veteran-docs/Civil Service Preference Letter.pdf` | ✅ Copied |
+| DD-214 | Yes | [x] Found | `veteran-docs/MattPing_DD214.jpg` |  Copied - Critical for SDVOSB |
+| VA Disability Rating Letter | Yes | [x] Found | `veteran-docs/ClaimLetter-2020-12-16.pdf` |  Copied - Service-connected |
+| VA Benefit Verification Letter | Recommended | [x] Found | `veteran-docs/Download Benefit Summary and Service Verification Letter.pdf` |  Copied |
+| Civil Service Preference Letter | Recommended | [x] Found | `veteran-docs/Civil Service Preference Letter.pdf` |  Copied |
 | SDVOSB Certification | When obtained | [ ] Pending | | **UEI obtained** (QP29PKEBT8F4) - Need to complete registration first, then apply for SDVOSB |
 | Military Service Records | Optional | [x] Complete | Included in VA documents | |
 

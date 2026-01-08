@@ -87,11 +87,11 @@
 - Avoid: Busy backgrounds, low contrast
 
 ### Prohibited
-- ❌ Do not stretch or distort
-- ❌ Do not change colors arbitrarily
-- ❌ Do not add effects (drop shadows, bevels, etc.)
-- ❌ Do not rotate logo
-- ❌ Do not use low-resolution versions
+-  Do not stretch or distort
+-  Do not change colors arbitrarily
+-  Do not add effects (drop shadows, bevels, etc.)
+-  Do not rotate logo
+-  Do not use low-resolution versions
 
 ---
 

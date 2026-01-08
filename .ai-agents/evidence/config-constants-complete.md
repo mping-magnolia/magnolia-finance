@@ -76,7 +76,7 @@ Unit tests created:
 Test results:
 ```bash
 $ npm test -- tests/unit/config
-✓ tests/unit/config/constants.test.ts (15 tests)
+ tests/unit/config/constants.test.ts (15 tests)
 ```
 
 All tests verify:

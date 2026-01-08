@@ -273,7 +273,7 @@ function createPresentation() {
   
   pptx.writeFile({ fileName: outputPath })
     .then(fileName => {
-      console.log(`✅ Presentation created: ${fileName}`);
+      console.log(` Presentation created: ${fileName}`);
     })
     .catch(err => {
       console.error('Error creating presentation:', err);

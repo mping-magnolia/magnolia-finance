@@ -1653,7 +1653,7 @@ Magnolia Cloud seeks **$985,000 in funding over three years** to complete produc
 | Operations | $12,750 | $37,500 | $97,500 | $147,750 | 15% |
 | **Total** | **$85,000** | **$250,000** | **$650,000** | **$985,000** | **100%** |
 
-**Verification**: All phases maintain 60/25/15 allocation, all totals sum to $985,000 ✓
+**Verification**: All phases maintain 60/25/15 allocation, all totals sum to $985,000 
 
 ### Funding Sources
 

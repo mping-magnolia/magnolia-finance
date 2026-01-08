@@ -53,7 +53,7 @@
 ### Location Requirements
 - **Underserved Community**: Defined by SBA
 - May include: Low-to-moderate income areas, rural areas, HUBZones
-- Nashville eligibility: ⚠️ NEEDS VERIFICATION
+- Nashville eligibility: NEEDS VERIFICATION
 
 ### Owner Requirements
 - Good credit
@@ -71,7 +71,7 @@
 - HUBZones
 - Areas with limited credit access
 
-**Nashville Status**: ⚠️ NEEDS VERIFICATION
+**Nashville Status**: NEEDS VERIFICATION
 - [ ] Verify if Nashville qualifies as underserved community
 - [ ] Check specific area requirements
 - [ ] Contact SBA for clarification
@@ -146,10 +146,10 @@
 
 ## Magnolia Cloud Eligibility Assessment
 
-### Qualified: ⚠️ NEEDS VERIFICATION
+### Qualified: NEEDS VERIFICATION
 
 **Business Status**:
-- ✅ Small business
+- Small business
 - ✅ For-profit
 - ✅ Tennessee location
 
