@@ -103,7 +103,7 @@ CERTIFICATIONS & REGISTRATIONS
 ================================================================================
 
 Federal:
-- SAM.gov: Unique Entity ID assigned
+- SAM.gov: UEI QP29PKEBT8F4 (Registration Complete)
 - SDVOSB: Eligible/In Process
 - EIN: 39-3450584
 
@@ -166,7 +166,7 @@ Email: mping@magnoliacloud.net
 Location: Nashville, Tennessee
 
 For Federal Contracts:
-- SAM.gov UEI: Assigned
+- SAM.gov UEI: QP29PKEBT8F4
 - SDVOSB Status: Eligible/In Process
 - Capability Statement: Available upon request
 

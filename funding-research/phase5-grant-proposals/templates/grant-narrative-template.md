@@ -67,14 +67,14 @@ The owner is a Service-Connected Disabled Veteran, making Magnolia Cloud eligibl
 
 Magnolia Cloud offers an integrated ecosystem of 8 technology products designed to serve small and medium-sized businesses:
 
-1. **Magnolia Orchestration** - Multi-agent AI orchestration platform
-2. **DropSentry** - Cybersecurity threat detection and response
-3. **Magnolia Hosting** - Self-hosted web hosting and infrastructure
-4. **Magnolia Mail** - Secure business email solutions
-5. **Magnolia CRM** - Customer relationship management
-6. **Magnolia HR** - Human resources and payroll management
-7. **Magnolia Website Builder** - Professional website creation tools
-8. **Magnolia Cloud Platform** - Unified cloud management dashboard
+1. **magnolia-orchestration** - Multi-agent AI orchestration platform with self-improving capabilities
+2. **MSS (Magnolia Secure Server)** - Go-based enterprise firewall and intrusion prevention system
+3. **MSS-AI** - AI-powered security operations and threat detection
+4. **MAH (Magnolia Auto Host)** - Complete hosting stack replacement and control panel
+5. **Magnolia-Marketing** - AI-powered marketing orchestration and automation
+6. **Magnolia-Finance** - Funding preparation and financial planning platform
+7. **mss-suite** - Unified installer for Magnolia security products
+8. **Planner** - Distributed planning and project coordination tool
 
 **Competitive Advantages**:
 - Modern technology stack (Go, HTMX, Tailwind, templ)

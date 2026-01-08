@@ -124,7 +124,7 @@
 ### Certifications & Registrations
 
 **Federal**:
--  **SAM.gov**: Unique Entity ID (UEI) QP29PKEBT8F4
+-  **SAM.gov**: UEI QP29PKEBT8F4 (Registration Complete)
 -  **SDVOSB**: Eligible/In Process
 -  **EIN**: 39-3450584
 

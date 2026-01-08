@@ -1,11 +1,11 @@
 # Registration Status Notes
 
-**Date**: 2026-01-07  
+**Date**: 2026-01-08 (Updated)  
 **Purpose**: Track status of SAM.gov and Edison registrations
 
 ---
 
-## Edison Registration 
+## Edison Registration ✅
 
 **Status**: Active  
 **Registration ID**: 0000062035  
@@ -22,63 +22,73 @@
 
 ---
 
-## SAM.gov Registration 
+## SAM.gov Registration 🔄 IN PROGRESS
 
-**Status**: Entity Created - Pending Validation  
-**Support Ticket**: INC-GSAFSD20399439 (October 20, 2025)  
+**Status**: UEI Assigned - Registration Pending  
+**Unique Entity ID (UEI)**: `QP29PKEBT8F4` ✅  
+**EIN**: `39-3450584` ✅  
 **Entity Name**: MAGNOLIA CLOUD LLC  
-**Entity Address**: 229 Wheeler Ave, Nashville, TN 37211  
-**Current Status**: "Pending ID Assignment"
+**Entity Address**: 229 Wheeler Ave, Nashville, TN 37211-3271  
+**UEI Assigned Date**: January 7, 2026  
+**Current Status**: "UEI Assigned, Registration Not Complete"
 
-**Action Needed**:
-- [ ] Access SAM.gov when available
-- [ ] Complete entity validation (see SAM_GOV_ENTITY_STATUS.md)
-- [ ] Get Unique Entity ID (UEI)
-- [ ] Complete full registration
-- [ ] Apply for SDVOSB certification
+**Completed Steps**:
+- [x] Access SAM.gov
+- [x] Create Login.gov account
+- [x] Entity validation complete
+- [x] Unique Entity ID (UEI) assigned: `QP29PKEBT8F4`
+- [x] Certified authorization to manage entity
+
+**Next Steps - Complete Registration**:
+- [ ] Click "Continue Registration" or "Register Entity"
+- [ ] Complete Core Data section
+- [ ] Complete Assertions section (small business, veteran-owned)
+- [ ] Complete Representations & Certifications
+- [ ] Add Points of Contact
+- [ ] Submit registration
+- [ ] Apply for SDVOSB certification (after registration complete)
+- [ ] Upload veteran documents (DD-214, VA letters)
 - [ ] Download registration confirmation
-- [ ] Download SDVOSB certification documents (when obtained)
 - [ ] Save all documents to `business-docs/` folder
 
-**Validation Steps Required**:
-1. Sign in to SAM.gov → Workspace → Entities
-2. Find entity (status: "Pending ID Assignment")
-3. Select "Update Entity"
-4. Search using name and address
-5. Choose "I recognize my entity"
-6. Confirm information
-7. Request Unique Entity ID (UEI)
-8. Continue registration
+**Registration Information Needed**:
+- **EIN**: 39-3450584
+- **UEI**: QP29PKEBT8F4
+- **Business Type**: LLC, Small Business
+- **NAICS Codes**: 541511 (Custom Computer Programming), 541512 (Computer Systems Design), 541519 (Other Computer Related Services)
+- **Veteran Status**: Service-Disabled Veteran-Owned (SDVOSB eligible)
+- **Contact Email**: mping@magnoliacloud.net
 
 **Notes**:
-- Entity was created by SAM.gov support (not found in records initially)
-- Entity exists but needs validation to get UEI
-- After validation, can complete registration and apply for SDVOSB
-- See SAM_GOV_ENTITY_STATUS.md for complete details
+- UEI assigned January 7, 2026
+- Entity exists in SAM.gov but not fully registered
+- Cannot bid on federal contracts until registration complete
+- Cannot apply for federal assistance until registration complete
+- SDVOSB certification available after full registration
 
 ---
 
 ## Impact on Phase 3
 
-**Documents We Have** (Can proceed without SAM.gov):
--  Business formation documents
--  EIN letter
--  Veteran documents (DD-214, VA letters)
--  Tax returns
--  Legal documents
+**Documents We Have** (Can proceed):
+- ✅ Business formation documents
+- ✅ EIN letter (39-3450584)
+- ✅ Veteran documents (DD-214, VA letters)
+- ✅ Tax returns
+- ✅ Legal documents
+- ✅ UEI assigned (QP29PKEBT8F4)
 
-**Documents We Need** (Waiting on SAM.gov):
-- [ ] SAM.gov registration confirmation
+**Documents Pending** (Waiting on registration completion):
+- [ ] SAM.gov full registration confirmation
 - [ ] SDVOSB certification documents
 
 **Recommendation**:
-- Continue with Phase 3 document gathering
-- Complete organization of available documents
-- Create master index with pending items noted
-- Return to SAM.gov documents when access is available
+- Complete SAM.gov registration NOW (all info is available)
+- Apply for SDVOSB certification immediately after
+- Continue with LendTN application in parallel
 
 ---
 
-**Last Updated**: 2026-01-07  
-**Next Action**: Download Edison confirmation when needed, attempt SAM.gov access later
+**Last Updated**: 2026-01-08  
+**Next Action**: Complete SAM.gov entity registration
 

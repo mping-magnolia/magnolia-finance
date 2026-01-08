@@ -15,10 +15,12 @@ This directory contains historical, superseded, or archived files that are no lo
 - `FINANCE_PROJECT_STATUS.md` (2026-01-07) - Project status audit from initial setup verification
 - `ORGANIZATION_COMPLETE.md` (2026-01-08) - File organization completion report
 - `ORGANIZATION_SUMMARY.md` (2026-01-08) - File organization summary
+- `CURRENT_STATUS_2026-01-08.md` (2026-01-08) - Superseded by MASTER_PROJECT_STATUS.md
 
 ### Audit Files
 
 - `PENDING_WORK_AUDIT.md` (2026-01-07) - Audit of pending work items
+- `COMPREHENSIVE_PROJECT_AUDIT_2026-01-08.md` (2026-01-08) - Full project audit with issues/gaps/opportunities
 
 ## Rules
 

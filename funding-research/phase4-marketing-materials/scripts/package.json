@@ -11,7 +11,13 @@
     "onepagers": "node generate-product-onepagers.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": ["magnolia-cloud", "marketing", "pptx", "pdf", "document-generation"],
+  "keywords": [
+    "magnolia-cloud",
+    "marketing",
+    "pptx",
+    "pdf",
+    "document-generation"
+  ],
   "author": "Magnolia Cloud LLC <mping@magnoliacloud.net>",
   "license": "ISC",
   "type": "commonjs",
@@ -19,5 +25,9 @@
     "marked": "^17.0.1",
     "pptxgenjs": "^4.0.1",
     "puppeteer": "^24.34.0"
+  },
+  "devDependencies": {
+    "cspell": "^9.4.0",
+    "write-good": "^1.0.8"
   }
 }
