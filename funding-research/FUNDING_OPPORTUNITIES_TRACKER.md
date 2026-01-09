@@ -221,9 +221,11 @@
 
 | Program | Status | Date Submitted | Expected Response | Notes |
 |---------|--------|----------------|-------------------|-------|
-| SAM.gov | Submitted | 2026-01-08 | ~2026-01-18 | IRS validation in progress |
+| SAM.gov | Submitted | 2026-01-08 | ~2026-01-18 | Awaiting IRS validation & activation |
+| NEC Accelerator | ✅ SUBMITTED | 2026-01-08 | TBD | Pre-Accelerator program application complete |
+| VetCert (SBA) | BLOCKED | - | - | Requires SAM.gov activation first (7-10 business days) |
 | Edison | Approved | Prior | N/A | Active registration |
-| LendTN | Not Started | - | - | User to complete |
+| LendTN | Not Started | - | - | User to complete later |
 | SBA Microloan | Not Started | - | - | Templates ready |
 
 ---

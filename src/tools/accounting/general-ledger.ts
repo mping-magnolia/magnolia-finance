@@ -7,10 +7,10 @@
  * @module tools/accounting/general-ledger
  */
 
-import { DatabaseManager, getDatabase } from '../shared/database';
-import { runMigrations, AccountType, NORMAL_BALANCE } from '../shared/schema';
-import { Money, Currency, sumMoney } from '../shared/money';
-import { ChartOfAccounts, Account, AccountWithBalance } from './chart-of-accounts';
+import { DatabaseManager, getDatabase } from '../shared/database.js';
+import { runMigrations, AccountType, NORMAL_BALANCE } from '../shared/schema.js';
+import { Money, Currency, sumMoney } from '../shared/money.js';
+import { ChartOfAccounts, Account, AccountWithBalance } from './chart-of-accounts.js';
 
 export interface TrialBalanceRow {
   account: Account;

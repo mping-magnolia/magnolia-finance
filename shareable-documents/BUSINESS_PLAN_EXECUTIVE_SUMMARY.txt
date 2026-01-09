@@ -5,144 +5,106 @@ MAGNOLIA CLOUD LLC - BUSINESS PLAN EXECUTIVE SUMMARY
 Company: Magnolia Cloud LLC
 EIN: 39-3450584
 Location: Nashville, Tennessee
-Date: January 2026
-Version: Public Summary
+Founded: July 28, 2025
 
 ================================================================================
-EXECUTIVE SUMMARY
+WHAT WE'RE BUILDING
 ================================================================================
 
-COMPANY OVERVIEW
+Software that helps small businesses stop juggling a dozen different tools.
+Eight products that share data and work together: AI orchestration, 
+cybersecurity, web hosting, financial management.
 
-Magnolia Cloud LLC is a veteran-owned technology company developing an 
-integrated ecosystem of enterprise software solutions. Founded in 2024 and 
-based in Nashville, Tennessee, the company operates as a Service-Disabled 
-Veteran-Owned Small Business (SDVOSB) eligible for federal set-aside contracts.
-
-The Magnolia Cloud Ecosystem comprises 8 interconnected products spanning AI 
-orchestration, cybersecurity, web hosting management, and business automation, 
-targeting a combined Total Addressable Market (TAM) exceeding $60 billion.
+One login, one interface, one source of truth.
 
 ================================================================================
-MARKET OPPORTUNITY
+THE PROBLEM
+================================================================================
 
-The technology markets served by Magnolia Cloud are experiencing significant 
-growth, driven by increasing demand for AI-powered solutions, cybersecurity, 
-and modern hosting infrastructure. The company addresses multiple high-value 
-market segments:
+Small businesses use 4-5 different tools minimum. QuickBooks for accounting.
+Separate security tools. A patchwork of hosting services. Marketing platforms
+that don't talk to each other.
 
-- AI orchestration: $5B TAM
-- Server security: $15B TAM
-- Web hosting management: $10B TAM
-- Marketing automation: $25B TAM
-- Business services: $5B TAM
+Every month, hours lost to manual data entry between systems.
 
-With a Serviceable Addressable Market (SAM) of $12 billion focused on the 
-United States, Magnolia Cloud is positioned to capture market share through 
-its integrated ecosystem approach and veteran-owned business advantages.
+The enterprise solutions that fix this cost six figures and take 18 months
+to implement. That's not realistic for a 50-person company.
 
 ================================================================================
-PRODUCT PORTFOLIO
+THE PRODUCTS
+================================================================================
 
-The Magnolia Cloud Ecosystem consists of 8 products:
-
-1. magnolia-orchestration
-   AI agent orchestration system with self-improving capabilities
-   Status: In active development
-
-2. MSS (Magnolia Secure Server)
-   Go-based firewall and intrusion prevention system
-   Status: In testing/development
-
-3. MSS-AI
-   Enterprise self-hosted AI multi-agent system for security operations
-   Status: In development
-
-4. MAH (Magnolia Auto Host)
-   Complete hosting stack replacement
-   Status: In development
-
-5. Magnolia-Marketing
-   AI-powered marketing orchestration
-   Status: In active development
-
-6. Magnolia-Finance
-   Funding preparation platform
-   Status: In active development
-
-7. mss-suite
-   Unified installer for security products
-   Status: In development
-
-8. Planner
-   Distributed planning coordination tool
-   Status: In development
-
-All products are in active development and designed to work together as an 
-integrated ecosystem.
+magnolia-orchestration - AI coordination (in testing, 356 tests passing)
+MSS - Lightweight Go-based firewall (in development)
+MSS-AI - AI-powered security monitoring (in development)
+MAH - Web hosting management (in development)
+Magnolia-Marketing - Marketing automation (in development)
+Magnolia-Finance - Financial tracking (in active development)
+mss-suite - Security installer (in development)
+Planner - Project coordination (in development)
 
 ================================================================================
-COMPETITIVE ADVANTAGES
+WHY THIS WILL WORK
+================================================================================
 
-1. VETERAN-OWNED STATUS
-   SDVOSB eligibility provides access to federal set-aside contracts and 
-   veteran-specific funding programs.
+I can actually build it. I'm not pitching an idea. I'm writing code every day.
+TypeScript, Go, Python. The AI orchestration system already works. I've 
+deployed on AWS. This isn't a slide deck looking for an engineer.
 
-2. INTEGRATED ECOSYSTEM
-   8 products designed to work together, creating cross-sell opportunities and 
-   unified management.
+Federal contracts are a real path. I'm a service-disabled veteran. Once VA
+verification completes, Magnolia Cloud qualifies as an SDVOSB. The VA sets
+aside billions annually for veteran-owned businesses.
 
-3. MODERN TECHNOLOGY
-   Built on Go and TypeScript with AI integration throughout, providing 
-   performance advantages and maintainability benefits.
-
-4. AI DIFFERENTIATION
-   Self-improving agents and multi-agent systems provide unique capabilities 
-   not available in traditional solutions.
-
-5. COST ADVANTAGES
-   30-75% cost savings compared to market leaders through open-source core 
-   and efficient architecture.
+Nashville makes sense. Half of America's healthcare industry operates within
+100 miles of here. If we're building for healthcare practices, we should be
+where they are.
 
 ================================================================================
-FINANCIAL HIGHLIGHTS
+BUSINESS MODEL
+================================================================================
 
-Magnolia Cloud projects revenue growth from $155,000-$620,000 in Years 1-2, 
-growing to $1.3 million-$5 million in Years 3-5.
+Monthly subscriptions: $49-499 depending on size and modules
+Implementation services for larger customers
+Transaction fees for payment processing
 
-The company requires funding over three years to complete product development, 
-expand marketing and sales efforts, and scale operations. Use of funds is 
-allocated 60% to development, 25% to marketing/sales, and 15% to operations.
-
-The business model emphasizes recurring revenue through SaaS subscriptions, 
-licensing, and professional services across all product lines.
+Target: 75%+ gross margins at scale
 
 ================================================================================
-FUNDING REQUEST
+FINANCIAL PROJECTIONS (CONSERVATIVE)
+================================================================================
 
-Magnolia Cloud seeks funding over three years to:
-- Complete product development
-- Expand marketing and sales efforts
-- Scale operations
+2026: $155K revenue (mostly Q3-Q4 after MVP launch)
+2027: $600K revenue
+2028: $1.8M revenue
 
-Funding sources include:
-- Veteran-specific grants
-- Federal and state grants
-- SBA loans
-- Federal/state contracts
-
-The company's SDVOSB status provides access to federal set-aside contracts 
-and VA OSDBU programs, creating multiple funding pathways.
+These numbers assume 15 customers in year one at average $10K contracts.
 
 ================================================================================
-CONTACT INFORMATION
+CURRENT STATUS
+================================================================================
 
-Company: Magnolia Cloud LLC
-Email: mping@magnoliacloud.net
-Website: magnoliacloud.net (in development)
-Location: Nashville, Tennessee
+Done:
+- LLC formed and EIN obtained (July 2025)
+- Core architecture designed and built
+- AWS infrastructure deployed
+- SAM.gov registration complete (UEI: QP29PKEBT8F4)
+- Tennessee Edison vendor registration approved
+- magnolia-orchestration in testing (356 tests passing)
+- Website live at magnoliacloud.net
+
+Next 90 Days:
+- Complete MVP of Magnolia-Finance
+- Begin beta testing with 3-5 local businesses
+- Submit VA SDVOSB certification application
 
 ================================================================================
-END OF EXECUTIVE SUMMARY
+CONTACT
+================================================================================
+
+Matthew A. Ping
+CEO, Magnolia Cloud LLC
+mping@magnoliacloud.net
+Nashville, Tennessee
+
 ================================================================================
 

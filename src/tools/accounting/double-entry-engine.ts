@@ -7,10 +7,10 @@
  * @module tools/accounting/double-entry-engine
  */
 
-import { DatabaseManager, getDatabase } from '../shared/database';
-import { runMigrations } from '../shared/schema';
-import { Money, Currency } from '../shared/money';
-import { ChartOfAccounts, Account } from './chart-of-accounts';
+import { DatabaseManager, getDatabase } from '../shared/database.js';
+import { runMigrations } from '../shared/schema.js';
+import { Money, Currency } from '../shared/money.js';
+import { ChartOfAccounts, Account } from './chart-of-accounts.js';
 
 export interface JournalEntry {
   id: number;

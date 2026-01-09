@@ -2,180 +2,109 @@
 MAGNOLIA CLOUD LLC - CAPABILITY STATEMENT
 ================================================================================
 
-Company Name: Magnolia Cloud LLC
+Company: Magnolia Cloud LLC
 Service-Disabled Veteran-Owned Small Business (SDVOSB)
-Location: Nashville, Tennessee
-EIN: 39-3450584
+Nashville, Tennessee
 
+EIN: 39-3450584 | UEI: QP29PKEBT8F4
 Contact: mping@magnoliacloud.net
-Website: magnoliacloud.net (in development)
+Website: magnoliacloud.net
 
 ================================================================================
-CORE CAPABILITIES
+WHAT WE DO
 ================================================================================
 
-1. AI AGENT ORCHESTRATION
-   - AI agent orchestration system (in active development)
-   - Self-improving capabilities
-   - Multi-agent coordination
-   - Business process automation
-   - Custom AI solution development
+We build software that helps small businesses stop juggling a dozen different 
+tools. AI orchestration, cybersecurity, web hosting, financial management. 
+Eight products that share data and work together.
 
-2. CYBERSECURITY SOLUTIONS
-   - Enterprise firewall and intrusion prevention (MSS)
-   - AI-powered security operations (MSS-AI)
-   - Security system installation and management (mss-suite)
-   - Security consulting and services
+CORE CAPABILITIES:
 
-3. WEB HOSTING MANAGEMENT
-   - Complete hosting stack replacement (MAH)
-   - Hosting control panel development
-   - Hosting infrastructure management
-   - WHMCS alternative solutions
+AI Orchestration
+- Multi-agent coordination systems
+- Self-improving AI capabilities  
+- Business process automation
+- Custom AI solution development
 
-4. BUSINESS AUTOMATION
-   - AI-powered marketing orchestration
-   - Funding preparation and business planning platforms
-   - Project management and planning coordination
-   - Custom business automation solutions
+Cybersecurity
+- Firewall and intrusion prevention (MSS)
+- AI-powered security monitoring (MSS-AI)
+- Self-hosted security tools
 
-5. INTEGRATED SOFTWARE ECOSYSTEMS
-   - 8-product integrated ecosystem
-   - Cross-product integration
-   - Unified management interfaces
-   - Comprehensive enterprise solutions
+Web Hosting Management
+- Complete hosting stack (MAH)
+- WHMCS alternative
+- Hosting infrastructure management
+
+Business Automation
+- Marketing automation
+- Financial tracking and reporting
+- Project coordination
 
 ================================================================================
-TECHNOLOGY EXPERTISE
+TECHNOLOGY
 ================================================================================
 
-Programming Languages: Go, TypeScript, JavaScript, Python
-Frameworks: Node.js, modern web frameworks
-Databases: PostgreSQL, Redis
-Message Queues: NATS
-Infrastructure: Docker, Linux, cloud platforms
-Frontend: HTMX, Tailwind CSS, templ
-AI/ML: Self-improving agents, multi-agent systems
-
-Development Capabilities:
-- Full-stack development
-- AI/ML integration
-- Cloud-native applications
-- Microservices architecture
-- API development and integration
+Languages: Go, TypeScript, Python
+Infrastructure: AWS, Docker, Linux
+Databases: PostgreSQL, SQLite
+Frontend: HTMX, Tailwind CSS
 
 ================================================================================
 NAICS CODES
 ================================================================================
 
-Primary NAICS Codes:
 - 541511: Custom Computer Programming Services
-- 541512: Computer Systems Design Services
+- 541512: Computer Systems Design Services  
 - 518210: Data Processing, Hosting, and Related Services
 - 541519: Other Computer Related Services
-- 541690: Other Scientific and Technical Consulting Services
-
-Additional Relevant Codes:
-- 541330: Engineering Services
-- 541613: Marketing Consulting Services
-- 541611: Administrative Management and General Management Consulting Services
 
 ================================================================================
-MANAGEMENT TEAM
+FOUNDER
 ================================================================================
 
-Founder/Owner:
+Matthew A. Ping
 - Service-Connected Disabled Veteran
-- VP of IT for large web development company
-- Extensive technology experience (15+ years)
-- Expertise in: Software development, AI/ML, cloud infrastructure, cybersecurity
-- Location: Nashville, Tennessee
-
-Qualifications:
-- Strong technical background
-- Industry experience
-- Leadership experience
-- Veteran business advantages
-- Strategic location (Nashville tech hub)
+- 15+ years enterprise IT experience
+- Former VP of IT at web development company
+- Technical founder (Go, TypeScript, Python, cloud infrastructure)
 
 ================================================================================
-CERTIFICATIONS & REGISTRATIONS
+REGISTRATIONS
 ================================================================================
 
 Federal:
-- SAM.gov: UEI QP29PKEBT8F4 (Registration Complete)
-- SDVOSB: Eligible/In Process
-- EIN: 39-3450584
+- SAM.gov UEI: QP29PKEBT8F4
+- SDVOSB: Eligible (verification in process)
 
 State:
-- Edison Registration: Active (Tennessee)
-- Business License: Tennessee
-- Business Insurance: Active
-
-Business:
-- LLC: Tennessee incorporation
-- Business Insurance: Business Owners Policy active
-- Banking: Business account active
+- Tennessee Edison: Active (ID: 0000062035)
 
 ================================================================================
-DIFFERENTIATORS
+WHY WORK WITH US
 ================================================================================
 
-1. INTEGRATED ECOSYSTEM
-   8 products designed to work together, providing unified management and 
-   comprehensive enterprise solutions.
+1. Veteran-Owned
+   SDVOSB eligible for federal set-aside contracts.
 
-2. VETERAN-OWNED BUSINESS
-   SDVOSB eligible for federal set-aside contracts, VA OSDBU program access, 
-   and veteran-specific funding eligibility.
+2. Technical Founder
+   I write code. This isn't a slide deck looking for an engineer.
 
-3. MODERN TECHNOLOGY
-   Latest technology stack (Go, TypeScript, AI), cloud-native architecture, 
-   and scalable, secure solutions.
+3. Integrated Products
+   Eight products on one foundation. They share data instead of requiring 
+   manual entry between systems.
 
-4. COST EFFECTIVENESS
-   30-75% cost savings vs. market leaders through open-source core and 
-   efficient architecture.
-
-5. INNOVATION
-   Self-improving AI agents, multi-agent systems, advanced automation, and 
-   cutting-edge technology.
+4. Modern Stack
+   Go for performance, TypeScript for flexibility. AI built in from the start.
 
 ================================================================================
-SERVICE AREAS
+CONTACT
 ================================================================================
 
-Geographic Coverage:
-- United States (primary)
-- Federal government (SDVOSB eligible)
-- State and local government (Tennessee and regional)
-- Commercial market
+Matthew A. Ping
+CEO, Magnolia Cloud LLC
+mping@magnoliacloud.net
+229 Wheeler Ave, Nashville, TN 37211
 
-Delivery Methods:
-- Cloud-based solutions (SaaS)
-- On-premise solutions (licensing)
-- Professional services (implementation, support, consulting)
-- Hybrid solutions
-
-================================================================================
-CONTACT FOR OPPORTUNITIES
-================================================================================
-
-Point of Contact: Founder/Owner
-Email: mping@magnoliacloud.net
-Location: Nashville, Tennessee
-
-For Federal Contracts:
-- SAM.gov UEI: QP29PKEBT8F4
-- SDVOSB Status: Eligible/In Process
-- Capability Statement: Available upon request
-
-For State Contracts:
-- Edison ID: Active
-- Tennessee Registration: Active
-- Capability Statement: Available upon request
-
-================================================================================
-END OF CAPABILITY STATEMENT
 ================================================================================
 

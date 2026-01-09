@@ -5,197 +5,148 @@ MAGNOLIA CLOUD LLC - COMPANY OVERVIEW
 Company: Magnolia Cloud LLC
 EIN: 39-3450584
 Location: Nashville, Tennessee
-Founded: 2024
+Founded: July 28, 2025
 Business Type: Technology/Software Development
-Owner: Service-Connected Disabled Veteran
+Owner: Matthew A. Ping, Service-Connected Disabled Veteran
 
 ================================================================================
 COMPANY PROFILE
 ================================================================================
 
-Magnolia Cloud LLC is a veteran-owned technology company developing an 
-integrated ecosystem of enterprise software solutions. The company operates 
-as a Service-Disabled Veteran-Owned Small Business (SDVOSB) eligible for 
-federal set-aside contracts.
+Magnolia Cloud LLC is a Nashville-based technology company building software 
+that helps small businesses stop juggling a dozen different tools. We're 
+creating an integrated platform that handles financial management, security, 
+hosting, and operations in one place.
 
-MISSION
-To provide innovative, cost-effective technology solutions that empower 
-businesses through integrated software ecosystems, while leveraging 
-veteran-owned business advantages to serve government and commercial markets.
+The company is a Service-Disabled Veteran-Owned Small Business (SDVOSB), 
+eligible for federal set-aside contracts.
 
-VISION
-To become a leading provider of integrated enterprise software solutions, 
-recognized for innovation, quality, and veteran-owned business excellence.
+WHAT WE'RE BUILDING
+Eight products that share a common foundation and actually talk to each other.
+Your financial data informs your marketing. Your security system knows what's 
+normal for your business. One login, one interface, one source of truth.
+
+WHY IT MATTERS
+Small businesses use 4-5 different tools minimum. They pay for each separately,
+learn each separately, and lose hours to manual data entry between them. 
+Enterprise solutions cost six figures and take 18 months to implement. 
+We're building for the middle.
 
 ================================================================================
 COMPETITIVE ADVANTAGES
 ================================================================================
 
 1. VETERAN-OWNED BUSINESS
-   - SDVOSB eligible for federal set-aside contracts
-   - VA OSDBU program access
-   - Veteran-specific funding eligibility
-   - Competitive advantage in federal market
+   SDVOSB status means access to federal set-aside contracts. The VA sets 
+   aside billions annually for veteran-owned businesses. That's revenue 
+   other startups can't access.
 
-2. INTEGRATED ECOSYSTEM
-   - 8 products designed to work together
-   - Unified management interface
-   - Cross-product integration
-   - Comprehensive enterprise solutions
+2. EVERYTHING WORKS TOGETHER
+   8 products built on the same foundation. They share data instead of 
+   requiring manual entry between systems. Buy one, add more as you need them.
 
-3. MODERN TECHNOLOGY
-   - Latest technology stack (Go, TypeScript, AI)
-   - Cloud-native architecture
-   - AI/ML integration throughout
-   - Scalable and secure solutions
+3. MODERN STACK
+   Go for performance-critical systems, TypeScript for flexibility. 
+   AI built in from the start, not bolted on. 
 
-4. AI-POWERED DIFFERENTIATION
-   - Self-improving AI agents
-   - Multi-agent systems
-   - Advanced automation
-   - Cutting-edge technology
-
-5. COST EFFECTIVENESS
-   - 30-75% cost savings vs. market leaders
-   - Open-source core
-   - Efficient architecture
-   - Competitive pricing
+4. LOWER COST
+   No enterprise sales team. No 18-month implementations. Self-hosted 
+   options mean you're not paying for our servers.
 
 ================================================================================
 THE MAGNOLIA CLOUD ECOSYSTEM
 ================================================================================
 
-The Magnolia Cloud Ecosystem is a suite of 8 interconnected software products 
-designed to provide comprehensive technology solutions for businesses. The 
-ecosystem is built on modern technologies (Go, TypeScript) and leverages AI 
-throughout.
+THE PRODUCTS
 
-ECOSYSTEM STRUCTURE:
+Eight products organized into four layers:
 
-AI ORCHESTRATION LAYER
-- magnolia-orchestration (Foundation for all AI agents)
-- Magnolia-Marketing (5 specialized agents)
-- Magnolia-Finance (6 specialized agents)
+AI Layer (the brain)
+- magnolia-orchestration: Multiple AI agents working together on complex tasks
+- Magnolia-Marketing: AI that handles marketing tasks
+- Magnolia-Finance: Financial tracking and business planning
 
-SECURITY LAYER
-- MSS (Magnolia Secure Server) - Firewall/IPS
-- MSS-AI - AI-powered security operations
-- mss-suite - Unified installer
+Security Layer
+- MSS: Lightweight firewall written in Go
+- MSS-AI: AI-powered security monitoring 
+- mss-suite: Installer that ties it together
 
-HOSTING LAYER
-- MAH (Magnolia Auto Host) - Complete hosting stack
+Hosting Layer
+- MAH: Web hosting management without the complexity
 
-PLANNING LAYER
-- Planner - Distributed planning and coordination
+Planning Layer
+- Planner: Project coordination across distributed teams
 
 ================================================================================
-PRODUCT PORTFOLIO
+PRODUCT STATUS
 ================================================================================
 
-1. magnolia-orchestration
-   Enterprise AI agent orchestration system with self-improving capabilities
-   Market: AI orchestration ($5B TAM)
-   Status: In active development
+magnolia-orchestration
+What it does: Coordinates multiple AI agents on complex tasks
+Status: In testing (356 tests passing)
 
-2. MSS (Magnolia Secure Server)
-   Go-based firewall and intrusion prevention system
-   Market: Server security ($15B TAM)
-   Status: In testing/development
+MSS (Magnolia Secure Server)
+What it does: Real-time log monitoring, automatic IP blocking
+Status: In development
 
-3. MSS-AI
-   Enterprise self-hosted AI multi-agent system for security operations
-   Market: AI security tools ($8B TAM)
-   Status: In development
+MSS-AI
+What it does: AI-powered threat detection, runs on your servers
+Status: In development
 
-4. MAH (Magnolia Auto Host)
-   Complete hosting stack replacement (WHMCS alternative)
-   Market: Web hosting management ($10B TAM)
-   Status: In development
+MAH (Magnolia Auto Host)
+What it does: Replaces WHMCS for hosting management
+Status: In development
 
-5. Magnolia-Marketing
-   AI-powered marketing orchestration with specialized agents
-   Market: Marketing automation ($25B TAM)
-   Status: In active development
+Magnolia-Marketing
+What it does: Marketing automation that doesn't require a team to run
+Status: In development
 
-6. Magnolia-Finance
-   Funding preparation and business planning platform
-   Market: Business services ($5B TAM)
-   Status: In active development
+Magnolia-Finance
+What it does: Financial tracking built for how small businesses work
+Status: In active development
 
-7. mss-suite
-   Unified installer for security products
-   Market: Security tools
-   Status: In development
+mss-suite
+What it does: One installer for the security stack
+Status: In development
 
-8. Planner
-   Distributed planning and project coordination tool
-   Market: Project management
-   Status: In development
+Planner
+What it does: Project coordination across teams
+Status: In development
 
 ================================================================================
-TECHNOLOGY EXPERTISE
+TECHNOLOGY
 ================================================================================
 
-Programming Languages: Go, TypeScript, JavaScript, Python
-Frameworks: Node.js, modern web frameworks
-Databases: PostgreSQL, Redis, SQLite
-Message Queues: NATS
-Infrastructure: Docker, Linux, cloud platforms
-Frontend: HTMX, Tailwind CSS, templ
-AI/ML: Self-improving agents, multi-agent systems
-
-Development Capabilities:
-- Full-stack development
-- AI/ML integration
-- Cloud-native applications
-- Microservices architecture
-- API development and integration
+Languages: Go, TypeScript, Python
+Infrastructure: AWS, Docker, Linux
+Databases: PostgreSQL, SQLite
+Frontend: HTMX, Tailwind CSS
 
 ================================================================================
-MARKET OPPORTUNITY
+REGISTRATIONS
 ================================================================================
 
-Total Addressable Market (TAM): $60B+ across all target markets
-Serviceable Addressable Market (SAM): $12B (US focus)
-Serviceable Obtainable Market (SOM): $155K-$620K (Year 1-2)
+Federal:
+- SAM.gov UEI: QP29PKEBT8F4
+- SDVOSB: Eligible (verification in process)
+- EIN: 39-3450584
 
-Key Market Segments:
-- AI orchestration: $5B TAM
-- Server security: $15B TAM
-- Web hosting management: $10B TAM
-- Marketing automation: $25B TAM
-- Business services: $5B TAM
-
-================================================================================
-BUSINESS CLASSIFICATION
-================================================================================
-
-Legal Structure: Limited Liability Company (LLC)
-State of Incorporation: Tennessee
-Business Classification: Service-Disabled Veteran-Owned Small Business (SDVOSB)
+State:
+- Tennessee Edison: Active (ID: 0000062035)
 
 NAICS Codes:
 - 541511: Custom Computer Programming Services
 - 541512: Computer Systems Design Services
 - 518210: Data Processing, Hosting, and Related Services
 
-Federal Registration:
-- SAM.gov: Unique Entity ID assigned
-- SDVOSB: Eligible/In Process
-
-State Registration:
-- Edison: Active (Tennessee state contracts)
-
 ================================================================================
-CONTACT INFORMATION
+CONTACT
 ================================================================================
 
-Company: Magnolia Cloud LLC
-Email: mping@magnoliacloud.net
-Website: magnoliacloud.net (in development)
-Location: Nashville, Tennessee
+Matthew A. Ping
+CEO, Magnolia Cloud LLC
+mping@magnoliacloud.net
+Nashville, Tennessee
 
-================================================================================
-END OF COMPANY OVERVIEW
 ================================================================================
 

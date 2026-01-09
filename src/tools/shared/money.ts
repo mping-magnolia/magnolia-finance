@@ -7,7 +7,9 @@
  * @module tools/shared/money
  */
 
-import Decimal from 'decimal.js';
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+const DecimalJS = require('decimal.js') as any;
+const Decimal = DecimalJS.default ?? DecimalJS;
 
 // Configure Decimal.js for financial calculations
 Decimal.set({
@@ -15,28 +17,31 @@ Decimal.set({
   rounding: Decimal.ROUND_HALF_UP,
 });
 
-export type Currency = 'USD' | 'EUR' | 'GBP' | 'CAD' | 'JPY';
+export type Currency = 'USD' | 'EUR' | 'GBP' | 'CAD' | 'JPY' | string;
 
 export interface MoneyJSON {
   amount: string;
   currency: Currency;
 }
 
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+type DecimalInstance = any;
+
 /**
  * Immutable Money class for precise financial calculations.
  * All arithmetic operations return new Money instances.
  */
 export class Money {
-  private readonly _amount: Decimal;
+  private readonly _amount: DecimalInstance;
   private readonly _currency: Currency;
 
-  constructor(amount: number | string | Decimal, currency: Currency = 'USD') {
+  constructor(amount: number | string | DecimalInstance, currency: Currency = 'USD') {
     this._amount = new Decimal(amount);
     this._currency = currency;
   }
 
   // Getters
-  get amount(): Decimal {
+  get amount(): DecimalInstance {
     return this._amount;
   }
 
@@ -72,11 +77,11 @@ export class Money {
     return new Money(this._amount.minus(other._amount), this._currency);
   }
 
-  multiply(factor: number | Decimal): Money {
+  multiply(factor: number | DecimalInstance): Money {
     return new Money(this._amount.times(factor), this._currency);
   }
 
-  divide(divisor: number | Decimal): Money {
+  divide(divisor: number | DecimalInstance): Money {
     if (new Decimal(divisor).isZero()) {
       throw new Error('Cannot divide by zero');
     }
@@ -84,7 +89,7 @@ export class Money {
   }
 
   percentage(percent: number): Money {
-    return this.multiply(new Decimal(percent).dividedBy(100));
+    return this.multiply(new Decimal(percent).dividedBy(100).toNumber());
   }
 
   negate(): Money {

@@ -2,7 +2,7 @@
 
 **Created:** 2026-01-08  
 **Last Updated:** 2026-01-08  
-**Status:** ACTIVE - REVISED AFTER AUDIT  
+**Status:** PHASE 1 COMPLETE - Research Findings Generated
 **Priority:** HIGH  
 **Owner:** Executive Agent  
 **Audit Report:** [FINANCIAL_TOOLS_RESEARCH_AUDIT.md](./FINANCIAL_TOOLS_RESEARCH_AUDIT.md)
@@ -50,8 +50,12 @@ This plan outlines research and implementation for enhancing Magnolia Finance's 
 |----------|----------|----------|-------|---------|-----|
 | **IDURAR ERP** | Node.js/React | Full accounting, invoicing, CRM | 8,119 ✅ | Open Source | **Best fit** |
 | **ERPNext** | Python | Comprehensive ERP, accounting module | 30,957 ✅ | GPL-3.0 | Reference only |
+| **Akaunting** | PHP/Laravel | Online accounting, invoicing, billing | 9,495 ✅ | GPL-3.0 | PHP stack |
 | **Dolibarr** | PHP | Full ERP with accounting | 6,802 ✅ | GPL-3.0 | PHP stack |
-| **Ledger CLI** | C++ | Text-based double-entry, scriptable | ~5K | BSD | CLI only |
+| **Invoice Ninja** | PHP/Flutter | Invoicing, time-tracking, expenses | 9,448 ✅ | AAL | PHP stack |
+| **Ledger CLI** | C++ | Text-based double-entry, scriptable | 5,761 ✅ | BSD | CLI reference |
+| **Django Ledger** | Python | Double-entry accounting system | 1,291 ✅ | GPL-3.0 | Python reference |
+| **Blnk** | Go | Open-source fintech ledger | 324 ✅ | Apache-2.0 | Go reference |
 
 **Recommendation:** Build TypeScript accounting module using IDURAR patterns as primary reference
 
@@ -201,10 +205,11 @@ src/tools/payroll/
 
 | Solution | Stack | Features | Stars |
 |----------|-------|----------|-------|
-| **Actual Budget** | TypeScript/React | Local-first, envelope budgeting | ~15K |
-| **Personal Finance Planner** | Next.js/TypeScript | Forecasting, goals, dashboards | Active |
-| **Mintable** | TypeScript | Automated finance, Google Sheets | ~2K |
-| **MyFin Budget** | TypeScript | Budget tracking, forecasting | Active |
+| **Actual Budget** | TypeScript/React | Local-first, envelope budgeting, bank sync | 15K+ |
+| **Actual AI** | TypeScript | AI-powered transaction categorization | 383 ✅ |
+| **Actual MCP** | TypeScript | Model Context Protocol for AI integration | 73 ✅ |
+| **Actual HTTP API** | JavaScript | REST API for Actual Budget | 158 ✅ |
+| **Meteroid** | Rust | Subscription billing, usage-based pricing | 916 ✅ |
 
 **Recommendation:** Enhance BusinessFinanceAgent with Actual Budget patterns
 
@@ -391,18 +396,26 @@ src/tools/accounts/
 
 ---
 
-## Key GitHub Repositories to Study (VERIFIED)
+## Key GitHub Repositories to Study (VERIFIED - Updated 2026-01-08)
 
 | Repository | URL | Stars | What to Learn |
 |------------|-----|-------|---------------|
+| **ERPNext** | https://github.com/frappe/erpnext | 30,957 | Comprehensive ERP reference, accounting module |
+| **Frappe Framework** | https://github.com/frappe/frappe | 9,516 | Low-code framework for business apps |
+| **Frappe HRMS** | https://github.com/frappe/hrms | 7,078 | Payroll, attendance, HR management |
+| **Akaunting** | https://github.com/akaunting/akaunting | 9,495 | Online accounting, billing, invoicing |
+| **Invoice Ninja** | https://github.com/invoiceninja/invoiceninja | 9,448 | Full invoicing suite, time-tracking |
 | **IDURAR ERP** | https://github.com/idurar/idurar-erp-crm | 8,119 | Node.js accounting, invoicing, database schema |
-| **Invoify** | https://github.com/al1abb/invoify | 6,105 | Invoice PDF generation, Next.js patterns |
-| **ERPNext** | https://github.com/frappe/erpnext | 30,957 | Comprehensive ERP reference architecture |
+| **Ledger CLI** | https://github.com/ledger/ledger | 5,761 | Double-entry CLI, plaintext accounting |
 | **Dolibarr** | https://github.com/Dolibarr/dolibarr | 6,802 | Full ERP with accounting (PHP reference) |
-| **react-invoice-generator** | https://github.com/tuanpham-dev/react-invoice-generator | 647 | TypeScript invoice patterns |
-| **actual-mcp-server** | https://github.com/agigante80/actual-mcp-server | 2 | MCP integration for AI-powered finance |
+| **Django Ledger** | https://github.com/arrobalytics/django-ledger | 1,291 | Python double-entry accounting engine |
+| **Meteroid** | https://github.com/meteroid-oss/meteroid | 916 | Rust-based billing, subscription management |
+| **Frappe Insights** | https://github.com/frappe/insights | 825 | Open source business intelligence |
+| **LedgerSMB** | https://github.com/ledgersmb/LedgerSMB | 517 | Double-entry accounting & ERP for web |
+| **Actual AI** | https://github.com/sakowicz/actual-ai | 383 | AI transaction categorization |
+| **Blnk Finance** | https://github.com/blnkfinance/blnk | 324 | Open-source fintech ledger |
 
-> 📝 **AUDIT NOTE:** Repositories verified as of 2026-01-08. Original references to Django Ledger, Receipt Wrangler retained if still useful.
+> 📝 **Research Date:** 2026-01-08. All repositories verified with current star counts.
 
 ---
 

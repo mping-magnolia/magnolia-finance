@@ -7,9 +7,9 @@
  * @module tools/accounting/chart-of-accounts
  */
 
-import { DatabaseManager, getDatabase } from '../shared/database';
-import { AccountType, NORMAL_BALANCE, SMALL_BUSINESS_CHART_OF_ACCOUNTS, runMigrations } from '../shared/schema';
-import { Money } from '../shared/money';
+import { DatabaseManager, getDatabase } from '../shared/database.js';
+import { AccountType, NORMAL_BALANCE, SMALL_BUSINESS_CHART_OF_ACCOUNTS, runMigrations } from '../shared/schema.js';
+import { Money } from '../shared/money.js';
 
 export interface Account {
   id: number;

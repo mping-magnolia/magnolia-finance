@@ -1,8 +1,8 @@
 # Magnolia Finance - Project Plan
 
-**Version:** 1.0.1  
+**Version:** 2.0.0  
 **Last Updated:** 2026-01-08  
-**Status:** PROJECT COMPLETE - All Phases Complete
+**Status:** ACTIVE - Phase 6 In Progress
 
 ## Project Overview
 
@@ -163,10 +163,75 @@ This project follows the pattern established by `../Magnolia-Marketing`:
 
 See `.ai-agents/executive/PROJECT_COMPLETION_REVIEW.md` for detailed completion review.
 
+## Phase 4: Marketing & Business Development
+
+### Status: ✅ COMPLETE
+
+**Completed:**
+- ✅ Company website created (Go/Templ/TailwindCSS)
+- ✅ Marketing collateral created (capability statement, one-pagers)
+- ✅ Investor pitch deck generated (PowerPoint)
+- ✅ Visual assets created (logo, diagrams, favicon)
+- ✅ Design system documented
+- ✅ PDF generation pipeline implemented
+
+## Phase 5: Funding & Registration
+
+### Status: 🔄 IN PROGRESS - Applications Pending
+
+**Infrastructure Complete:**
+- ✅ SAM.gov registration SUBMITTED (UEI: QP29PKEBT8F4) - awaiting IRS validation
+- ✅ SBIR/STTR research documented (20+ opportunities)
+- ✅ Funding opportunity tracking system created
+- ✅ Application templates prepared (5 packages)
+- ✅ LendTN eligibility CONFIRMED (ready for application)
+
+**Pending User Actions:**
+- ⏳ SAM.gov IRS validation (expected Jan 11-13, 2026)
+- ⏳ SAM.gov full activation (expected ~Jan 18, 2026)
+- [ ] VetCert SDVOSB application
+- [ ] LendTN loan application (contact Pathway Lending)
+- [ ] AssistTN consultation (contact TSBDC)
+- [ ] Military Founders Lab 26A application
+- [ ] InvestTN intake form
+
+**See**: [Phase 5 Audit](./docs/audits/PHASE5_COMPREHENSIVE_AUDIT.md)
+
+## Phase 6: Financial Tools Enhancement
+
+### Status: 🔄 IN PROGRESS
+
+**Objective:** Build comprehensive open-source accounting/finance tools to replace QuickBooks and manage business operations.
+
+**Research Complete:**
+- ✅ Open source accounting solutions researched
+- ✅ Invoicing tools evaluated (Invoify recommended)
+- ✅ Expense tracking solutions researched
+- ✅ Bank reconciliation APIs researched
+- ✅ Payroll/tax calculation tools researched
+- ✅ Budgeting/forecasting tools researched
+
+**Implementation Plan:**
+See [Financial Tools Research Plan](./docs/FINANCIAL_TOOLS_RESEARCH_PLAN.md)
+
+**Modules to Implement:**
+1. [ ] Chart of Accounts & Double-Entry Engine
+2. [ ] General Ledger & Journal Entries
+3. [ ] Invoice Generator with PDF Export
+4. [ ] Expense Tracker with Receipt OCR
+5. [ ] Bank Import & Reconciliation
+6. [ ] Payroll Calculator with 2026 Tax Tables
+7. [ ] Accounts Payable/Receivable
+8. [ ] Financial Reporting Dashboard
+
+**Target Completion:** 12 weeks
+
 ## Documentation
 
 - [README](./README.md) - Project overview and quick start
 - [Integration Guide](./docs/INTEGRATION_GUIDE.md) - magnolia-orchestration integration
 - [Base Agent API](./docs/BASE_AGENT_API.md) - Quick API reference
 - [Agent Prompt](./AGENT_PROMPT.md) - Executive agent execution guide
+- [Financial Tools Research Plan](./docs/FINANCIAL_TOOLS_RESEARCH_PLAN.md) - Phase 6 detailed plan
+- [Company Master Data](./docs/COMPANY_MASTER_DATA.md) - Business registration info
 

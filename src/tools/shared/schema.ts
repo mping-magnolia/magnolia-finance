@@ -7,7 +7,7 @@
  * @module tools/shared/schema
  */
 
-import { DatabaseManager } from './database';
+import { DatabaseManager } from './database.js';
 
 /**
  * Account Types following GAAP standards

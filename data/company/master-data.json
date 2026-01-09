@@ -1,0 +1,148 @@
+{
+  "company": {
+    "legal_name": "Magnolia Cloud LLC",
+    "dba": null,
+    "tagline": "Agentic platform replacing enterprise infrastructure with AI-orchestrated modular tools",
+    "founded": "2025-07-28",
+    "ein": "39-3450584",
+    "uei": "QP29PKEBT8F4",
+    "cage_code": null,
+    "edison_id": "0000062035",
+    "business_type": "Single-Member LLC",
+    "entity_structure": "Sole Proprietorship (tax purposes)",
+    "profit_structure": "For Profit",
+    "sdvosb_eligible": true,
+    "sdvosb_verified": false,
+    "fiscal_year_end": "12-31"
+  },
+  "founder": {
+    "full_name": "Matthew Alan Ping",
+    "display_name": "Matthew A. Ping",
+    "short_name": "Matthew Ping",
+    "title": "CEO",
+    "veteran_status": "Service-Connected Disabled Veteran",
+    "experience_years": 15,
+    "background": "Former VP of IT at web development company",
+    "skills": ["Go", "TypeScript", "Python", "Cloud Infrastructure", "Cybersecurity"]
+  },
+  "contact": {
+    "email": "mping@magnoliacloud.net",
+    "phone": "239-980-3277",
+    "website": "magnoliacloud.net",
+    "linkedin": null
+  },
+  "address": {
+    "street1": "229 Wheeler Ave",
+    "street2": null,
+    "city": "Nashville",
+    "state": "TN",
+    "zip": "37211",
+    "zip4": "3271",
+    "country": "USA",
+    "full": "229 Wheeler Ave, Nashville, TN 37211"
+  },
+  "registrations": {
+    "sam_gov": {
+      "status": "pending",
+      "submitted": "2026-01-08",
+      "uei": "QP29PKEBT8F4"
+    },
+    "edison": {
+      "status": "active",
+      "id": "0000062035"
+    },
+    "vetcert": {
+      "status": "blocked",
+      "blocked_by": "SAM.gov activation"
+    }
+  },
+  "naics_codes": [
+    {"code": "541511", "description": "Custom Computer Programming Services", "primary": true},
+    {"code": "541512", "description": "Computer Systems Design Services", "primary": false},
+    {"code": "518210", "description": "Data Processing, Hosting, and Related Services", "primary": false},
+    {"code": "541519", "description": "Other Computer Related Services", "primary": false}
+  ],
+  "products": [
+    {
+      "name": "Magnolia Orchestration",
+      "short_name": "Orchestration",
+      "layer": "AI",
+      "description": "Multi-agent coordination system for complex tasks",
+      "status": "testing",
+      "tests_passing": 368
+    },
+    {
+      "name": "Magnolia Agent",
+      "short_name": "Agent",
+      "layer": "AI",
+      "description": "AI desktop agent for coding and automation",
+      "status": "development"
+    },
+    {
+      "name": "Magnolia Marketing",
+      "short_name": "Marketing",
+      "layer": "AI",
+      "description": "AI-powered marketing automation",
+      "status": "development"
+    },
+    {
+      "name": "Magnolia Finance",
+      "short_name": "Finance",
+      "layer": "AI",
+      "description": "Financial tracking and business planning",
+      "status": "development"
+    },
+    {
+      "name": "MSS (Magnolia Secure Server)",
+      "short_name": "MSS",
+      "layer": "Security",
+      "description": "Enterprise firewall and intrusion prevention",
+      "status": "development"
+    },
+    {
+      "name": "MSS-AI",
+      "short_name": "MSS-AI",
+      "layer": "Security",
+      "description": "AI-powered server security monitoring",
+      "status": "development"
+    },
+    {
+      "name": "MAH (Magnolia Automated Hosting)",
+      "short_name": "MAH",
+      "layer": "Hosting",
+      "description": "Hosting platform replacing enterprise control panels",
+      "status": "development"
+    },
+    {
+      "name": "Planner",
+      "short_name": "Planner",
+      "layer": "Planning",
+      "description": "Project coordination across distributed teams",
+      "status": "development"
+    }
+  ],
+  "technology": {
+    "languages": ["Go", "TypeScript", "Python"],
+    "infrastructure": ["AWS", "Docker", "Linux"],
+    "databases": ["PostgreSQL", "SQLite"],
+    "frontend": ["HTMX", "Tailwind CSS"]
+  },
+  "value_propositions": [
+    "Veteran-owned business eligible for federal set-aside contracts",
+    "Eight integrated products on one foundation",
+    "Modern tech stack with AI built in from the start",
+    "Lower cost than enterprise alternatives"
+  ],
+  "competitors": {
+    "hosting": ["cPanel", "Plesk", "DirectAdmin"],
+    "security": ["CSF/LFD", "Imunify360", "BitNinja"],
+    "automation": ["Zapier", "Make", "n8n"],
+    "ai_orchestration": ["LangChain", "AutoGen", "CrewAI"]
+  },
+  "differentiators": [
+    "Integrated platform vs point solutions",
+    "Self-hosted options reduce recurring costs",
+    "AI orchestration coordinates all components",
+    "Built for small business budget and complexity"
+  ]
+}

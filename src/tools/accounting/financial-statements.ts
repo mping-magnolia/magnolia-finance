@@ -9,11 +9,11 @@
  * @module tools/accounting/financial-statements
  */
 
-import { DatabaseManager, getDatabase } from '../shared/database';
-import { runMigrations, AccountType } from '../shared/schema';
-import { Money, Currency, sumMoney } from '../shared/money';
-import { GeneralLedger } from './general-ledger';
-import { ChartOfAccounts, Account } from './chart-of-accounts';
+import { DatabaseManager, getDatabase } from '../shared/database.js';
+import { runMigrations, AccountType } from '../shared/schema.js';
+import { Money, Currency, sumMoney } from '../shared/money.js';
+import { GeneralLedger } from './general-ledger.js';
+import { ChartOfAccounts, Account } from './chart-of-accounts.js';
 
 export interface IncomeStatementSection {
   title: string;

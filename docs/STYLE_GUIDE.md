@@ -69,10 +69,43 @@ On first mention in any document, use the full name with abbreviation:
 ## 3. Tone and Voice
 
 ### Brand Voice Attributes
-1. **Confident** - We know our capabilities
-2. **Professional** - Enterprise-grade quality
-3. **Approachable** - Technology made accessible
-4. **Innovative** - Modern solutions to modern problems
+1. **Direct** - Say what you mean, no filler
+2. **Honest** - Don't oversell or make claims you can't back up
+3. **Technical but accessible** - Know your stuff, explain it simply
+4. **Human** - Write like a person, not a marketing department
+
+### Writing Principles
+
+#### Be Direct
+- Bad: "Our innovative solution leverages cutting-edge AI technology to deliver transformative results."
+- Good: "We built AI tools that actually work. Here's what they do."
+
+#### Be Honest About Limitations
+- Bad: "Magnolia Cloud offers comprehensive solutions for all business needs."
+- Good: "I'm a solo technical founder. I can build the software, but I need help with the business side."
+
+#### Use First Person When Appropriate
+- For founder content: Use "I" - it's more authentic
+- For company content: Use "we" sparingly, prefer specific statements
+
+#### Avoid AI-Generated Tells
+Don't use:
+- Em dashes everywhere (use commas, periods, or colons)
+- "Leverage", "utilize", "innovative", "cutting-edge", "transformative"
+- "Comprehensive", "holistic", "synergy", "paradigm"
+- Phrases like "not just X, but Y" or "from X to Y"
+- Excessive parallel structure in lists
+- Vague superlatives without evidence
+
+Do use:
+- Short sentences mixed with longer ones
+- Specific numbers and facts
+- Words you'd actually say out loud
+- Occasional incomplete sentences for emphasis
+
+#### Show, Don't Tell
+- Bad: "We have extensive experience in enterprise IT."
+- Good: "I spent 15 years in enterprise IT, including VP of IT at a web development company."
 
 ### Do's and Don'ts
 
@@ -80,13 +113,17 @@ On first mention in any document, use the full name with abbreviation:
 - Use active voice: "Magnolia Cloud provides..." not "Services are provided by..."
 - Be specific: "reduces deployment time by 60%" not "significantly faster"
 - Focus on benefits: "Save time" before explaining features
-- Use "we" for company voice, "you" when addressing the reader
+- Use "I" for founder voice, "we" sparingly for company voice
+- Write like you're explaining to a smart friend
+- Include real constraints and challenges (builds credibility)
 
 #### Don't:
 - Use jargon without explanation
 - Make unsubstantiated claims
 - Use passive voice excessively
 - Sound arrogant: "the best" without proof
+- Use corporate buzzwords
+- Over-polish until it sounds robotic
 
 ### Tone by Document Type
 
@@ -217,7 +254,49 @@ Before publishing any document, verify:
 
 ---
 
-## 8. Templates and Examples
+## 8. Reference Examples
+
+### Authentic Founder Voice (Use This As a Model)
+
+This is how to write about challenges honestly and effectively:
+
+```
+I'm a solo technical founder building AI tools. I am building products that are very 
+close to a finished state, but I don't have the experience with other parts of business. 
+The issues I am facing are:
+
+Budget constraints: I'm bootstrapping on personal savings. I can build software, but I 
+don't have resources for proper market research, legal setup for financial services, 
+or marketing to reach my first customers.
+
+Fundraising knowledge gaps: I know technology. I don't know how to pitch investors, 
+structure a raise, or navigate term sheets. I've never done this and need guidance 
+from people who've actually raised money.
+
+Network limitations: I've been in Nashville for almost a decade, but I don't have the 
+local connections, investors, founders, or potential early customers, that take years 
+to build.
+
+Time is a bottleneck: When you're doing everything independently. Development, business 
+strategy, legal, accounting, marketing. Something always gets neglected. Right now 
+that's business development. Having structured support would help me make progress 
+on the non-technical work.
+
+The accelerator would give me direction, access to people who've solved these problems, 
+and a community so I'm not figuring it out alone.
+```
+
+Note what makes this effective:
+- Uses "I" consistently
+- Admits real limitations without being negative
+- Specific about what help is needed
+- No buzzwords or corporate speak
+- Short, punchy sentences
+- Honest about being a solo founder
+
+---
+
+## 9. Templates and Examples
 
 ### Email Signature
 ```

@@ -10,7 +10,11 @@
     "test:coverage": "cross-env NODE_OPTIONS=\"--max-old-space-size=4096 --expose-gc\" vitest run --coverage",
     "spellcheck": "cspell \"**/*.md\" --no-progress",
     "prose-lint": "write-good README.md MASTER_PROJECT_STATUS.md PROJECT_PLAN.md --parse || true",
-    "quality": "npm run spellcheck && npm run prose-lint"
+    "quality": "npm run spellcheck && npm run prose-lint",
+    "generate": "node scripts/magnolia-cli.cjs all",
+    "generate:presentations": "node scripts/magnolia-cli.cjs presentations",
+    "generate:pdfs": "node scripts/magnolia-cli.cjs pdfs",
+    "generate:clean": "node scripts/magnolia-cli.cjs clean"
   },
   "keywords": [
     "finance",
@@ -21,6 +25,10 @@
   "author": "",
   "license": "UNLICENSED",
   "dependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "better-sqlite3": "^12.5.0",
+    "currency.js": "^2.0.4",
+    "decimal.js": "^10.6.0",
     "docx": "^9.5.1",
     "exceljs": "^4.4.0",
     "magnolia-orchestration": "*",

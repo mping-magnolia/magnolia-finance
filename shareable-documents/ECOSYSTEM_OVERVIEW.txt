@@ -7,257 +7,100 @@ Location: Nashville, Tennessee
 Date: January 2026
 
 ================================================================================
-EXECUTIVE SUMMARY
+SUMMARY
 ================================================================================
 
-Magnolia Cloud LLC is a veteran-owned technology company developing an 
-integrated ecosystem of enterprise software solutions. The Magnolia Cloud 
-Ecosystem comprises 8 interconnected products spanning AI orchestration, 
-cybersecurity, web hosting management, and business automation.
+Eight products built on the same foundation. They share data instead of 
+requiring manual entry between systems. Buy one, add more as you need them.
 
-KEY HIGHLIGHTS:
-- 8 Products in integrated ecosystem
-- $60B+ TAM across target markets
-- Veteran-Owned (SDVOSB eligible)
-- Modern Technology (Go, TypeScript, AI)
-- All Products in active development
-
-================================================================================
-ECOSYSTEM ARCHITECTURE
-================================================================================
-
-The Magnolia Cloud Ecosystem is organized into four layers:
-
-AI ORCHESTRATION LAYER
-- magnolia-orchestration (Foundation for all AI agents)
-  - Magnolia-Marketing (5 specialized agents)
-  - Magnolia-Finance (6 specialized agents)
-
-SECURITY LAYER
-- MSS (Magnolia Secure Server) - Firewall/IPS
-- MSS-AI - AI-powered security operations
-- mss-suite - Unified installer
-
-HOSTING LAYER
-- MAH (Magnolia Auto Host) - Complete hosting stack
-
-PLANNING LAYER
-- Planner - Distributed planning and coordination
-
-All products are designed to work together as an integrated ecosystem, 
-providing comprehensive technology solutions for businesses.
+Products:
+- magnolia-orchestration (AI coordination - in testing)
+- Magnolia-Finance (financial tools - in development)
+- Magnolia-Marketing (marketing automation - in development)
+- MSS (firewall - in development)
+- MSS-AI (AI security - in development)
+- mss-suite (security installer - in development)
+- MAH (hosting management - in development)
+- Planner (project coordination - in development)
 
 ================================================================================
-PRODUCT DETAILS
+THE PROBLEM
 ================================================================================
 
-1. magnolia-orchestration
-   Category: AI Infrastructure
-   Status: In Active Development
-   Market: AI orchestration ($5B TAM)
-   
-   Description: Enterprise AI agent orchestration system that manages 
-   development, research, and planning agents with self-improving capabilities.
-   
-   Key Features:
-   - Self-improving agents with learning system
-   - Multi-provider support (Claude, OpenAI, Gemini, Ollama)
-   - Comprehensive monitoring and testing
-   - Built-in web dashboard
-   - NATS-based agent coordination
+Small businesses use 4-5 different tools minimum. QuickBooks for accounting.
+Separate security tools. A patchwork of hosting services. Marketing platforms
+that don't talk to each other.
 
-2. MSS (Magnolia Secure Server)
-   Category: Cybersecurity
-   Status: In Testing/Development
-   Market: Server security ($15B TAM)
-   
-   Description: Lightweight, Go-based firewall and intrusion prevention 
-   system that monitors log files and automatically blocks malicious IPs.
-   
-   Key Features:
-   - Real-time log monitoring
-   - Automatic IP blocking
-   - Minimal resource footprint
-   - systemd integration
+Every month, hours lost to manual data entry between systems. Enterprise 
+solutions that fix this cost six figures and take 18 months to implement.
 
-3. MSS-AI
-   Category: AI Security
-   Status: In Development
-   Market: AI security tools ($8B TAM)
-   
-   Description: Enterprise self-hosted AI multi-agent system for Linux system 
-   administration, security auditing, and automation.
-   
-   Key Features:
-   - Self-hosted (complete data privacy)
-   - Multi-agent coordination
-   - Security-focused automation
-   - AI-powered threat detection
-
-4. MAH (Magnolia Auto Host)
-   Category: Hosting Management
-   Status: In Development
-   Market: Web hosting management ($10B TAM)
-   
-   Description: Complete hosting stack replacement providing billing, control 
-   panel, and orchestration capabilities.
-   
-   Key Features:
-   - WHMCS alternative
-   - Complete hosting stack
-   - Modern architecture
-   - Integrated billing
-
-5. Magnolia-Marketing
-   Category: Marketing Automation
-   Status: In Active Development
-   Market: Marketing automation ($25B TAM)
-   
-   Description: AI-powered marketing orchestration with specialized agents for 
-   marketing tasks.
-   
-   Key Features:
-   - 5 specialized marketing agents
-   - AI-powered automation
-   - Marketing campaign management
-   - Analytics and reporting
-
-6. Magnolia-Finance
-   Category: Business Services
-   Status: In Active Development
-   Market: Business services ($5B TAM)
-   
-   Description: Funding preparation and business planning platform with 
-   specialized finance agents.
-   
-   Key Features:
-   - 6 specialized finance agents
-   - Grant research and writing
-   - Business plan creation
-   - Financial analysis
-
-7. mss-suite
-   Category: Security Tools
-   Status: In Development
-   Market: Security tools
-   
-   Description: Unified installer for security products, simplifying 
-   deployment of the security suite.
-   
-   Key Features:
-   - Unified installation
-   - Security suite management
-   - Simplified deployment
-
-8. Planner
-   Category: Project Management
-   Status: In Development
-   Market: Project management
-   
-   Description: Distributed planning and project coordination tool for 
-   managing complex projects.
-   
-   Key Features:
-   - Distributed planning
-   - Project coordination
-   - Task management
-   - Team collaboration
+We're building for the middle. Businesses too big for basic tools but too 
+small for enterprise contracts.
 
 ================================================================================
-TECHNOLOGY STACK
+PRODUCTS
 ================================================================================
 
-Backend:
-- Go 1.21+ (MSS, MSS-AI, MAH)
-- TypeScript/Node.js 18+ (magnolia-orchestration, Marketing, Finance)
-- Express.js (API servers)
+magnolia-orchestration
+Status: In testing (356 tests passing)
+What it does: Coordinates multiple AI agents to work on complex tasks together.
+Supports Claude, OpenAI, Gemini, and local models through Ollama.
 
-Frontend:
-- HTMX (dynamic HTML)
-- Tailwind CSS (styling)
-- templ (type-safe HTML templates)
+MSS (Magnolia Secure Server)
+Status: In development
+What it does: Lightweight firewall written in Go. Monitors logs in real-time,
+automatically blocks malicious IPs. Minimal resource usage.
 
-Infrastructure:
-- Docker (containerization)
-- systemd (service management)
-- AWS (cloud infrastructure)
-- Terraform (infrastructure as code)
+MSS-AI
+Status: In development
+What it does: AI-powered security monitoring. Runs on your servers, not ours.
+Handles threat detection and security automation.
 
-Databases:
-- SQLite (development)
-- PostgreSQL (production)
-- Redis (caching, job queues)
+MAH (Magnolia Auto Host)
+Status: In development
+What it does: Replaces WHMCS for web hosting management. Billing, control 
+panel, and infrastructure orchestration in one system.
 
-Message Queues:
-- NATS (agent coordination, messaging)
+Magnolia-Marketing
+Status: In development
+What it does: Marketing automation that doesn't require a dedicated team to 
+run. Campaign management, analytics, content coordination.
 
-================================================================================
-MARKET OPPORTUNITY
-================================================================================
+Magnolia-Finance
+Status: In active development
+What it does: Financial tracking and reporting built for how small businesses 
+actually work. Expense tracking, invoicing, cash flow forecasting.
 
-Total Addressable Market (TAM): $60B+ across all target markets
+mss-suite
+Status: In development
+What it does: Single installer for the security stack. Deploy MSS and MSS-AI 
+together without manual configuration.
 
-Market Segments:
-- AI orchestration: $5B TAM
-- Server security: $15B TAM
-- Web hosting management: $10B TAM
-- Marketing automation: $25B TAM
-- Business services: $5B TAM
-
-Serviceable Addressable Market (SAM): $12B (US focus)
-Serviceable Obtainable Market (SOM): $155K-$620K (Year 1-2)
-
-================================================================================
-COMPETITIVE ADVANTAGES
-================================================================================
-
-1. VETERAN-OWNED BUSINESS
-   SDVOSB eligible for federal set-aside contracts and veteran-specific 
-   funding programs.
-
-2. INTEGRATED ECOSYSTEM
-   8 products designed to work together, creating cross-sell opportunities 
-   and unified management.
-
-3. MODERN TECHNOLOGY
-   Built on Go and TypeScript with AI integration throughout, providing 
-   performance advantages and maintainability benefits.
-
-4. AI DIFFERENTIATION
-   Self-improving agents and multi-agent systems provide unique capabilities 
-   not available in traditional solutions.
-
-5. COST ADVANTAGES
-   30-75% cost savings compared to market leaders through open-source core 
-   and efficient architecture.
+Planner
+Status: In development
+What it does: Project coordination across distributed teams. Task management 
+without the enterprise complexity.
 
 ================================================================================
-BUSINESS MODEL
+TECHNOLOGY
 ================================================================================
 
-Revenue Streams:
-- SaaS subscriptions (monthly/annual)
-- Software licensing (perpetual or annual)
-- Professional services (implementation, support, consulting)
-- Training and documentation
-
-Target Markets:
-- Federal government (SDVOSB set-asides)
-- State and local government
-- Commercial enterprises
-- Technology companies
-- Hosting providers
+Backend: Go (MSS, MSS-AI, MAH), TypeScript (orchestration, Marketing, Finance)
+Frontend: HTMX, Tailwind CSS
+Databases: PostgreSQL, SQLite
+Infrastructure: AWS, Docker, Linux
 
 ================================================================================
-CONTACT INFORMATION
+CONTACT
 ================================================================================
 
-Company: Magnolia Cloud LLC
-Email: mping@magnoliacloud.net
-Website: magnoliacloud.net (in development)
-Location: Nashville, Tennessee
+Matthew A. Ping
+CEO, Magnolia Cloud LLC
+mping@magnoliacloud.net
+Nashville, Tennessee
 
-================================================================================
-END OF ECOSYSTEM OVERVIEW
+UEI: QP29PKEBT8F4
+EIN: 39-3450584
+
 ================================================================================
 

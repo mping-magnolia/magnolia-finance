@@ -6,6 +6,6 @@
  * @module tools/shared
  */
 
-export * from './money';
-export * from './database';
-export * from './schema';
+export * from './money.js';
+export * from './database.js';
+export * from './schema.js';
