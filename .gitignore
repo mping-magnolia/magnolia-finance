@@ -72,8 +72,13 @@ coverage.xml
 
 # Database
 *.db
+*.db-shm
+*.db-wal
 *.sqlite
 *.sqlite3
+data/sessions
+data/sessions-shm
+data/sessions-wal
 
 # Docker
 docker-compose.override.yml
