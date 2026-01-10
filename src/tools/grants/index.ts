@@ -8,4 +8,4 @@ export {
   createMagnoliaGrantTracker,
   type FundingApplication,
   type Deadline 
-} from './grant-tracker';
+} from './grant-tracker.js';
