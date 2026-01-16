@@ -102,3 +102,7 @@ config/workflows/*.local.yaml
 docs/_build/
 scripts/temp/
 
+
+# Windows
+*.exe
+*.dll
