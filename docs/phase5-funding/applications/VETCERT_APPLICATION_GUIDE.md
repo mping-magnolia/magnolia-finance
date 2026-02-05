@@ -27,31 +27,31 @@
 
 | Requirement | Magnolia Cloud Status |
 |-------------|----------------------|
-| Veteran with service-connected disability | ✅ [Confirm your VA rating] |
-| Unconditional ownership (51%+) | ✅ Matthew Ping = 100% owner |
-| Control of management and daily operations | ✅ Sole Member/CEO |
-| Small business per NAICS size standards | ✅ Pre-revenue startup |
-| Good character (no debarment) | ✅ Clean record |
+| Veteran with service-connected disability |  [Confirm your VA rating] |
+| Unconditional ownership (51%+) |  Matthew Ping = 100% owner |
+| Control of management and daily operations |  Sole Member/CEO |
+| Small business per NAICS size standards |  Pre-revenue startup |
+| Good character (no debarment) |  Clean record |
 
 ### Documentation Required
 
 | Document | Status | Notes |
 |----------|--------|-------|
-| **VA Disability Letter** | ⬜ Needed | Request from VA if not on hand |
-| **DD-214** | ⬜ Needed | Proof of veteran status |
-| **Articles of Organization** | ✅ Available | LLC formation docs |
-| **Operating Agreement** | ✅ Available | Shows ownership/control |
-| **IRS EIN Confirmation (CP 575)** | ✅ Available | EIN: 39-3450584 |
-| **Business Licenses** | ⬜ Check | Any state/local licenses |
-| **Resume/Bio** | ⬜ Prepare | Shows management capability |
-| **Tax Returns** | ⬜ N/A | First year, may not be required |
-| **Financial Statements** | ⬜ Prepare | Balance sheet, P&L (even if minimal) |
+| **VA Disability Letter** |  Needed | Request from VA if not on hand |
+| **DD-214** |  Needed | Proof of veteran status |
+| **Articles of Organization** |  Available | LLC formation docs |
+| **Operating Agreement** |  Available | Shows ownership/control |
+| **IRS EIN Confirmation (CP 575)** |  Available | EIN: 39-3450584 |
+| **Business Licenses** |  Check | Any state/local licenses |
+| **Resume/Bio** |  Prepare | Shows management capability |
+| **Tax Returns** |  N/A | First year, may not be required |
+| **Financial Statements** |  Prepare | Balance sheet, P&L (even if minimal) |
 
 ---
 
 ## Application Process
 
-### Step 1: Create SAM.gov Account (COMPLETED ✅)
+### Step 1: Create SAM.gov Account (COMPLETED )
 - Already have SAM.gov login
 - UEI: QP29PKEBT8F4
 - Entity status: Pending IRS validation

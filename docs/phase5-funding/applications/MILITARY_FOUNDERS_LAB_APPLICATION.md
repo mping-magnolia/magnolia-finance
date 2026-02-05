@@ -12,10 +12,10 @@
 
 | Requirement | Status |
 |-------------|--------|
-| Veteran, Active Duty, Guard/Reserve, or Military Spouse | ✅ Veteran |
-| Less than $250,000 in annual revenue | ✅ Pre-revenue |
-| US-based business | ✅ Nashville, TN |
-| Can commit to 10-week virtual program | ✅ Yes |
+| Veteran, Active Duty, Guard/Reserve, or Military Spouse |  Veteran |
+| Less than $250,000 in annual revenue |  Pre-revenue |
+| US-based business |  Nashville, TN |
+| Can commit to 10-week virtual program |  Yes |
 
 ---
 
@@ -133,11 +133,11 @@ Transitioning from development to customer acquisition. As a technical founder, 
 
 | Requirement | Confirmation |
 |-------------|--------------|
-| Attend weekly virtual sessions (10 weeks) | ✅ Yes |
-| Complete assignments and homework | ✅ Yes |
-| Engage with mentors and peers | ✅ Yes |
-| Provide feedback on program | ✅ Yes |
-| Participate in demo day/final presentations | ✅ Yes |
+| Attend weekly virtual sessions (10 weeks) |  Yes |
+| Complete assignments and homework |  Yes |
+| Engage with mentors and peers |  Yes |
+| Provide feedback on program |  Yes |
+| Participate in demo day/final presentations |  Yes |
 
 ---
 

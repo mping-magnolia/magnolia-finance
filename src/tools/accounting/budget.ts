@@ -283,7 +283,7 @@ export class BudgetManager {
 
     // Categories
     for (const cat of report.categories) {
-      const statusIcon = cat.status === 'over' ? '🔴' : cat.status === 'under' ? '🟢' : '🟡';
+      const statusIcon = cat.status === 'over' ? '' : cat.status === 'under' ? '' : '';
       lines.push(
         cat.name.substring(0, 28).padEnd(30) +
         cat.budgeted.format().padStart(12) +

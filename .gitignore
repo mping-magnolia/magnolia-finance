@@ -76,9 +76,10 @@ coverage.xml
 *.db-wal
 *.sqlite
 *.sqlite3
-data/sessions
-data/sessions-shm
-data/sessions-wal
+data/
+coverage/
+.coverage
+htmlcov/
 
 # Docker
 docker-compose.override.yml
@@ -101,6 +102,7 @@ Thumbs.db
 config/workflows/*.local.yaml
 docs/_build/
 scripts/temp/
+shareable-documents/
 
 
 # Windows

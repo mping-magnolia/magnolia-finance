@@ -1,0 +1,67 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "audit": {
+      "description": "Performs comprehensive project audits",
+      "mode": "subagent",
+      "tools": {
+        "bash": true,
+        "read": true,
+        "glob": true,
+        "grep": true
+      }
+    },
+    "code-review": {
+      "description": "Performs code quality reviews",
+      "mode": "subagent",
+      "tools": {
+        "bash": true,
+        "read": true,
+        "glob": true,
+        "grep": true
+      }
+    },
+    "documentation": {
+      "description": "Maintains project documentation",
+      "mode": "subagent",
+      "tools": {
+        "bash": true,
+        "read": true,
+        "glob": true,
+        "grep": true
+      }
+    },
+    "database": {
+      "description": "Manages SQLite database operations",
+      "mode": "subagent",
+      "tools": {
+        "bash": true,
+        "read": true,
+        "write": true,
+        "edit": true,
+        "glob": true,
+        "grep": true
+      }
+    },
+    "release": {
+      "description": "Manages release workflow",
+      "mode": "subagent",
+      "tools": {
+        "bash": true,
+        "read": true,
+        "glob": true,
+        "grep": true
+      }
+    },
+    "test-agent": {
+      "description": "Manages testing workflow",
+      "mode": "subagent",
+      "tools": {
+        "bash": true,
+        "read": true,
+        "glob": true,
+        "grep": true
+      }
+    }
+  }
+}

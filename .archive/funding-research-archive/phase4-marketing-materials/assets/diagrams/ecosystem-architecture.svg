@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <style>
+      .layer-bg { fill: #f8fafc; stroke: #e2e8f0; stroke-width: 2; }
+      .layer-title { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #1e293b; }
+      .product-box { stroke-width: 2; rx: 8; }
+      .product-ai { fill: #dbeafe; stroke: #3b82f6; }
+      .product-security { fill: #fef3c7; stroke: #f59e0b; }
+      .product-hosting { fill: #d1fae5; stroke: #10b981; }
+      .product-planning { fill: #ede9fe; stroke: #8b5cf6; }
+      .product-text { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 600; fill: #1e293b; }
+      .product-status { font-family: system-ui, -apple-system, sans-serif; font-size: 9px; fill: #64748b; }
+      .title { font-family: system-ui, -apple-system, sans-serif; font-size: 24px; font-weight: 700; fill: #1e3a8a; }
+      .subtitle { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; fill: #64748b; }
+      .arrow { stroke: #94a3b8; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+      .connector { stroke: #cbd5e1; stroke-width: 1.5; stroke-dasharray: 4,2; }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  
+  <!-- Title -->
+  <text x="400" y="35" text-anchor="middle" class="title">Magnolia Cloud Ecosystem</text>
+  <text x="400" y="55" text-anchor="middle" class="subtitle">8 Integrated Products Across 4 Layers</text>
+  
+  <!-- Layer 1: AI Orchestration (top) -->
+  <rect x="50" y="80" width="700" height="120" class="layer-bg" rx="8"/>
+  <text x="70" y="100" class="layer-title">AI ORCHESTRATION LAYER</text>
+  
+  <!-- magnolia-orchestration (foundation) -->
+  <rect x="80" y="110" width="180" height="70" class="product-box product-ai"/>
+  <text x="170" y="140" text-anchor="middle" class="product-text">magnolia-orchestration</text>
+  <text x="170" y="155" text-anchor="middle" class="product-status">AI Agent Framework</text>
+  <text x="170" y="168" text-anchor="middle" class="product-status">(In Development)</text>
+  
+  <!-- Magnolia-Marketing -->
+  <rect x="300" y="110" width="160" height="70" class="product-box product-ai"/>
+  <text x="380" y="140" text-anchor="middle" class="product-text">Magnolia-Marketing</text>
+  <text x="380" y="155" text-anchor="middle" class="product-status">5 Marketing Agents</text>
+  <text x="380" y="168" text-anchor="middle" class="product-status">(In Development)</text>
+  
+  <!-- Magnolia-Finance -->
+  <rect x="500" y="110" width="160" height="70" class="product-box product-ai"/>
+  <text x="580" y="140" text-anchor="middle" class="product-text">Magnolia-Finance</text>
+  <text x="580" y="155" text-anchor="middle" class="product-status">6 Finance Agents</text>
+  <text x="580" y="168" text-anchor="middle" class="product-status">(In Development)</text>
+  
+  <!-- Arrows from orchestration to Marketing/Finance -->
+  <path d="M260 145 L295 145" class="arrow"/>
+  <path d="M460 145 L495 145" class="arrow"/>
+  
+  <!-- Layer 2: Security -->
+  <rect x="50" y="220" width="700" height="120" class="layer-bg" rx="8"/>
+  <text x="70" y="240" class="layer-title">SECURITY LAYER</text>
+  
+  <!-- MSS -->
+  <rect x="80" y="250" width="140" height="70" class="product-box product-security"/>
+  <text x="150" y="280" text-anchor="middle" class="product-text">MSS</text>
+  <text x="150" y="295" text-anchor="middle" class="product-status">Firewall Security</text>
+  <text x="150" y="308" text-anchor="middle" class="product-status">(In Testing)</text>
+  
+  <!-- MSS-AI -->
+  <rect x="260" y="250" width="140" height="70" class="product-box product-security"/>
+  <text x="330" y="280" text-anchor="middle" class="product-text">MSS-AI</text>
+  <text x="330" y="295" text-anchor="middle" class="product-status">AI Security Assistant</text>
+  <text x="330" y="308" text-anchor="middle" class="product-status">(In Development)</text>
+  
+  <!-- mss-suite -->
+  <rect x="440" y="250" width="140" height="70" class="product-box product-security"/>
+  <text x="510" y="280" text-anchor="middle" class="product-text">mss-suite</text>
+  <text x="510" y="295" text-anchor="middle" class="product-status">Unified Installer</text>
+  <text x="510" y="308" text-anchor="middle" class="product-status">(In Development)</text>
+  
+  <!-- Arrows between security products -->
+  <path d="M220 285 L255 285" class="arrow"/>
+  <path d="M400 285 L435 285" class="arrow"/>
+  
+  <!-- Layer 3: Hosting -->
+  <rect x="50" y="360" width="350" height="120" class="layer-bg" rx="8"/>
+  <text x="70" y="380" class="layer-title">HOSTING LAYER</text>
+  
+  <!-- MAH -->
+  <rect x="80" y="390" width="180" height="70" class="product-box product-hosting"/>
+  <text x="170" y="420" text-anchor="middle" class="product-text">MAH</text>
+  <text x="170" y="435" text-anchor="middle" class="product-status">Hosting Management</text>
+  <text x="170" y="448" text-anchor="middle" class="product-status">(PreAlpha)</text>
+  
+  <!-- Layer 4: Planning -->
+  <rect x="420" y="360" width="330" height="120" class="layer-bg" rx="8"/>
+  <text x="440" y="380" class="layer-title">PLANNING LAYER</text>
+  
+  <!-- Planner -->
+  <rect x="450" y="390" width="180" height="70" class="product-box product-planning"/>
+  <text x="540" y="420" text-anchor="middle" class="product-text">Planner</text>
+  <text x="540" y="435" text-anchor="middle" class="product-status">Distributed Planning</text>
+  <text x="540" y="448" text-anchor="middle" class="product-status">(In Development)</text>
+  
+  <!-- Cross-layer connectors (dashed) -->
+  <line x1="170" y1="180" x2="170" y2="250" class="connector"/>
+  <line x1="170" y1="320" x2="170" y2="390" class="connector"/>
+  <line x1="510" y1="320" x2="540" y2="390" class="connector"/>
+  
+  <!-- Legend -->
+  <rect x="50" y="510" width="700" height="70" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" rx="4"/>
+  <text x="70" y="530" class="layer-title">LEGEND</text>
+  
+  <rect x="70" y="545" width="20" height="14" class="product-box product-ai"/>
+  <text x="95" y="556" class="product-status">AI Orchestration</text>
+  
+  <rect x="190" y="545" width="20" height="14" class="product-box product-security"/>
+  <text x="215" y="556" class="product-status">Security</text>
+  
+  <rect x="290" y="545" width="20" height="14" class="product-box product-hosting"/>
+  <text x="315" y="556" class="product-status">Hosting</text>
+  
+  <rect x="390" y="545" width="20" height="14" class="product-box product-planning"/>
+  <text x="415" y="556" class="product-status">Planning</text>
+  
+  <line x1="500" y1="552" x2="530" y2="552" class="arrow"/>
+  <text x="540" y="556" class="product-status">Data Flow</text>
+  
+  <line x1="620" y1="552" x2="650" y2="552" class="connector"/>
+  <text x="660" y="556" class="product-status">Integration</text>
+</svg>

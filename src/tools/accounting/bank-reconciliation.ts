@@ -423,13 +423,13 @@ export class BankReconciliation {
 
     // Difference
     lines.push('═'.repeat(width));
-    const statusIcon = result.isReconciled ? '✅' : '❌';
+    const statusIcon = result.isReconciled ? '' : '';
     lines.push(`${statusIcon} DIFFERENCE`.padEnd(45) + result.difference.format().padStart(25));
     lines.push('═'.repeat(width));
 
     if (!result.isReconciled) {
       lines.push('');
-      lines.push('⚠️  RECONCILIATION INCOMPLETE - Difference must be resolved');
+      lines.push('  RECONCILIATION INCOMPLETE - Difference must be resolved');
       
       if (result.unmatchedBankCount > 0) {
         lines.push(`   • ${result.unmatchedBankCount} unmatched bank transaction(s)`);

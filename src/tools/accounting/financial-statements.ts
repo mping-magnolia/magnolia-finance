@@ -398,7 +398,7 @@ export class FinancialStatements {
 
     if (!statement.isBalanced) {
       lines.push('');
-      lines.push('⚠️  WARNING: Balance sheet is not balanced!');
+      lines.push('  WARNING: Balance sheet is not balanced!');
     }
 
     return lines.join('\n');

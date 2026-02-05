@@ -1,0 +1,55 @@
+name: Security
+
+on:
+  schedule:
+    - cron: 'weekly'
+  push:
+    paths:
+      - 'package.json'
+      - 'package-lock.json'
+  pull_request:
+
+jobs:
+  dependency-review:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Review dependencies
+        uses: actions/dependency-review-action@v4
+        with:
+          fail-on-severity: high
+          license-check: true
+          base-ref: ${{ github.base_ref || 'main' }}
+          head-ref: ${{ github.head_ref }}
+
+  secret-scanning:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: TruffleHog
+        uses: trufflesecurity/trufflehog-action@master
+        with:
+          path: ./
+          extra_args: --entropy-threshold 80
+
+  vulnerability-alerts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Check for known vulnerabilities
+        run: npm audit --audit-level=moderate

@@ -55,7 +55,7 @@
 - **NSF SBIR Phase I:** Up to $275,000 for 6-12 months
 - **NIH SBIR Phase I:** Up to $293,861 for 6-12 months
 
-## Required Registrations (Completed ✅)
+## Required Registrations (Completed )
 
 - [x] SAM.gov Entity Registration (UEI: QP29PKEBT8F4)
 - [ ] Grants.gov Registration (requires SAM.gov first)

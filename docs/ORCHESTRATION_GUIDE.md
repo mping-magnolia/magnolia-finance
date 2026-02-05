@@ -1,5 +1,8 @@
 # Orchestration Guide
 
+**Version:** 1.0.0  
+**Date:** 2026-01-20
+
 ## Overview
 
 The Magnolia-Finance orchestration system enables multiple agents to work together in coordinated workflows. This guide explains how to use the orchestration system to execute multi-agent workflows.

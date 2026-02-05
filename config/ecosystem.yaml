@@ -1,0 +1,122 @@
+# Magnolia Ecosystem Configuration
+# This file defines the workspace and project registry for cross-project coordination.
+#
+# Security Notes:
+# - Use environment variable substitution for sensitive values: ${VAR_NAME}
+# - Project paths are validated to prevent path traversal
+# - Trust levels from .agent-config.json are enforced for elevated-security projects
+
+version: "1.0"
+
+# Workspace configuration
+workspace:
+  # Root directory relative to magnolia-orchestration
+  root: ".."
+  # Path to PowerShell coordination module (relative to workspace root)
+  coordinationModule: "scripts/agent-coordination.ps1"
+  # Central agent configuration file (relative to workspace root)
+  configFile: ".agent-config.json"
+  # Planner API endpoint for task management
+  # Default: Tailscale (requires network connection). Legacy: Vercel (deprecated Jan 2026)
+  plannerApi: "http://planner.test/api/v1"
+  # API key for Planner (use environment variable)
+  plannerApiKey: "${PLANNER_TEAM_ID}"
+
+# Project definitions
+# Each project has:
+#   - path: Relative path from workspace root
+#   - taskPrefix: Task ID prefix (e.g., MSS-001)
+#   - securityLevel: "elevated" or "standard"
+#   - context: List of context files to load for AI agents
+#   - selfManaged: (optional) Whether this project manages its own orchestration
+projects:
+  MSS:
+    path: "MSS"
+    taskPrefix: "MSS"
+    securityLevel: elevated
+    plannerRepo: "magnolia-secure-server"
+    context:
+      - "CLAUDE.md"
+      - ".claude/rules/security-review.md"
+    description: "Magnolia Secure Server - Firewall and intrusion prevention system"
+    language: "go"
+
+  planner:
+    path: "planner"
+    taskPrefix: "PLAN"
+    securityLevel: standard
+    plannerRepo: "planner"
+    context:
+      - "README.md"
+    description: "Task management and coordination API"
+    language: "typescript"
+
+  magnolia-orchestration:
+    path: "magnolia-orchestration"
+    taskPrefix: "ORCH"
+    securityLevel: standard
+    selfManaged: true
+    plannerRepo: "magnolia-orchestration"
+    context:
+      - "README.md"
+    description: "Agent orchestration and coordination system"
+    language: "typescript"
+
+  mss-ai:
+    path: "mss-ai"
+    taskPrefix: "AI"
+    securityLevel: standard
+    plannerRepo: "mss-ai"
+    context: []
+    description: "AI-powered security analysis for MSS"
+    language: "go"
+
+  MAH:
+    path: "MAH"
+    taskPrefix: "MAH"
+    securityLevel: standard
+    plannerRepo: "MAH"
+    context: []
+    description: "Magnolia Administration Hub"
+    language: "go"
+
+# Security levels define access control:
+# - elevated: Requires high trust level agents, additional validation
+# - standard: Normal access, basic trust level sufficient
+securityLevels:
+  elevated:
+    requiredTrustLevel: "high"
+    requiresAuditLog: true
+    allowedAgents:
+      - "Claude"
+      - "Copilot"
+      - "Cline"
+      - "Continue"
+      - "Manual"
+  standard:
+    requiredTrustLevel: "low"
+    requiresAuditLog: false
+    allowedAgents: "*"
+
+# Valid agent names (for input validation)
+validAgents:
+  - "Copilot"
+  - "Claude"
+  - "Cline"
+  - "Continue"
+  - "Grok"
+  - "Qwen30B"
+  - "Qwen7B"
+  - "Manual"
+
+# Valid task types (for input validation)
+validTaskTypes:
+  - "Build"
+  - "Test"
+  - "Git"
+  - "Deploy"
+  - "Review"
+  - "Debug"
+  - "Gen"
+  - "Serve"
+  - "Dev"

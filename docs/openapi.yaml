@@ -1,0 +1,2318 @@
+openapi: 3.0.3
+info:
+  title: Magnolia Finance API
+  description: Financial management platform API for accounts, banking, budgeting, expenses, invoicing, payroll, and reporting.
+  version: 1.0.0
+  contact:
+    name: Magnolia Finance Team
+    email: support@magnolia-finance.com
+
+servers:
+  - url: http://localhost:3000/api/v1
+    description: Development server
+  - url: https://api.magnolia-finance.com/api/v1
+    description: Production server
+
+tags:
+  - name: Accounts
+    description: Chart of accounts and journal entries
+  - name: Banking
+    description: Bank account connections and transactions
+  - name: Budgeting
+    description: Budget management and variance analysis
+  - name: Expenses
+    description: Employee expense management
+  - name: Invoicing
+    description: Customer invoices and payments
+  - name: Payroll
+    description: Employee payroll processing
+  - name: Reporting
+    description: Financial reports and statements
+
+paths:
+  /accounts:
+    get:
+      tags:
+        - Accounts
+      summary: List all accounts
+      parameters:
+        - in: query
+          name: type
+          schema:
+            type: string
+            enum: [asset, liability, equity, revenue, expense]
+          description: Filter by account type
+        - in: query
+          name: status
+          schema:
+            type: string
+            enum: [active, inactive, suspended]
+          description: Filter by account status
+      responses:
+        '200':
+          description: List of accounts
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Account'
+    post:
+      tags:
+        - Accounts
+      summary: Create a new account
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateAccountRequest'
+      responses:
+        '201':
+          description: Account created successfully
+        '400':
+          description: Invalid request
+
+  /accounts/{id}:
+    get:
+      tags:
+        - Accounts
+      summary: Get account by ID
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Account details
+        '404':
+          description: Account not found
+    put:
+      tags:
+        - Accounts
+      summary: Update account
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/UpdateAccountRequest'
+      responses:
+        '200':
+          description: Account updated
+        '400':
+          description: Invalid request
+    delete:
+      tags:
+        - Accounts
+      summary: Delete account
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Account deleted
+        '400':
+          description: Cannot delete account
+
+  /trial-balance:
+    get:
+      tags:
+        - Accounts
+      summary: Generate trial balance
+      parameters:
+        - in: query
+          name: asOfDate
+          schema:
+            type: string
+            format: date
+          description: Balance as of date
+      responses:
+        '200':
+          description: Trial balance report
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TrialBalance'
+
+  /journal-entries:
+    get:
+      tags:
+        - Accounts
+      summary: List journal entries
+      parameters:
+        - in: query
+          name: startDate
+          schema:
+            type: string
+            format: date
+        - in: query
+          name: endDate
+          schema:
+            type: string
+            format: date
+        - in: query
+          name: status
+          schema:
+            type: string
+            enum: [draft, pending_approval, approved, posted, reversed, voided]
+      responses:
+        '200':
+          description: List of journal entries
+    post:
+      tags:
+        - Accounts
+      summary: Create journal entry
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateJournalEntryRequest'
+      responses:
+        '201':
+          description: Journal entry created
+
+  /journal-entries/{id}:
+    get:
+      tags:
+        - Accounts
+      summary: Get journal entry by ID
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Journal entry details
+    post:
+      tags:
+        - Accounts
+      summary: Approve journal entry
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Journal entry approved
+
+  /journal-entries/{id}/post:
+    post:
+      tags:
+        - Accounts
+      summary: Post journal entry
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Journal entry posted
+
+  /employees:
+    get:
+      tags:
+        - Payroll
+      summary: List employees
+      parameters:
+        - in: query
+          name: status
+          schema:
+            type: string
+            enum: [active, inactive, terminated]
+        - in: query
+          name: departmentId
+          schema:
+            type: string
+      responses:
+        '200':
+          description: List of employees
+    post:
+      tags:
+        - Payroll
+      summary: Create employee
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateEmployeeRequest'
+      responses:
+        '201':
+          description: Employee created
+
+  /employees/{id}:
+    get:
+      tags:
+        - Payroll
+      summary: Get employee by ID
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Employee details
+    put:
+      tags:
+        - Payroll
+      summary: Update employee
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Employee updated
+    delete:
+      tags:
+        - Payroll
+      summary: Terminate employee
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - terminationDate
+              properties:
+                terminationDate:
+                  type: string
+                  format: date
+      responses:
+        '200':
+          description: Employee terminated
+
+  /payroll-runs:
+    get:
+      tags:
+        - Payroll
+      summary: List payroll runs
+      parameters:
+        - in: query
+          name: status
+          schema:
+            type: string
+            enum: [draft, calculated, approved, processed, cancelled]
+        - in: query
+          name: startDate
+          schema:
+            type: string
+            format: date
+        - in: query
+          name: endDate
+          schema:
+            type: string
+            format: date
+      responses:
+        '200':
+          description: List of payroll runs
+    post:
+      tags:
+        - Payroll
+      summary: Create payroll run
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreatePayrollRunRequest'
+      responses:
+        '201':
+          description: Payroll run created
+
+  /payroll-runs/{id}:
+    get:
+      tags:
+        - Payroll
+      summary: Get payroll run by ID
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Payroll run details
+
+  /payroll-runs/{id}/calculate:
+    post:
+      tags:
+        - Payroll
+      summary: Calculate payroll
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Payroll calculated
+
+  /payroll-runs/{id}/approve:
+    post:
+      tags:
+        - Payroll
+      summary: Approve payroll
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                approverId:
+                  type: string
+      responses:
+        '200':
+          description: Payroll approved
+
+  /payroll-runs/{id}/process:
+    post:
+      tags:
+        - Payroll
+      summary: Process payroll
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Payroll processed
+
+  /payroll-runs/{id}/entries:
+    get:
+      tags:
+        - Payroll
+      summary: Get payroll entries
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: List of payroll entries
+
+  /deductions:
+    get:
+      tags:
+        - Payroll
+      summary: List employee deductions
+      parameters:
+        - in: query
+          name: employeeId
+          required: true
+          schema:
+            type: string
+        - in: query
+          name: includeInactive
+          schema:
+            type: boolean
+      responses:
+        '200':
+          description: List of deductions
+    post:
+      tags:
+        - Payroll
+      summary: Create deduction
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateDeductionRequest'
+      responses:
+        '201':
+          description: Deduction created
+
+  /deductions/{id}:
+    get:
+      tags:
+        - Payroll
+      summary: Get deduction by ID
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Deduction details
+    put:
+      tags:
+        - Payroll
+      summary: Update deduction
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Deduction updated
+    delete:
+      tags:
+        - Payroll
+      summary: Delete deduction
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Deduction deleted
+
+  /invoices:
+    get:
+      tags:
+        - Invoicing
+      summary: List invoices
+      parameters:
+        - in: query
+          name: customerId
+          required: true
+          schema:
+            type: string
+        - in: query
+          name: status
+          schema:
+            type: string
+      responses:
+        '200':
+          description: List of invoices
+    post:
+      tags:
+        - Invoicing
+      summary: Create invoice
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateInvoiceRequest'
+      responses:
+        '201':
+          description: Invoice created
+
+  /invoices/{id}:
+    get:
+      tags:
+        - Invoicing
+      summary: Get invoice by ID
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Invoice details
+    put:
+      tags:
+        - Invoicing
+      summary: Update invoice
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Invoice updated
+
+  /invoices/{id}/send:
+    post:
+      tags:
+        - Invoicing
+      summary: Send invoice
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Invoice sent
+
+  /invoices/{id}/paid:
+    post:
+      tags:
+        - Invoicing
+      summary: Mark invoice as paid
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - amount
+              properties:
+                amount:
+                  type: number
+      responses:
+        '200':
+          description: Invoice marked as paid
+
+  /invoices/{id}/cancel:
+    post:
+      tags:
+        - Invoicing
+      summary: Cancel invoice
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Invoice cancelled
+
+  /payments:
+    get:
+      tags:
+        - Invoicing
+      summary: List payments
+      parameters:
+        - in: query
+          name: customerId
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: List of payments
+    post:
+      tags:
+        - Invoicing
+      summary: Create payment
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreatePaymentRequest'
+      responses:
+        '201':
+          description: Payment created
+
+  /payments/{id}:
+    get:
+      tags:
+        - Invoicing
+      summary: Get payment by ID
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Payment details
+
+  /payments/{id}/apply:
+    post:
+      tags:
+        - Invoicing
+      summary: Apply payment to invoices
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Payment applied
+
+  /credit-memos:
+    get:
+      tags:
+        - Invoicing
+      summary: List credit memos
+      parameters:
+        - in: query
+          name: customerId
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: List of credit memos
+    post:
+      tags:
+        - Invoicing
+      summary: Create credit memo
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateCreditMemoRequest'
+      responses:
+        '201':
+          description: Credit memo created
+
+  /credit-memos/{id}:
+    get:
+      tags:
+        - Invoicing
+      summary: Get credit memo by ID
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Credit memo details
+
+  /credit-memos/{id}/approve:
+    post:
+      tags:
+        - Invoicing
+      summary: Approve credit memo
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Credit memo approved
+
+  /recurring-invoices:
+    get:
+      tags:
+        - Invoicing
+      summary: List recurring invoices
+      parameters:
+        - in: query
+          name: customerId
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: List of recurring invoices
+    post:
+      tags:
+        - Invoicing
+      summary: Create recurring invoice
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateRecurringInvoiceRequest'
+      responses:
+        '201':
+          description: Recurring invoice created
+
+  /recurring-invoices/{id}:
+    get:
+      tags:
+        - Invoicing
+      summary: Get recurring invoice by ID
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Recurring invoice details
+    put:
+      tags:
+        - Invoicing
+      summary: Update recurring invoice
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Recurring invoice updated
+    delete:
+      tags:
+        - Invoicing
+      summary: Delete recurring invoice
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Recurring invoice deleted
+
+  /bank-accounts:
+    get:
+      tags:
+        - Banking
+      summary: List bank accounts
+      parameters:
+        - in: query
+          name: organizationId
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: List of bank accounts
+    post:
+      tags:
+        - Banking
+      summary: Create bank account
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateBankAccountRequest'
+      responses:
+        '201':
+          description: Bank account created
+
+  /bank-accounts/{id}:
+    get:
+      tags:
+        - Banking
+      summary: Get bank account by ID
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Bank account details
+    put:
+      tags:
+        - Banking
+      summary: Update bank account
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Bank account updated
+    delete:
+      tags:
+        - Banking
+      summary: Delete bank account
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Bank account deleted
+
+  /bank-accounts/{id}/sync:
+    post:
+      tags:
+        - Banking
+      summary: Sync account balance
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Account synced
+
+  /transactions:
+    get:
+      tags:
+        - Banking
+      summary: List bank transactions
+      parameters:
+        - in: query
+          name: bankAccountId
+          required: true
+          schema:
+            type: string
+        - in: query
+          name: startDate
+          schema:
+            type: string
+            format: date
+        - in: query
+          name: endDate
+          schema:
+            type: string
+            format: date
+        - in: query
+          name: transactionType
+          schema:
+            type: string
+      responses:
+        '200':
+          description: List of transactions
+
+  /transactions/import/csv:
+    post:
+      tags:
+        - Banking
+      summary: Import CSV transactions
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - content
+                - bankAccountId
+              properties:
+                content:
+                  type: string
+                bankAccountId:
+                  type: string
+                columnMapping:
+                  type: object
+      responses:
+        '201':
+          description: Transactions imported
+
+  /reconciliations:
+    get:
+      tags:
+        - Banking
+      summary: List reconciliations
+      parameters:
+        - in: query
+          name: bankAccountId
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: List of reconciliations
+    post:
+      tags:
+        - Banking
+      summary: Start reconciliation
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateReconciliationRequest'
+      responses:
+        '201':
+          description: Reconciliation started
+
+  /reconciliations/{id}:
+    get:
+      tags:
+        - Banking
+      summary: Get reconciliation by ID
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Reconciliation details
+
+  /reconciliations/{id}/match:
+    post:
+      tags:
+        - Banking
+      summary: Match transactions
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Transactions matched
+
+  /reconciliations/{id}/complete:
+    post:
+      tags:
+        - Banking
+      summary: Complete reconciliation
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Reconciliation completed
+
+  /cash-position:
+    get:
+      tags:
+        - Banking
+      summary: Get cash position
+      parameters:
+        - in: query
+          name: organizationId
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Cash position details
+
+  /cash-flow-forecast:
+    get:
+      tags:
+        - Banking
+      summary: Get cash flow forecast
+      parameters:
+        - in: query
+          name: organizationId
+          required: true
+          schema:
+            type: string
+        - in: query
+          name: days
+          schema:
+            type: integer
+            default: 30
+      responses:
+        '200':
+          description: Cash flow forecast
+
+  /budgets:
+    get:
+      tags:
+        - Budgeting
+      summary: List budgets
+      parameters:
+        - in: query
+          name: organizationId
+          required: true
+          schema:
+            type: string
+        - in: query
+          name: fiscalYear
+          schema:
+            type: integer
+        - in: query
+          name: status
+          schema:
+            type: string
+      responses:
+        '200':
+          description: List of budgets
+    post:
+      tags:
+        - Budgeting
+      summary: Create budget
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateBudgetRequest'
+      responses:
+        '201':
+          description: Budget created
+
+  /budgets/{id}:
+    get:
+      tags:
+        - Budgeting
+      summary: Get budget by ID
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Budget details
+    put:
+      tags:
+        - Budgeting
+      summary: Update budget
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Budget updated
+
+  /budgets/{id}/approve:
+    post:
+      tags:
+        - Budgeting
+      summary: Approve budget
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Budget approved
+
+  /budgets/{id}/activate:
+    post:
+      tags:
+        - Budgeting
+      summary: Activate budget
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Budget activated
+
+  /budgets/{id}/variance/report:
+    get:
+      tags:
+        - Budgeting
+      summary: Get variance report
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+        - in: query
+          name: fiscalYear
+          required: true
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: Variance report
+
+  /budget-lines:
+    post:
+      tags:
+        - Budgeting
+      summary: Create budget line
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateBudgetLineRequest'
+      responses:
+        '201':
+          description: Budget line created
+
+  /budget-lines/{id}:
+    get:
+      tags:
+        - Budgeting
+      summary: Get budget line by ID
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Budget line details
+    put:
+      tags:
+        - Budgeting
+      summary: Update budget line
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Budget line updated
+    delete:
+      tags:
+        - Budgeting
+      summary: Delete budget line
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Budget line deleted
+
+  /expense-reports:
+    get:
+      tags:
+        - Expenses
+      summary: List expense reports
+      parameters:
+        - in: query
+          name: employeeId
+          required: true
+          schema:
+            type: string
+        - in: query
+          name: status
+          schema:
+            type: string
+      responses:
+        '200':
+          description: List of expense reports
+    post:
+      tags:
+        - Expenses
+      summary: Create expense report
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateExpenseReportRequest'
+      responses:
+        '201':
+          description: Expense report created
+
+  /expense-reports/{id}:
+    get:
+      tags:
+        - Expenses
+      summary: Get expense report by ID
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Expense report details
+    put:
+      tags:
+        - Expenses
+      summary: Update expense report
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Expense report updated
+
+  /expense-reports/{id}/submit:
+    post:
+      tags:
+        - Expenses
+      summary: Submit expense report
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Expense report submitted
+
+  /expense-reports/{id}/approve:
+    post:
+      tags:
+        - Expenses
+      summary: Approve expense report
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Expense report approved
+
+  /expense-reports/{id}/reject:
+    post:
+      tags:
+        - Expenses
+      summary: Reject expense report
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - reason
+              properties:
+                reason:
+                  type: string
+      responses:
+        '200':
+          description: Expense report rejected
+
+  /expense-reports/{id}/reimburse:
+    post:
+      tags:
+        - Expenses
+      summary: Mark expense report as reimbursed
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Expense report reimbursed
+
+  /expense-items:
+    post:
+      tags:
+        - Expenses
+      summary: Create expense item
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateExpenseItemRequest'
+      responses:
+        '201':
+          description: Expense item created
+
+  /expense-items/{id}:
+    get:
+      tags:
+        - Expenses
+      summary: Get expense item by ID
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Expense item details
+    put:
+      tags:
+        - Expenses
+      summary: Update expense item
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Expense item updated
+    delete:
+      tags:
+        - Expenses
+      summary: Delete expense item
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Expense item deleted
+
+  /policies:
+    get:
+      tags:
+        - Expenses
+      summary: List expense policies
+      parameters:
+        - in: query
+          name: organizationId
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: List of policies
+    post:
+      tags:
+        - Expenses
+      summary: Create expense policy
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateExpensePolicyRequest'
+      responses:
+        '201':
+          description: Policy created
+
+  /policies/{id}:
+    get:
+      tags:
+        - Expenses
+      summary: Get policy by ID
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Policy details
+    put:
+      tags:
+        - Expenses
+      summary: Update policy
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Policy updated
+    delete:
+      tags:
+        - Expenses
+      summary: Delete policy
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Policy deleted
+
+  /mileage:
+    get:
+      tags:
+        - Expenses
+      summary: List mileage records
+      parameters:
+        - in: query
+          name: employeeId
+          required: true
+          schema:
+            type: string
+        - in: query
+          name: startDate
+          schema:
+            type: string
+            format: date
+        - in: query
+          name: endDate
+          schema:
+            type: string
+            format: date
+      responses:
+        '200':
+          description: List of mileage records
+    post:
+      tags:
+        - Expenses
+      summary: Create mileage record
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateMileageRecordRequest'
+      responses:
+        '201':
+          description: Mileage record created
+
+  /mileage/{id}:
+    get:
+      tags:
+        - Expenses
+      summary: Get mileage record by ID
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Mileage record details
+    put:
+      tags:
+        - Expenses
+      summary: Update mileage record
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Mileage record updated
+    delete:
+      tags:
+        - Expenses
+      summary: Delete mileage record
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Mileage record deleted
+
+  /mileage/summary:
+    get:
+      tags:
+        - Expenses
+      summary: Get mileage summary
+      parameters:
+        - in: query
+          name: employeeId
+          required: true
+          schema:
+            type: string
+        - in: query
+          name: startDate
+          required: true
+          schema:
+            type: string
+            format: date
+        - in: query
+          name: endDate
+          required: true
+          schema:
+            type: string
+            format: date
+      responses:
+        '200':
+          description: Mileage summary
+
+  /reports/balance-sheet:
+    get:
+      tags:
+        - Reporting
+      summary: Generate balance sheet
+      parameters:
+        - in: query
+          name: organizationId
+          required: true
+          schema:
+            type: string
+        - in: query
+          name: endDate
+          schema:
+            type: string
+            format: date
+      responses:
+        '200':
+          description: Balance sheet report
+
+  /reports/income-statement:
+    get:
+      tags:
+        - Reporting
+      summary: Generate income statement
+      parameters:
+        - in: query
+          name: organizationId
+          required: true
+          schema:
+            type: string
+        - in: query
+          name: startDate
+          schema:
+            type: string
+            format: date
+        - in: query
+          name: endDate
+          schema:
+            type: string
+            format: date
+      responses:
+        '200':
+          description: Income statement report
+
+  /reports/cash-flow-statement:
+    get:
+      tags:
+        - Reporting
+      summary: Generate cash flow statement
+      parameters:
+        - in: query
+          name: organizationId
+          required: true
+          schema:
+            type: string
+        - in: query
+          name: startDate
+          schema:
+            type: string
+            format: date
+        - in: query
+          name: endDate
+          schema:
+            type: string
+            format: date
+      responses:
+        '200':
+          description: Cash flow statement report
+
+  /reports/trial-balance:
+    get:
+      tags:
+        - Reporting
+      summary: Generate trial balance
+      parameters:
+        - in: query
+          name: asOfDate
+          schema:
+            type: string
+            format: date
+      responses:
+        '200':
+          description: Trial balance report
+
+components:
+  schemas:
+    Account:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        accountNumber:
+          type: string
+        name:
+          type: string
+        type:
+          type: string
+          enum: [asset, liability, equity, revenue, expense]
+        status:
+          type: string
+          enum: [active, inactive, suspended]
+        balance:
+          type: number
+          format: decimal
+        currency:
+          type: string
+          default: USD
+
+    CreateAccountRequest:
+      type: object
+      required:
+        - accountNumber
+        - name
+        - type
+      properties:
+        accountNumber:
+          type: string
+        name:
+          type: string
+        type:
+          type: string
+          enum: [asset, liability, equity, revenue, expense]
+        parentAccountId:
+          type: string
+          format: uuid
+        currency:
+          type: string
+          default: USD
+        description:
+          type: string
+
+    UpdateAccountRequest:
+      type: object
+      properties:
+        name:
+          type: string
+        status:
+          type: string
+          enum: [active, inactive, suspended]
+        description:
+          type: string
+
+    TrialBalance:
+      type: object
+      properties:
+        asOfDate:
+          type: string
+          format: date-time
+        accounts:
+          type: array
+          items:
+            type: object
+            properties:
+              accountId:
+                type: string
+              accountNumber:
+                type: string
+              accountName:
+                type: string
+              accountType:
+                type: string
+              balance:
+                type: number
+        totalDebits:
+          type: number
+        totalCredits:
+          type: number
+        isBalanced:
+          type: boolean
+
+    JournalEntry:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        entryNumber:
+          type: string
+        entryDate:
+          type: string
+          format: date
+        status:
+          type: string
+          enum: [draft, pending_approval, approved, posted, reversed, voided]
+        description:
+          type: string
+        totalDebit:
+          type: number
+        totalCredit:
+          type: number
+        lines:
+          type: array
+          items:
+            $ref: '#/components/schemas/JournalEntryLine'
+
+    JournalEntryLine:
+      type: object
+      properties:
+        id:
+          type: string
+        accountId:
+          type: string
+          format: uuid
+        entryType:
+          type: string
+          enum: [debit, credit]
+        amount:
+          type: number
+        description:
+          type: string
+
+    CreateJournalEntryRequest:
+      type: object
+      required:
+        - entryDate
+        - fiscalPeriod
+        - lines
+      properties:
+        entryDate:
+          type: string
+          format: date
+        fiscalPeriod:
+          type: integer
+        description:
+          type: string
+        currency:
+          type: string
+        lines:
+          type: array
+          items:
+            type: object
+            required:
+              - accountId
+              - entryType
+              - amount
+            properties:
+              accountId:
+                type: string
+                format: uuid
+              entryType:
+                type: string
+                enum: [debit, credit]
+              amount:
+                type: number
+              description:
+                type: string
+
+    CreateEmployeeRequest:
+      type: object
+      required:
+        - employeeNumber
+        - firstName
+        - lastName
+        - email
+        - hireDate
+        - employmentType
+        - payFrequency
+        - payType
+      properties:
+        employeeNumber:
+          type: string
+        firstName:
+          type: string
+        lastName:
+          type: string
+        email:
+          type: string
+        phone:
+          type: string
+        dateOfBirth:
+          type: string
+          format: date
+        hireDate:
+          type: string
+          format: date
+        employmentType:
+          type: string
+          enum: [full_time, part_time, contractor, intern]
+        departmentId:
+          type: string
+        jobTitle:
+          type: string
+        managerId:
+          type: string
+        payFrequency:
+          type: string
+          enum: [weekly, biweekly, semimonthly, monthly]
+        payType:
+          type: string
+          enum: [salary, hourly, commission, mixed]
+        regularPayRate:
+          type: number
+        hourlyPayRate:
+          type: number
+
+    CreatePayrollRunRequest:
+      type: object
+      required:
+        - payPeriodStart
+        - payPeriodEnd
+        - payDate
+      properties:
+        payPeriodStart:
+          type: string
+          format: date
+        payPeriodEnd:
+          type: string
+          format: date
+        payDate:
+          type: string
+          format: date
+
+    CreateDeductionRequest:
+      type: object
+      required:
+        - employeeId
+        - deductionType
+        - amountType
+        - startDate
+      properties:
+        employeeId:
+          type: string
+        deductionType:
+          type: string
+          enum: [health_insurance, dental, vision, life_insurance, retirement_401k, hsa, fsa, union_dues, garnishment, child_support, other]
+        description:
+          type: string
+        amountType:
+          type: string
+          enum: [fixed, percentage, hours]
+        amount:
+          type: number
+        percentage:
+          type: number
+        isPreTax:
+          type: boolean
+        startDate:
+          type: string
+          format: date
+        endDate:
+          type: string
+          format: date
+
+    CreateInvoiceRequest:
+      type: object
+      required:
+        - customerId
+        - invoiceDate
+        - dueDate
+      properties:
+        customerId:
+          type: string
+        invoiceDate:
+          type: string
+          format: date
+        dueDate:
+          type: string
+          format: date
+        currencyCode:
+          type: string
+        paymentTerms:
+          type: string
+          enum: [due_on_receipt, net_15, net_30, net_45, net_60, net_90, custom]
+        notes:
+          type: string
+
+    CreatePaymentRequest:
+      type: object
+      required:
+        - customerId
+        - paymentDate
+        - paymentAmount
+        - paymentMethod
+      properties:
+        customerId:
+          type: string
+        paymentDate:
+          type: string
+          format: date
+        paymentAmount:
+          type: number
+        paymentMethod:
+          type: string
+          enum: [check, bank_transfer, credit_card, debit_card, cash, wire, ach, other]
+        referenceNumber:
+          type: string
+        bankAccountId:
+          type: string
+        notes:
+          type: string
+
+    CreateCreditMemoRequest:
+      type: object
+      required:
+        - customerId
+        - creditDate
+      properties:
+        customerId:
+          type: string
+        invoiceId:
+          type: string
+        creditDate:
+          type: string
+          format: date
+        reason:
+          type: string
+
+    CreateRecurringInvoiceRequest:
+      type: object
+      required:
+        - customerId
+        - frequency
+        - startDate
+      properties:
+        customerId:
+          type: string
+        templateInvoiceId:
+          type: string
+        frequency:
+          type: string
+          enum: [daily, weekly, biweekly, monthly, quarterly, annually]
+        dayOfMonth:
+          type: integer
+        dayOfWeek:
+          type: integer
+        startDate:
+          type: string
+          format: date
+        endDate:
+          type: string
+          format: date
+
+    CreateBankAccountRequest:
+      type: object
+      required:
+        - organizationId
+        - bankName
+        - accountName
+        - accountType
+      properties:
+        organizationId:
+          type: string
+        bankName:
+          type: string
+        accountName:
+          type: string
+        accountType:
+          type: string
+          enum: [checking, savings, money_market, certificate_of_deposit, business_loans, credit_line, other]
+        accountNumberLastFour:
+          type: string
+        routingNumber:
+          type: string
+        currencyCode:
+          type: string
+
+    CreateReconciliationRequest:
+      type: object
+      required:
+        - bankAccountId
+        - statementDate
+        - endingBalance
+      properties:
+        bankAccountId:
+          type: string
+        statementDate:
+          type: string
+          format: date
+        endingBalance:
+          type: number
+
+    CreateBudgetRequest:
+      type: object
+      required:
+        - organizationId
+        - budgetName
+        - budgetType
+        - fiscalYear
+        - startDate
+        - endDate
+      properties:
+        organizationId:
+          type: string
+        budgetName:
+          type: string
+        budgetType:
+          type: string
+          enum: [operational, capital, project, departmental, zero_based]
+        fiscalYear:
+          type: integer
+        startDate:
+          type: string
+          format: date
+        endDate:
+          type: string
+          format: date
+
+    CreateBudgetLineRequest:
+      type: object
+      required:
+        - budgetId
+        - periodType
+      properties:
+        budgetId:
+          type: string
+        accountId:
+          type: string
+        departmentId:
+          type: string
+        costCenterId:
+          type: string
+        projectId:
+          type: string
+        periodType:
+          type: string
+          enum: [monthly, quarterly, annually]
+        amounts:
+          type: object
+          properties:
+            january:
+              type: number
+            february:
+              type: number
+            march:
+              type: number
+            april:
+              type: number
+            may:
+              type: number
+            june:
+              type: number
+            july:
+              type: number
+            august:
+              type: number
+            september:
+              type: number
+            october:
+              type: number
+            november:
+              type: number
+            december:
+              type: number
+
+    CreateExpenseReportRequest:
+      type: object
+      required:
+        - employeeId
+        - reportName
+        - reportDate
+      properties:
+        employeeId:
+          type: string
+        reportName:
+          type: string
+        reportDate:
+          type: string
+          format: date
+        currencyCode:
+          type: string
+        reimbursementMethod:
+          type: string
+          enum: [payroll, direct_deposit, check, expense_card]
+        notes:
+          type: string
+
+    CreateExpenseItemRequest:
+      type: object
+      required:
+        - expenseReportId
+        - expenseDate
+        - merchantName
+        - amount
+        - paymentMethod
+      properties:
+        expenseReportId:
+          type: string
+        expenseDate:
+          type: string
+          format: date
+        merchantName:
+          type: string
+        categoryId:
+          type: string
+        amount:
+          type: number
+        currencyCode:
+          type: string
+        taxAmount:
+          type: number
+        taxCode:
+          type: string
+        description:
+          type: string
+        receiptUrl:
+          type: string
+        paymentMethod:
+          type: string
+          enum: [personal_card, corporate_card, cash, bank_transfer, other]
+        isPersonallyIncurred:
+          type: boolean
+        isReimbursable:
+          type: boolean
+
+    CreateExpensePolicyRequest:
+      type: object
+      required:
+        - organizationId
+        - policyName
+        - policyType
+        - rules
+        - effectiveDate
+      properties:
+        organizationId:
+          type: string
+        policyName:
+          type: string
+        policyType:
+          type: string
+          enum: [expense_limit, category_limit, merchant_restriction, receipt_required, approval_required, time_period]
+        rules:
+          type: array
+          items:
+            type: object
+        effectiveDate:
+          type: string
+          format: date
+        endDate:
+          type: string
+          format: date
+
+    CreateMileageRecordRequest:
+      type: object
+      required:
+        - employeeId
+        - tripDate
+        - distanceMiles
+      properties:
+        employeeId:
+          type: string
+        tripDate:
+          type: string
+          format: date
+        startLocation:
+          type: string
+        endLocation:
+          type: string
+        distanceMiles:
+          type: number
+        tripPurpose:
+          type: string
+        vehicleType:
+          type: string
+          enum: [personal, company, rental, public_transit]
+        mileageRate:
+          type: number
+
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+
+security:
+  - bearerAuth: []

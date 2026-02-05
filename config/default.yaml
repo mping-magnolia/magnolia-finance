@@ -1,0 +1,645 @@
+# Magnolia Orchestration Default Configuration
+# This file contains all default configuration values
+# Override these by creating development.yaml or production.yaml
+
+# Server configuration
+server:
+  port: 3001
+  host: 127.0.0.1
+  allowedOrigins: []
+  apiKey: ""
+
+# Shell configuration
+shell:
+  default: gitbash
+  windows:
+    gitbash:
+      path: "C:\\Program Files\\Git\\bin\\bash.exe"
+      args: ["-l", "-i"]
+    powershell:
+      path: "powershell.exe"
+      args: ["-NoProfile", "-Command"]
+  unix:
+    bash:
+      path: "/bin/bash"
+      args: ["-l"]
+    zsh:
+      path: "/bin/zsh"
+      args: ["-l"]
+
+# Ollama configuration
+ollama:
+  baseUrl: http://localhost:11434
+  timeout: 300000  # 5 minutes
+  models:
+    primary: deepseek-coder-v2:16b-optimized  # Optimized for 16GB VRAM (reduced context, prevents OOM)
+    code: deepseek-coder-v2:16b-optimized    # Code-focused tasks with VRAM optimization
+    fast: qwen2.5:7b                          # Fast fallback for simple tasks (5GB VRAM, very safe)
+    large: qwen3-coder:30b                    # Large context tasks (use carefully, 18GB VRAM)
+    reasoning: deepseek-r1:7b                 # Reasoning tasks (5GB VRAM)
+    embedding: nomic-embed-text
+
+# AI Model configuration
+models:
+  # Anthropic Claude models
+  anthropic:
+    sonnet: claude-3-5-sonnet-20241022
+    haiku: claude-3-5-haiku-20241022
+    opus: claude-3-opus-20240229
+  # OpenAI models
+  openai:
+    gpt4o: gpt-4o
+    gpt4oMini: gpt-4o-mini
+    gpt4Turbo: gpt-4-turbo
+  # Google models
+  google:
+    geminiFlash: gemini-1.5-flash
+    geminiPro: gemini-1.5-pro
+  # Pricing (USD per 1M tokens)
+  pricing:
+    claude-3-5-sonnet:
+      input: 0.003
+      output: 0.015
+    claude-3-5-haiku:
+      input: 0.0008
+      output: 0.004
+    claude-3-opus:
+      input: 0.015
+      output: 0.075
+    gpt-4o:
+      input: 0.005
+      output: 0.015
+    gpt-4o-mini:
+      input: 0.00015
+      output: 0.0006
+  # Model categories for cost optimization
+  expensive:
+    - gpt-4o
+    - gpt-4-turbo
+    - claude-3-opus
+    - claude-3-5-sonnet
+  cheaper:
+    - gpt-4o-mini
+    - claude-3-5-haiku
+    - gemini-1.5-flash
+
+# Routing configuration
+routing:
+  enabled: true
+  thresholds:
+    simpleTokens: 50
+    mediumTokens: 200
+  fallbackToPrimary: true
+  # Specialized agent routing
+  specializedAgent:
+    confidenceThreshold: 0.3  # Minimum confidence to use specialized agent (0-1)
+  # Hybrid model routing (Phase 2)
+  hybrid:
+    enabled: true
+    capabilityThreshold: 0.5  # Minimum capability score to be considered capable
+    quotaThreshold: 20        # Minimum quota percentage to be considered available
+
+# Provider configuration
+providers:
+  enabled: true
+  primary: ollama
+  fallbackChain:
+    - ollama
+  credentials:
+    storePath: data/credentials.json
+    encryptionKey: ""
+
+# RAG configuration
+rag:
+  enabled: true
+  chunkSize: 1000
+  chunkOverlap: 200
+  topK: 5
+  vectorDbPath: ./data/vectors
+  # Auto-start index watcher when agents start working
+  autoStartWatcher: true  # Automatically start RAG index watcher if not running
+  # Query cache configuration (R10 prototype)
+  queryCache:
+    metricsLogInterval: 10  # Log cache metrics every N queries
+
+# Magnolia-specific configuration
+magnolia:
+  contextPath: ~/.mss-ai/mss-context.md
+  repositoriesPath: ~/.mss-ai/repositories.yaml
+  patternsPath: ~/.mss-ai/shared-patterns
+  repositories: []
+
+# Paths configuration
+paths:
+  # Base directory for agent coordination
+  aiAgentsDir: .ai-agents
+  # Subdirectories
+  tasks: .ai-agents/tasks
+  locks: .ai-agents/locks
+  evidence: .ai-agents/evidence
+  logs: .ai-agents/logs
+  messages: .ai-agents/messages
+  protocols: .ai-agents/protocols
+  # Executive files
+  knownIssues: .ai-agents/KNOWN_ISSUES.md
+  architecture: .ai-agents/executive/PROJECT_ARCHITECTURE.md
+  status: .ai-agents/executive/status.md
+  # Evidence subdirectories
+  phaseR2: .ai-agents/evidence/phase-R2
+  hallucinations: .ai-agents/evidence/hallucinations/latest.json
+  development: .ai-agents/evidence/development
+  # Container mounts
+  containerMounts:
+    - .ai-agents
+
+# CLI Integration paths
+cliPaths:
+  windows:
+    # npm global installations
+    - "%APPDATA%/npm/claude.cmd"
+    - "%APPDATA%/npm/claude.ps1"
+    - "%LOCALAPPDATA%/npm/claude.cmd"
+    - "%LOCALAPPDATA%/npm/claude.ps1"
+    # Scoped package location
+    - "%APPDATA%/npm/node_modules/@anthropic-ai/claude-cli/bin/claude"
+    # Direct node_modules
+    - node_modules/.bin/claude.cmd
+  unix:
+    - /usr/local/bin/claude
+    - /opt/homebrew/bin/claude
+    - "%HOME%/.npm-global/bin/claude"
+    - "%HOME%/.local/bin/claude"
+    - node_modules/.bin/claude
+
+# Timeouts configuration (all in milliseconds)
+timeouts:
+  # Agent response and operation timeouts
+  agentResponse: 300000        # 5 minutes
+  agentDefault: 0              # No timeout (wait indefinitely)
+  agentArchitecture: 240       # 4 minutes (in minutes, converted to ms)
+  agentFeature: 120            # 2 minutes (in minutes, converted to ms)
+  # CLI timeouts
+  cliDefault: 300000           # 5 minutes
+  ollamaDefault: 300000        # 5 minutes
+  # Coordination timeouts
+  operation: 30000             # 30 seconds
+  mcpMiddleware: 30000         # 30 seconds
+  toolExecution: 30000         # 30 seconds
+  # Task lock timeout
+  taskLock: 120                # 2 hours (in minutes)
+  # Resource lock timeouts (in milliseconds)
+  resourceLocks:
+    gitRepo: 300000            # 5 minutes
+    npmInstall: 600000         # 10 minutes
+    fileWrite: 120000          # 2 minutes
+    build: 900000              # 15 minutes
+  # Health and monitoring
+  idle: 60000                  # 1 minute
+  errorRecovery: 60000         # 1 minute
+  # Service availability
+  serviceProbe: 300000         # 5 minutes
+  serviceStale: 600000         # 10 minutes
+
+# Retry and backoff configuration
+retry:
+  maxAttempts: 3
+  maxRegistryRetries: 50       # For agent registry lock acquisition
+  backoffBaseMs: 2000
+  backoffCapMs: 60000
+  backoffJitterMs: 500
+
+# Concurrency limits
+concurrency:
+  maxProcesses: 12
+  maxAgentsDev: 2
+  maxAgentsProd: 5
+  maxInFlightPerRole: 100
+  queueHighWatermark: 100
+
+# Heartbeat configuration
+heartbeat:
+  intervalMs: 30000                  # 30 seconds
+  checkIntervalMs: 30000             # 30 seconds
+  maxAgeMs: 120000                   # 2 minutes
+  gracePeriodMs: 5000                # 5 seconds
+  lockGracePeriodMs: 10000           # 10 seconds
+  # Lock manager specific
+  lockIntervalMs: 120000             # 2 minutes
+  lockManagerGracePeriodMs: 300000   # 5 minutes
+
+# Health monitoring thresholds
+health:
+  eventLoopLagDegradedMs: 200
+  eventLoopLagUnhealthyMs: 500
+  eventLoopLagSamples: 3
+  cpuDegradedPercent: 90
+  cpuUnhealthyPercent: 95
+  memoryDegradedMultiplier: 1.2
+  memoryUnhealthyMultiplier: 1.5
+
+# Tray configuration
+tray:
+  enabled: true
+  tooltip: Magnolia Orchestration
+
+# Logging configuration
+logging:
+  level: info
+  file: ./logs/agent.log
+  structuredLogDir: .ai-agents/logs
+  maxAlertEntries: 100
+
+# Security configuration
+security:
+  encryptionKey: ""
+  auditLogPath: logs/audit
+  maxLogSize: 10485760         # 10 MB
+  logRetentionDays: 90
+
+# Rate limiting configuration
+rateLimiting:
+  enabled: true
+  endpoints: {}
+
+# Redis configuration
+redis:
+  enabled: false
+  host: 127.0.0.1
+  port: 6379
+  password: ""
+  url: redis://127.0.0.1:6379
+  cluster:
+    enabled: false
+    nodes: []
+
+# NATS configuration
+# COORD-001: NATS is optional - enable when running multi-agent swarms
+nats:
+  enabled: true
+  servers:
+    - nats://localhost:4222
+  name: magnolia-agent
+  token: ${NATS_TOKEN}
+  maxReconnectAttempts: 10
+  reconnectTimeWait: 2000
+  timeout: 5000
+  pingInterval: 30000
+
+# Alerts configuration
+alerts:
+  enabled: true
+  confidenceThreshold: 0.7
+  channels:
+    cli:
+      enabled: true
+      minSeverity: medium
+    file:
+      enabled: true
+      path: .ai-agents/evidence/hallucinations/latest.json
+      maxEntries: 100
+  hallucinations:
+    alertOnDetection: true
+    dailySummary: true
+
+# Approval gate configuration
+approvalGate:
+  enabled: true
+  maxHallucinations: 0
+  windowHours: 24
+  confidenceThreshold: 0.7
+  blockingSeverities:
+    - high
+    - critical
+  includeComplianceViolations: true
+  allowOverride: true
+
+# Tracing configuration
+tracing:
+  enabled: true
+  providers:
+    console:
+      enabled: true
+    langfuse:
+      enabled: false
+      publicKey: ""
+      secretKey: ""
+      host: https://cloud.langfuse.com
+  samplingRate: 1.0
+  maxAttributesPerSpan: 100
+  maxEventsPerSpan: 50
+
+# Session configuration
+session:
+  backend: sqlite
+  maxItems: 1000
+  ttlMs: 86400000              # 24 hours
+  persistOnChange: true
+  sqlite:
+    path: ./data/sessions.db
+  redis:
+    url: redis://localhost:6379/0
+  memory:
+    enabled: true
+
+# Process Manager configuration
+processManager:
+  enabled: true
+  maxProcesses: 10
+  heartbeatIntervalMs: 5000        # Changed from 30000 to 5000 (5s)
+  staleThresholdMs: 15000          # Changed from 90000 to 15000 (15s)
+  gracePeriodMs: 5000
+  maxRestartAttempts: 5
+  backoffBaseMs: 2000
+  backoffCapMs: 60000
+  backoffJitterMs: 500
+  restartCountResetMs: 900000      # 15 minutes
+  defaultTimeoutMs: 0
+
+  # Per-agent-type stale threshold overrides (P1-005)
+  staleThresholdOverrides:
+    architecture: 30000            # 30s for complex reasoning
+    feature: 15000                 # 15s default
+    testing: 20000                 # 20s for test execution
+    research: 30000                # 30s for research
+    planning: 10000                # 10s fast planning
+    development: 15000             # 15s default
+    executive: 20000               # 20s coordination
+
+  # ADR-025: Per-agent-type memory limits (in MB)
+  memoryLimits:
+    architecture: 4096             # 4GB - Large architecture design tasks
+    feature: 2048                  # 2GB - Feature development
+    testing: 2048                  # 2GB - Test execution and generation
+    research: 1024                 # 1GB - Research and analysis
+    planning: 1024                 # 1GB - Planning and task decomposition
+    development: 2048              # 2GB - General development (default)
+    executive: 2048                # 2GB - Executive decisions
+
+# Health Monitor configuration
+healthMonitor:
+  eventLoopLagDegradedMs: 200
+  eventLoopLagUnhealthyMs: 500
+  eventLoopLagSamples: 3
+  cpuDegradedPercent: 90
+  cpuUnhealthyPercent: 95
+  memoryDegradedMultiplier: 1.2
+  memoryUnhealthyMultiplier: 1.5
+  idleTimeoutMs: 60000
+
+# CLI Integration configuration
+cliIntegration:
+  claudeEnabled: true
+  copilotEnabled: true
+  cursorEnabled: false
+  minimaxEnabled: true
+  ollamaEnabled: true
+  xaiEnabled: true
+  defaultTimeoutMs: 300000
+  retryAttempts: 3
+  outputBufferLimit: 10485760
+
+# Service Availability configuration
+serviceAvailability:
+  enabled: true
+  probeIntervalMs: 300000
+  staleThresholdMs: 600000
+  maxFallbackDepth: 3
+  costBudget:
+    enabled: false
+    dailyLimitUsd: 50
+    sessionLimitUsd: 5
+  services: {}
+  timeoutMs: {}
+  retry:
+    maxAttempts: 2
+    backoffMs: 2000
+
+# Research tools configuration
+research:
+  tools:
+    arxiv:
+      enabled: true
+    semanticScholar:
+      enabled: true
+      apiKey: ""
+    braveSearch:
+      enabled: false
+      apiKey: ""
+
+# Messaging configuration
+messaging:
+  enabled: false
+  auth:
+    token: ""
+  tls:
+    enabled: false
+    ca: ""
+  backpressure:
+    maxInFlight: 100
+  retry:
+    maxAttempts: 3
+    backoffMs: 1000
+
+# Resilience configuration
+# PHASE9.5-2: Circuit breaker settings for external services
+resilience:
+  circuitBreakers:
+    # OpenAI API circuit breaker
+    openai:
+      enabled: true
+      failureThreshold: 3        # Open after 3 failures
+      cooldownMs: 30000          # Wait 30s before half-open
+      failureWindowMs: 60000     # Count failures in 60s window
+      successThreshold: 2         # Close after 2 successes
+    
+    # Ollama (local LLM) circuit breaker
+    ollama:
+      enabled: true
+      failureThreshold: 3
+      cooldownMs: 30000
+      failureWindowMs: 60000
+      successThreshold: 2
+    
+    # Langfuse tracing circuit breaker (more tolerant)
+    langfuse:
+      enabled: true
+      failureThreshold: 5        # More failures allowed
+      cooldownMs: 60000          # Longer cooldown
+      failureWindowMs: 120000    # Longer window
+      successThreshold: 2
+    
+    # NATS messaging circuit breaker
+    nats:
+      enabled: true
+      failureThreshold: 5
+      cooldownMs: 60000
+      failureWindowMs: 120000
+      successThreshold: 2
+    
+    # GitHub API circuit breaker
+    github-api:
+      enabled: true
+      failureThreshold: 5
+      cooldownMs: 60000
+      failureWindowMs: 120000
+      successThreshold: 2
+    
+    # Generic HTTP circuit breaker
+    http-generic:
+      enabled: true
+      failureThreshold: 5
+      cooldownMs: 30000
+      failureWindowMs: 60000
+      successThreshold: 2
+
+# Alerting configuration
+# PHASE9.5-6: Alert rules and notification channels
+alerting:
+  enabled: true
+  evaluationIntervalMs: 10000  # Evaluate rules every 10 seconds
+  aggregationWindowMs: 60000   # Aggregate alerts over 60 seconds
+  rules:
+    agent_unavailable:
+      threshold: 30000  # 30 seconds
+      severity: high
+      enabled: true
+      cooldownMs: 60000
+      autoRemediation: spawn_replacement_agent
+    error_rate_spike:
+      threshold: 0.05  # 5%
+      severity: medium
+      enabled: true
+      cooldownMs: 120000
+      autoRemediation: enable_circuit_breaker
+    queue_depth_critical:
+      threshold: 1000
+      severity: high
+      enabled: true
+      cooldownMs: 300000
+      autoRemediation: trigger_scaling
+    latency_slo_breach:
+      threshold: 5000  # 5s P99
+      severity: medium
+      enabled: true
+      cooldownMs: 180000
+    circuit_breaker_open:
+      severity: high
+      enabled: true
+      cooldownMs: 60000
+    high_memory_usage:
+      threshold: 90  # 90%
+      severity: high
+      enabled: true
+      cooldownMs: 120000
+      autoRemediation: restart_service
+    high_cpu_usage:
+      threshold: 80  # 80%
+      severity: high
+      enabled: true
+      cooldownMs: 120000
+      autoRemediation: restart_service
+  webhooks:
+    slack:
+      url: ""  # Configure in environment variable ALERTING_SLACK_WEBHOOK_URL
+      enabled: false
+      timeout: 5000
+      retries: 3
+    pagerduty:
+      url: ""  # Configure in environment variable ALERTING_PAGERDUTY_WEBHOOK_URL
+      enabled: false
+      timeout: 5000
+      retries: 3
+  email:
+    enabled: false
+    smtp:
+      host: ""  # Configure in environment variable ALERTING_SMTP_HOST
+      port: 587
+      secure: false  # Use TLS
+      auth:
+        user: ""  # Configure in environment variable ALERTING_SMTP_USER
+        pass: ""  # Configure in environment variable ALERTING_SMTP_PASS
+    from: "alerts@magnolia.local"
+    recipients:
+      critical: []  # e.g., ["oncall@example.com"]
+      high: []      # e.g., ["team@example.com"]
+      medium: []    # e.g., ["team@example.com"]
+      low: []
+
+# Docker agent sandboxing configuration
+agents:
+  # Feature flag to enable/disable Docker sandboxing
+  # Can be overridden with MAGNOLIA_USE_DOCKER environment variable
+  useDocker: false
+  
+  # Container configuration per agent type
+  # Resource limits and filesystem mounts can be customized per agent
+  containers:
+    development:
+      memory: "512m"
+      cpus: "0.5"
+      mounts:
+        readOnly: ["src", "config", "docs"]
+        readWrite: [".ai-agents/evidence/development", "logs"]
+    
+    planning:
+      memory: "256m"
+      cpus: "0.25"
+      mounts:
+        readOnly: ["src", "config", "docs", ".ai-agents/evidence"]
+        readWrite: [".ai-agents/tasks/planning", "logs"]
+    
+    research:
+      memory: "256m"
+      cpus: "0.25"
+      mounts:
+        readOnly: ["src", "config", "docs"]
+        readWrite: [".ai-agents/evidence/research", "logs"]
+    
+    executive:
+      memory: "512m"
+      cpus: "0.5"
+      mounts:
+        readOnly: ["src", "config", "docs"]
+        readWrite: [".ai-agents/evidence/executive", ".ai-agents/executive", "logs"]
+
+# Background Agents configuration
+# Auto-healing agents that run in the background for system maintenance
+backgroundAgents:
+  enabled: true
+
+  # WatcherAgent: Monitors file system changes and triggers builds
+  watcher:
+    enabled: true
+    watchPaths:
+      - src
+      - tests
+    debounceMs: 500
+    fileExtensions:
+      - .ts
+      - .js
+      - .tsx
+      - .jsx
+    ignorePatterns:
+      - node_modules
+      - dist
+      - .git
+      - "*.log"
+
+  # GuardianAgent: Health monitoring and auto-restart for failed agents
+  guardian:
+    enabled: true
+    healthCheckIntervalMs: 30000    # Check every 30 seconds
+    maxFailedHeartbeats: 3          # Restart after 3 missed heartbeats
+    autoRestartEnabled: true        # Automatically restart failed agents
+    restartDelayMs: 5000            # Wait 5s before restart
+
+# Swarm Experiments configuration
+swarm:
+  experiments:
+    defaultAgentTypes:
+      - research
+      - development
+    defaultParallelism: 3
+    timeoutMs: 300000              # 5 minutes
+    retryTransientFailures: true
+    maxAgents: 5

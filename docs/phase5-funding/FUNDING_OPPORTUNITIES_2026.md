@@ -20,7 +20,7 @@ With SAM.gov registration now complete, Magnolia Cloud LLC is positioned to purs
 ## Priority 1: IMMEDIATE ACTION (This Week)
 
 ### 1.1 Nashville Entrepreneur Center - Spring 2026 Accelerator
-**DEADLINE: January 9, 2026** ⚠️ URGENT
+**DEADLINE: January 9, 2026**  URGENT
 
 | Field | Details |
 |-------|---------|

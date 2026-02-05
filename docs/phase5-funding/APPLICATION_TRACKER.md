@@ -15,36 +15,36 @@
 
 ## Active Applications
 
-### 🟢 SUBMITTED
+###  SUBMITTED
 
 | Application | Type | Amount | Submit Date | Status | Next Action | Expected Decision |
 |-------------|------|--------|-------------|--------|-------------|-------------------|
-| SAM.gov Registration | Registration | N/A | 2026-01-08 | ⏳ IRS Validation | Wait | Jan 11-13 validation, Jan 18 active |
-| Nashville EC Accelerator | Accelerator | $5K-$25K | 2026-01-08 | ✅ Submitted | Wait for response | TBD |
+| SAM.gov Registration | Registration | N/A | 2026-01-08 |  IRS Validation | Wait | Jan 11-13 validation, Jan 18 active |
+| Nashville EC Accelerator | Accelerator | $5K-$25K | 2026-01-08 |  Submitted | Wait for response | TBD |
 
-### 🟡 READY TO SUBMIT
+###  READY TO SUBMIT
 
 | Application | Type | Amount | Package Ready | Blocker | Next Action |
 |-------------|------|--------|---------------|---------|-------------|
-| LendTN (Pathway Lending) | Loan | $25K-$5M | ✅ Yes | None | Call (615) 425-7171 |
-| AssistTN (TSBDC) | Free TA | $0 | ✅ Yes | None | Contact TSBDC |
-| Military Founders Lab 26A | Accelerator | N/A | ✅ Yes | None | Apply online |
-| SBA Microloan | Loan | $25K-$50K | ✅ Yes | None | Contact Pathway Lending |
+| LendTN (Pathway Lending) | Loan | $25K-$5M |  Yes | None | Call (615) 425-7171 |
+| AssistTN (TSBDC) | Free TA | $0 |  Yes | None | Contact TSBDC |
+| Military Founders Lab 26A | Accelerator | N/A |  Yes | None | Apply online |
+| SBA Microloan | Loan | $25K-$50K |  Yes | None | Contact Pathway Lending |
 
-### ✅ RECENTLY SUBMITTED
+###  RECENTLY SUBMITTED
 
 | Application | Type | Amount | Submit Date | Notes |
 |-------------|------|--------|-------------|-------|
 | Nashville EC Accelerator | Accelerator | $5K-$25K | 2026-01-08 | Submitted before Jan 9 deadline |
 
-### 🔴 NOT STARTED (High Priority)
+###  NOT STARTED (High Priority)
 
 | Application | Type | Amount | Deadline | Priority | Blocker |
 |-------------|------|--------|----------|----------|---------|
-| VetCert (SDVOSB) | Certification | N/A | None (ASAP) | 🔴 CRITICAL | SAM.gov must be ACTIVATED first (~Jan 18) |
+| VetCert (SDVOSB) | Certification | N/A | None (ASAP) |  CRITICAL | SAM.gov must be ACTIVATED first (~Jan 18) |
 | InvestTN | Equity | $25K-$3M | Rolling | HIGH | Need to submit intake |
 
-### ⏳ WAITING (Dependencies)
+###  WAITING (Dependencies)
 
 | Application | Type | Amount | Dependency | When Ready |
 |-------------|------|--------|------------|------------|
@@ -53,7 +53,7 @@
 | SBIR/STTR (NSF) | Grant | $275K+ | Program reauthorization | Monitor for reopening |
 | SBIR/STTR (DoD) | Grant | Varies | Program reauthorization | Monitor for reopening |
 
-### 📅 FUTURE (Calendar Items)
+###  FUTURE (Calendar Items)
 
 | Application | Type | Amount | Opens | Notes |
 |-------------|------|--------|-------|-------|
@@ -67,16 +67,16 @@
 
 ### LendTN via Pathway Lending
 
-**Status**: 🟡 READY TO SUBMIT  
+**Status**:  READY TO SUBMIT  
 **Priority**: HIGH  
 **Amount**: Variable (based on need)
 
 | Step | Status | Date |
 |------|--------|------|
-| Eligibility Quiz | ✅ Complete | 2026-01-08 |
-| Identify Lender | ✅ Pathway Lending | 2026-01-08 |
-| Initial Contact | ⏳ Pending | - |
-| Application Submitted | ⏳ Pending | - |
+| Eligibility Quiz |  Complete | 2026-01-08 |
+| Identify Lender |  Pathway Lending | 2026-01-08 |
+| Initial Contact |  Pending | - |
+| Application Submitted |  Pending | - |
 | Under Review | - | - |
 | Decision | - | - |
 
@@ -89,16 +89,16 @@
 
 ### VetCert (SDVOSB Certification)
 
-**Status**: ⏳ BLOCKED (Waiting for SAM.gov activation)  
+**Status**:  BLOCKED (Waiting for SAM.gov activation)  
 **Priority**: CRITICAL  
 **Website**: https://veterans.certify.sba.gov
 
 | Step | Status | Date |
 |------|--------|------|
-| Attempted Login | ⚠️ Failed - SAM.gov not yet active | 2026-01-08 |
-| Create Account | ⏳ Pending | After SAM.gov activation (~Jan 18) |
-| Upload Documents | ⏳ Pending | - |
-| Submit Application | ⏳ Pending | - |
+| Attempted Login |  Failed - SAM.gov not yet active | 2026-01-08 |
+| Create Account |  Pending | After SAM.gov activation (~Jan 18) |
+| Upload Documents |  Pending | - |
+| Submit Application |  Pending | - |
 | SBA Review | - | - |
 | Site Visit (if needed) | - | - |
 | Decision | - | - |
@@ -120,37 +120,37 @@
 
 ### Military Founders Lab Cohort 26A
 
-**Status**: 🟡 READY TO APPLY  
+**Status**:  READY TO APPLY  
 **Priority**: HIGH  
 **Program Dates**: January 26 - April 5, 2026
 
 | Step | Status | Date |
 |------|--------|------|
-| Find Application | ⏳ Pending | - |
-| Complete Application | ⏳ Pending | - |
-| Submit | ⏳ Pending | - |
+| Find Application |  Pending | - |
+| Complete Application |  Pending | - |
+| Submit |  Pending | - |
 | Review/Selection | - | - |
 | Cohort Starts | - | Jan 26, 2026 |
 
 **Website**: https://ivmf.syracuse.edu/programs/entrepreneurship/start-up/military-founders-lab/
 
-**Eligibility**: ✅ Veteran, ✅ <$250K revenue
+**Eligibility**:  Veteran,  <$250K revenue
 
 ---
 
 ### SAM.gov Registration
 
-**Status**: 🟢 SUBMITTED  
+**Status**:  SUBMITTED  
 **UEI**: QP29PKEBT8F4
 
 | Step | Status | Date |
 |------|--------|------|
-| Account Created | ✅ Complete | Jan 2026 |
-| UEI Assigned | ✅ Complete | 2026-01-07 |
-| Registration Submitted | ✅ Complete | 2026-01-08 |
-| IRS TIN Validation | ⏳ In Progress | Expected Jan 11-13 |
-| CAGE Code Assignment | ⏳ Pending | After validation |
-| Full Activation | ⏳ Pending | Expected ~Jan 18 |
+| Account Created |  Complete | Jan 2026 |
+| UEI Assigned |  Complete | 2026-01-07 |
+| Registration Submitted |  Complete | 2026-01-08 |
+| IRS TIN Validation |  In Progress | Expected Jan 11-13 |
+| CAGE Code Assignment |  Pending | After validation |
+| Full Activation |  Pending | Expected ~Jan 18 |
 
 ---
 
@@ -169,7 +169,7 @@
 
 | Date | Item | Priority |
 |------|------|----------|
-| Jan 9 | Nashville EC deadline (check if passed) | ⚠️ |
+| Jan 9 | Nashville EC deadline (check if passed) |  |
 | Jan 11-13 | SAM.gov IRS validation expected | Wait |
 | Jan 18 | SAM.gov full activation expected | Wait |
 | Jan 26 | Military Founders Lab 26A starts | Apply before |

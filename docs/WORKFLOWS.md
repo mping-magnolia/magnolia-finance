@@ -1,5 +1,8 @@
 # Workflows Guide
 
+**Version:** 1.0.0  
+**Date:** 2026-01-20
+
 ## Overview
 
 This guide provides detailed information about the predefined workflows available in Magnolia-Finance.

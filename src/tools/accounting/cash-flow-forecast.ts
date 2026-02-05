@@ -580,7 +580,7 @@ export class CashFlowForecaster {
     lines.push(`Highest Balance: ${forecast.summary.highestBalance.format()} on ${this.formatDate(forecast.summary.highestBalanceDate)}`);
     lines.push(`Average Daily Balance: ${forecast.summary.averageDailyBalance.format()}`);
     if (forecast.summary.daysWithNegativeBalance > 0) {
-      lines.push(`⚠️  Days with Negative Balance: ${forecast.summary.daysWithNegativeBalance}`);
+      lines.push(`  Days with Negative Balance: ${forecast.summary.daysWithNegativeBalance}`);
     }
     lines.push('');
 

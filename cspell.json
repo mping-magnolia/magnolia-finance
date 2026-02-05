@@ -198,7 +198,14 @@
     "privkey",
     "TTFB",
     "funders",
-    "GOPATH"
+    "GOPATH",
+    "Yodlee",
+    "GAAP",
+    "Invoify",
+    "actuals",
+    "BYTEA",
+    "PDFs",
+    "APIs"
   ],
   "flagWords": [
     "MagnoliaCloud",

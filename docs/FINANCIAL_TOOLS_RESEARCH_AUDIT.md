@@ -35,11 +35,11 @@
 **Resolution:** Use verified repositories:
 | Repository | Verified Stars | Status |
 |------------|----------------|--------|
-| Invoify (al1abb/invoify) | 6,105 | ✅ Active |
-| ERPNext (frappe/erpnext) | 30,957 | ✅ Active - Python |
-| IDURAR ERP CRM (idurar/idurar-erp-crm) | 8,119 | ✅ Active - Node.js/React |
-| Dolibarr (Dolibarr/dolibarr) | 6,802 | ✅ Active - PHP |
-| react-invoice-generator | 647 | ✅ TypeScript |
+| Invoify (al1abb/invoify) | 6,105 |  Active |
+| ERPNext (frappe/erpnext) | 30,957 |  Active - Python |
+| IDURAR ERP CRM (idurar/idurar-erp-crm) | 8,119 |  Active - Node.js/React |
+| Dolibarr (Dolibarr/dolibarr) | 6,802 |  Active - PHP |
+| react-invoice-generator | 647 |  TypeScript |
 | actual-mcp-server | 2 | New - MCP integration for Actual Budget |
 
 ### Issue 3: Missing Decimal.js Dependency

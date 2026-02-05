@@ -15,7 +15,7 @@ This document contains comprehensive research findings on open-source accounting
 ## Tier 1: Enterprise-Grade ERP Solutions
 
 ### ERPNext (frappe/erpnext)
-- **Stars:** 30,957 ⭐
+- **Stars:** 30,957 
 - **Language:** Python (Frappe Framework)
 - **License:** GPL-3.0
 - **URL:** https://github.com/frappe/erpnext
@@ -37,7 +37,7 @@ This document contains comprehensive research findings on open-source accounting
 ---
 
 ### Frappe Framework (frappe/frappe)
-- **Stars:** 9,516 ⭐
+- **Stars:** 9,516 
 - **Language:** Python/JavaScript
 - **License:** MIT
 - **URL:** https://github.com/frappe/frappe
@@ -54,7 +54,7 @@ This document contains comprehensive research findings on open-source accounting
 ---
 
 ### Frappe HRMS (frappe/hrms)
-- **Stars:** 7,078 ⭐
+- **Stars:** 7,078 
 - **Language:** Python
 - **License:** GPL-3.0
 - **URL:** https://github.com/frappe/hrms
@@ -75,7 +75,7 @@ This document contains comprehensive research findings on open-source accounting
 ## Tier 2: Accounting & Invoicing Platforms
 
 ### Akaunting (akaunting/akaunting)
-- **Stars:** 9,495 ⭐
+- **Stars:** 9,495 
 - **Language:** PHP (Laravel)
 - **License:** GPL-3.0
 - **URL:** https://github.com/akaunting/akaunting
@@ -100,7 +100,7 @@ This document contains comprehensive research findings on open-source accounting
 ---
 
 ### Invoice Ninja (invoiceninja/invoiceninja)
-- **Stars:** 9,448 ⭐
+- **Stars:** 9,448 
 - **Language:** PHP (Laravel) + Flutter mobile
 - **License:** AAL (Affero Attribution License)
 - **URL:** https://github.com/invoiceninja/invoiceninja
@@ -126,7 +126,7 @@ This document contains comprehensive research findings on open-source accounting
 ---
 
 ### IDURAR ERP (idurar/idurar-erp-crm)
-- **Stars:** 8,119 ⭐
+- **Stars:** 8,119 
 - **Language:** JavaScript (Node.js/React - MERN Stack)
 - **License:** Open Source
 - **URL:** https://github.com/idurar/idurar-erp-crm
@@ -146,7 +146,7 @@ This document contains comprehensive research findings on open-source accounting
 ## Tier 3: Specialized Accounting Tools
 
 ### Ledger CLI (ledger/ledger)
-- **Stars:** 5,761 ⭐
+- **Stars:** 5,761 
 - **Language:** C++
 - **License:** BSD-3-Clause
 - **URL:** https://github.com/ledger/ledger
@@ -169,7 +169,7 @@ This document contains comprehensive research findings on open-source accounting
 ---
 
 ### Django Ledger (arrobalytics/django-ledger)
-- **Stars:** 1,291 ⭐
+- **Stars:** 1,291 
 - **Language:** Python (Django)
 - **License:** GPL-3.0
 - **URL:** https://github.com/arrobalytics/django-ledger
@@ -188,7 +188,7 @@ This document contains comprehensive research findings on open-source accounting
 ---
 
 ### LedgerSMB (ledgersmb/LedgerSMB)
-- **Stars:** 517 ⭐
+- **Stars:** 517 
 - **Language:** Perl
 - **License:** GPL-2.0
 - **URL:** https://github.com/ledgersmb/LedgerSMB
@@ -208,7 +208,7 @@ This document contains comprehensive research findings on open-source accounting
 ---
 
 ### Blnk Finance (blnkfinance/blnk)
-- **Stars:** 324 ⭐
+- **Stars:** 324 
 - **Language:** Go
 - **License:** Apache-2.0
 - **URL:** https://github.com/blnkfinance/blnk
@@ -246,7 +246,7 @@ This document contains comprehensive research findings on open-source accounting
 ---
 
 ### Meteroid (meteroid-oss/meteroid)
-- **Stars:** 916 ⭐
+- **Stars:** 916 
 - **Language:** Rust
 - **License:** AGPL-3.0
 - **URL:** https://github.com/meteroid-oss/meteroid
@@ -266,7 +266,7 @@ This document contains comprehensive research findings on open-source accounting
 ## Tier 5: Frappe Ecosystem Tools
 
 ### Frappe Insights (frappe/insights)
-- **Stars:** 825 ⭐
+- **Stars:** 825 
 - **Language:** Python/Vue
 - **URL:** https://github.com/frappe/insights
 
@@ -281,7 +281,7 @@ This document contains comprehensive research findings on open-source accounting
 ---
 
 ### Frappe Press (frappe/press)
-- **Stars:** 454 ⭐
+- **Stars:** 454 
 - **Language:** Python
 - **URL:** https://github.com/frappe/press
 

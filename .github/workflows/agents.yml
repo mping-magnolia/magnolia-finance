@@ -1,0 +1,39 @@
+name: OpenCode Agents Check
+
+on:
+  push:
+    paths:
+      - '.opencode/agents/**'
+      - 'scripts/**'
+      - 'package.json'
+  pull_request:
+    paths:
+      - '.opencode/agents/**'
+      - 'scripts/**'
+      - 'package.json'
+
+jobs:
+  agents:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          
+      - name: Install dependencies
+        run: npm ci
+        
+      - name: Validate Agent Files
+        run: npm run agents:validate
+        
+      - name: Run Agent Integration Tests
+        run: npm run agents:check
+        
+      - name: Run Documentation Checks
+        run: npm run docs:all
+        
+      - name: Run Build Check
+        run: npm run build
